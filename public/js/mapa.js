@@ -36,9 +36,11 @@ export async function crearMapa(cv, o = {}) {
     if (z > .6) { cx.font = '600 13px Public,Arial'; for (const [n, x, y, a] of D.nombres) { const [px, py] = M.pantalla([x, y]); if (ve(px, py)) { cx.save(); cx.translate(px, py); cx.rotate(a); rot(n, 0, 0, '#3F5F8F'); cx.restore() } } }
     cx.font = '700 14px Public,Arial';
     for (const [n, x, y] of D.est) { const [px, py] = M.pantalla([x, y]); if (ve(px, py)) { cx.beginPath(); cx.arc(px, py, 6, 0, 7); cx.fillStyle = '#fff'; cx.fill(); cx.lineWidth = 3; cx.strokeStyle = '#1A306C'; cx.stroke(); if (z > .3) rot('Estación ' + n, px, py + 19, '#1A306C') } }
-    const [ox, oy] = M.pantalla(D.oficina), e = o.oficina ? 1.9 : 1.05;
-    cx.fillStyle = '#fff'; cx.fillRect(ox - 21 * e, oy - 21 * e, 42 * e, 42 * e); cx.lineJoin = 'miter'; cx.lineWidth = 5 * e; cx.strokeStyle = '#1A306C'; cx.strokeRect(ox - 16 * e, oy - 16 * e, 22 * e, 22 * e); cx.strokeStyle = '#FE2728'; cx.strokeRect(ox - 6 * e, oy - 6 * e, 22 * e, 22 * e); cx.lineJoin = 'round';
-    if (o.oficina || z > .5) rot('Nuestra oficina', ox, oy + 21 * e + 11);
+    if (o.oficina) {
+      const [ox, oy] = M.pantalla(D.oficina), e = 1.9;
+      cx.fillStyle = '#fff'; cx.fillRect(ox - 21 * e, oy - 21 * e, 42 * e, 42 * e); cx.lineJoin = 'miter'; cx.lineWidth = 5 * e; cx.strokeStyle = '#1A306C'; cx.strokeRect(ox - 16 * e, oy - 16 * e, 22 * e, 22 * e); cx.strokeStyle = '#FE2728'; cx.strokeRect(ox - 6 * e, oy - 6 * e, 22 * e, 22 * e); cx.lineJoin = 'round';
+      rot('Nuestra oficina', ox, oy + 21 * e + 11);
+    }
     agrupar();
     for (const n of grupos) { if (!ve(n.x, n.y)) continue; const a = n.l.includes(M.act), v = n.l.length > 1, s = (v ? TAM + 5 : TAM) + (a ? 3 : 0); q(n.x, n.y, s + 3, '#fff'); q(n.x, n.y, s, a ? '#FE2728' : '#1A306C'); if (v) { cx.fillStyle = '#fff'; cx.font = '800 14px Public,Arial'; cx.fillText(n.l.length, n.x, n.y + 1) } else q(n.x, n.y, 3, '#fff') }
     if (M.punto) { const [x, y] = M.pantalla(M.punto); q(x, y, 17, '#fff'); q(x, y, 14, '#FE2728'); q(x, y, 5, '#fff') }

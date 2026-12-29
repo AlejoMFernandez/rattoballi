@@ -6,6 +6,23 @@ const quieto = matchMedia('(prefers-reduced-motion:reduce)').matches, S = window
 const io = new IntersectionObserver(l => l.forEach(x => { if (x.isIntersecting) { x.target.classList.add('visto'); io.unobserve(x.target) } }), { threshold: .12 });
 $$('.rv').forEach(n => io.observe(n));
 
+/* telón: las tres franjas del cartel pasan al cambiar de página o de sección */
+const raiz = document.documentElement, espera = ms => new Promise(s => setTimeout(s, ms));
+if (raiz.classList.contains('llega')) setTimeout(() => raiz.classList.remove('llega'), 900);
+addEventListener('pageshow', ev => { if (ev.persisted) raiz.classList.remove('tapa', 'llega') });
+async function irA(url) {
+  const u = new URL(url, location.href), misma = u.pathname === location.pathname && u.search === location.search && u.hash; if (raiz.classList.contains('tapa')) return;
+  if (quieto) { location.href = u.href; return }
+  raiz.classList.remove('llega'); raiz.classList.add('tapa'); await espera(380);
+  if (!misma) { try { sessionStorage.telon = 1 } catch { } location.href = u.href; setTimeout(() => raiz.classList.remove('tapa'), 4000); return }
+  if (location.hash !== u.hash) history.pushState(null, '', u.hash); const d = document.getElementById(u.hash.slice(1)); d?.scrollIntoView({ behavior: 'instant' }); $$('.rv', d || document).forEach(n => n.classList.add('visto'));
+  raiz.classList.add('llega'); raiz.classList.remove('tapa'); await espera(700); raiz.classList.remove('llega');
+}
+document.addEventListener('click', ev => {
+  const a = ev.target.closest?.('a[href]'); if (!a || ev.defaultPrevented || ev.button || ev.ctrlKey || ev.metaKey || ev.shiftKey || ev.altKey || a.target || a.origin !== location.origin || a.classList.contains('saltar')) return;
+  ev.preventDefault(); if (a.hasAttribute('data-volver') && document.referrer.startsWith(location.origin + a.pathname)) return irA(document.referrer); irA(a.href);
+});
+
 /* ventanas */
 const abrir = d => { if (!d.open) { d.showModal(); document.documentElement.style.overflow = 'hidden' } };
 $$('dialog').forEach(d => { d.addEventListener('close', () => { document.documentElement.style.overflow = ''; if (d.id === 'menu') $('.abre-menu').setAttribute('aria-expanded', 'false') }); d.addEventListener('click', ev => { const b = d.getBoundingClientRect(); if (ev.target === d && (ev.clientX < b.left || ev.clientX > b.right || ev.clientY < b.top || ev.clientY > b.bottom)) d.close() }); $('.cerrar', d).onclick = () => d.close() });
@@ -38,7 +55,7 @@ $$('canvas[data-punto]').forEach(c => im.observe(c));
 const fl = $('[data-filtros]');
 if (fl) {
   const g = $('.lis .grilla'), F = $$('.ficha', g), q = new URLSearchParams(location.search);
-  for (const s of $$('select', fl)) { if (s.hasAttribute('data-ir')) { s.onchange = () => location.href = s.value + (fl.tipo.value ? '?tipo=' + encodeURIComponent(fl.tipo.value) : ''); continue } const v = q.get(s.name); if (v && [...s.options].some(o => o.value === v)) s.value = v; s.onchange = filtrar }
+  for (const s of $$('select', fl)) { if (s.hasAttribute('data-ir')) { s.onchange = () => irA(s.value + (fl.tipo.value ? '?tipo=' + encodeURIComponent(fl.tipo.value) : '')); continue } const v = q.get(s.name); if (v && [...s.options].some(o => o.value === v)) s.value = v; s.onchange = filtrar }
   fl.onsubmit = ev => ev.preventDefault();
   let tope = 24; const mas = $('.mas'); mas.onclick = () => { tope += 24; cortar() };
   const cortar = () => { const v = $$('.ficha', g).filter(f => !f.hidden); v.forEach((f, i) => f.classList.toggle('lejos', i >= tope)); mas.hidden = v.length <= tope };
@@ -52,22 +69,30 @@ if (fl) {
   filtrar();
 }
 
-/* fotos de la propiedad */
-const gal = $('.gal[data-gal]');
-if (gal) {
-  const L = JSON.parse(gal.dataset.gal), v = $('.visor'); let i = 0; const A = $('.g-azul img'), B = $('.g-rojo img');
-  const ver = (n, anima = true) => {
-    i = (n + L.length) % L.length; const s = L[(i + 1) % L.length]; A.src = L[i][0]; A.alt = `Foto ${i + 1} de ${L.length}`; if (B) B.src = s[1];
-    if (v.open) $('.v-c img').src = L[i][0]; $$('[data-n]').forEach(x => x.textContent = `${i + 1} de ${L.length}`); new Image().src = s[0];
-    if (anima) for (const [b, c] of [[$('.g-azul'), 'cambia-a'], [$('.g-rojo'), 'cambia-r']]) if (b) { b.classList.remove(c); void b.offsetWidth; b.classList.add(c) }
+/* fotos: una tira que se desliza. Cada foto tiene su lugar, así nunca se pisan ni se duplican */
+function carrusel(caja, alCambiar) {
+  const T = $('.tira', caja), F = $$('.foto', T); let i = 0, q = 0;
+  const cerca = () => [i - 1, i + 1, i + 2].forEach(k => { const im = F[k] && $('img', F[k]); if (im) im.loading = 'eager' });
+  const aviso = n => { if (n === i) return; i = n; cerca(); alCambiar(i) };
+  // con flechas o miniaturas cambia de una, cuando la foto nueva ya cargó; con el dedo se desliza natural
+  const ir = n => { n = (n + F.length) % F.length; const im = $('img', F[n]); im.loading = 'eager'; aviso(n); fijo = true; const yo = ++q; Promise.race([im.decode().catch(() => { }), new Promise(s => setTimeout(s, 900))]).then(() => { if (yo !== q) return; T.scrollTo({ left: n * T.clientWidth, behavior: 'instant' }); requestAnimationFrame(() => requestAnimationFrame(() => { if (yo === q) fijo = false })) }) };
+  let fijo = false; T.addEventListener('scroll', () => { if (!fijo) aviso(Math.round(T.scrollLeft / T.clientWidth)) }, { passive: true });
+  $('.ant', caja) && ($('.ant', caja).onclick = () => ir(i - 1)); $('.sig', caja) && ($('.sig', caja).onclick = () => ir(i + 1));
+  new ResizeObserver(() => T.scrollTo({ left: i * T.clientWidth, behavior: 'instant' })).observe(T); cerca();
+  return { ir, get i() { return i } };
+}
+const pg = $('.pf-g .gal');
+if (pg) {
+  const F = $$('.foto', pg), v = $('.visor'), M = $$('.minis button'), num = i => $$('[data-n]').forEach(x => x.textContent = `Foto ${i + 1} de ${F.length}`); let g = null;
+  const marcar = i => { num(i); M.forEach((b, k) => k === i ? b.setAttribute('aria-current', 'true') : b.removeAttribute('aria-current')); const b = M[i], t = b?.parentElement; if (t) t.scrollTo({ left: b.offsetLeft - t.clientWidth / 2 + b.offsetWidth / 2, behavior: quieto ? 'instant' : 'smooth' }) };
+  const c = carrusel(pg, marcar); M.forEach((b, k) => b.onclick = () => c.ir(k));
+  const grande = i => {
+    if (!g) { $('.tira', v).append(...F.map(f => { const d = document.createElement('div'); d.className = 'foto'; const im = $('img', f).cloneNode(); im.loading = 'lazy'; d.append(im); return d })); $$('.ant,.sig', v).forEach(b => b.hidden = F.length < 2) }
+    abrir(v); g ??= carrusel(v, num); g.ir(i, true); num(i);
   };
-  if (A) {
-    const grande = () => { abrir(v); ver(i, false) }; let sx = null, movio = false;
-    $('.g-azul').onclick = () => { if (!movio) grande() }; $('.g-rojo') && ($('.g-rojo').onclick = () => { if (!movio) ver(i + 1) }); $('[data-visor]') && ($('[data-visor]').onclick = grande);
-    $$('.ant').forEach(b => b.onclick = () => ver(i - 1)); $$('.sig').forEach(b => b.onclick = () => ver(i + 1));
-    for (const z of [$('.gal-d'), $('.v-c')]) { z.style.touchAction = 'pan-y'; z.addEventListener('dragstart', ev => ev.preventDefault()); z.addEventListener('pointerdown', ev => { sx = ev.clientX; movio = false }); addEventListener('pointerup', ev => { if (sx === null) return; const d = ev.clientX - sx; sx = null; if (Math.abs(d) > 40 && L.length > 1) { movio = true; ver(i + (d < 0 ? 1 : -1)); setTimeout(() => movio = false, 60) } }) }
-    addEventListener('keydown', ev => { if (v.open && L.length > 1) { if (ev.key === 'ArrowRight') ver(i + 1); if (ev.key === 'ArrowLeft') ver(i - 1) } }); ver(0, false); if (L.length < 2) $('.v-m').hidden = true;
-  }
+  F.forEach((f, k) => f.onclick = () => grande(k)); $('[data-visor]').onclick = () => grande(c.i); v.addEventListener('close', () => { c.ir(g.i, true); marcar(g.i) });
+  $('.tira', pg).addEventListener('keydown', ev => { if (ev.key === 'ArrowRight' || ev.key === 'ArrowLeft') { ev.preventDefault(); c.ir(c.i + (ev.key === 'ArrowRight' ? 1 : -1)) } });
+  addEventListener('keydown', ev => { if (v.open && F.length > 1 && (ev.key === 'ArrowRight' || ev.key === 'ArrowLeft')) { ev.preventDefault(); g.ir(g.i + (ev.key === 'ArrowRight' ? 1 : -1)) } });
 }
 
 /* portada: cartel y mapa */
@@ -85,7 +110,7 @@ if ($('.cartel')) {
     $$('.fotos img').forEach(i => i.classList.toggle('on', i.dataset.f === o)); if (D) llenarA();
   };
   $$('.blanco .quiero button').forEach(b => b.onclick = () => operar(b.dataset.op)); form.tipo.onchange = form.zona.onchange = () => D && contar();
-  form.addEventListener('submit', ev => { ev.preventDefault(); const u = new URLSearchParams(); if (form.tipo.value) u.set('tipo', form.tipo.value); if (form.zona.value && form.dataset.n !== '0') u.set('zona', form.zona.value); location.href = (op === 'Venta' ? '/venta' : '/alquiler') + (u.size ? '?' + u : '') });
+  form.addEventListener('submit', ev => { ev.preventDefault(); const u = new URLSearchParams(); if (form.tipo.value) u.set('tipo', form.tipo.value); if (form.zona.value && form.dataset.n !== '0') u.set('zona', form.zona.value); irA((op === 'Venta' ? '/venta' : '/alquiler') + (u.size ? '?' + u : '')) });
   new ResizeObserver(ajustar).observe($('.rojo')); document.fonts.ready.then(ajustar);
   setTimeout(() => document.documentElement.classList.remove('con-intro'), 3000);
   const datos = fetch('/datos/mapa.json').then(r => r.json()).then(d => { D = d; llenarA(); return d });
@@ -104,7 +129,7 @@ if ($('.cartel')) {
       alTocar(q, M, con) {
         if (!q) return cerrar(); const xs = q.l.map(p => p.xy), junto = Math.max(...xs.map(a => Math.hypot(a[0] - xs[0][0], a[1] - xs[0][1]))) * 2.6 < 26;
         if (q.l.length > 1 && !junto) { cerrar(); const c = [0, 1].map(k => xs.reduce((s, a) => s + a[k], 0) / xs.length); return M.ir(...c, M.cam.z * 2.1) }
-        if (con === 'mouse' && q.l.length === 1) { location.href = q.l[0].u; return } fijo = true; clearTimeout(sale); abrirG(q.l);
+        if (con === 'mouse' && q.l.length === 1) { irA(q.l[0].u); return } fijo = true; clearTimeout(sale); abrirG(q.l);
       }
     });
     g.onpointerenter = () => clearTimeout(sale); g.onpointerleave = ev => ev.pointerType === 'mouse' && irse(); cv.addEventListener('pointerleave', ev => ev.pointerType === 'mouse' && irse()); $('.g-x', g).onclick = cerrar;
