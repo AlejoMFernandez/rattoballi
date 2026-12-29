@@ -27,10 +27,10 @@ if (est) {
   est.textContent = ya ? `Abierto ahora, hasta las ${l(ya[1])}` : des ? `Cerrado ahora. Abre hoy a las ${l(des[0])}` : `Cerrado ahora. Abre ${dia >= 0 && dia < 4 ? 'mañana' : p.weekday === 'Sun' ? 'mañana' : 'el lunes'} a las ${l(S.horario[0][0])}`; est.classList.toggle('si', !!ya);
 }
 
-/* mapas quietos */
+/* mapas de la oficina y de cada propiedad */
 const im = new IntersectionObserver(l => l.forEach(async x => {
-  if (!x.isIntersecting) return; im.unobserve(x.target); const of = x.target.dataset.punto === 'oficina';
-  const m = await crearMapa(x.target, { oficina: of, zoom: of ? 1.15 : 1 }); const c = of ? m.D.oficina : x.target.dataset.punto.split(',').map(Number); m.cam = { x: c[0], y: c[1] }; if (!of) m.punto = c; m.pintar();
+  if (!x.isIntersecting) return; im.unobserve(x.target); const of = x.target.dataset.punto === 'oficina', c = M => of ? M.D.oficina : x.target.dataset.punto.split(',').map(Number), z = of ? 1.15 : 1;
+  await crearMapa(x.target, { oficina: of, alEmpezar(M) { if (!of) M.punto = c(M); M.ir(...c(M), z, true) }, alVolver: M => M.ir(...c(M), z) });
 }), { rootMargin: '400px' });
 $$('canvas[data-punto]').forEach(c => im.observe(c));
 
@@ -90,26 +90,31 @@ if ($('.cartel')) {
   setTimeout(() => document.documentElement.classList.remove('con-intro'), 3000);
   const datos = fetch('/datos/mapa.json').then(r => r.json()).then(d => { D = d; llenarA(); return d });
 
-  /* dos cuadros sobre el barrio */
+  /* el barrio con sus propiedades */
   new IntersectionObserver(async (l, ob) => {
-    if (!l[0].isIntersecting) return; ob.disconnect(); const { props } = await datos, cv = $('.mapa canvas'), T = $('#tipo2'), Zs = $('#zona2'); let mop = op, lista = [], meta = null, raf = 0;
-    const m = await crearMapa(cv, { alMedir(M) { const b = $('.mapa').getBoundingClientRect(), r = $('.c-rojo'), d = $('.dupla'); M.foco = [(b.width - d.offsetWidth) / 2 + r.offsetLeft + r.offsetWidth / 2, (innerWidth >= 768 ? (b.height - d.offsetHeight) / 2 : 14) + r.offsetTop + r.offsetHeight / 2] } });
-    const orden = []; { const q = [...props]; let c = m.D.oficina; while (q.length) { let i = 0; const dist = p => Math.hypot(p.xy[0] - c[0], p.xy[1] - c[1]); q.forEach((p, j) => { if (dist(p) < dist(q[i])) i = j }); const p = q.splice(i, 1)[0]; c = p.xy; orden.push(p) } }
-    const cerca = (x, y) => lista.reduce((a, p) => { const d = (p.xy[0] - x) ** 2 + (p.xy[1] - y) ** 2; return d < a[0] ? [d, p] : a }, [1e12, null])[1];
-    const mostrar = p => { if (!p || p === m.act) return; m.act = p; const i = $('.c-azul img'); i.src = p.f; i.alt = `${p.tipo} en ${p.loc}`; for (const a of [$('.c-azul'), $('.dato')]) a.href = p.u; $('.c-azul').setAttribute('aria-label', `Ver ${p.tipo} en ${p.loc}, ${p.pr}`); $('.dato strong').textContent = p.pr; $('.que').textContent = p.tipo + (p.amb ? ', ' + p.amb : ''); $('.donde').textContent = [p.calle, p.loc].filter(Boolean).join(', '); $('.cta').textContent = `${lista.indexOf(p) + 1} de ${lista.length}`; const r = $('.c-rojo'); r.classList.remove('traba'); void r.offsetWidth; r.classList.add('traba') };
-    const pedir = () => raf ||= requestAnimationFrame(() => { raf = 0; if (meta) { const [x, y] = meta.xy; m.cam.x += (x - m.cam.x) * .13; m.cam.y += (y - m.cam.y) * .13; if (Math.hypot(x - m.cam.x, y - m.cam.y) < .6) { m.cam = { x, y }; meta = null } else pedir() } m.pintar() });
-    const volar = p => { if (quieto) { m.cam = { x: p.xy[0], y: p.xy[1] }; meta = null; m.pintar() } else { meta = p; pedir() } };
-    const llenar = () => { const l = orden.filter(p => p.op === mop); opciones(T, 'tipo', l, 'Todos', T.value); opciones(Zs, 'loc', l, 'Todas', Zs.value) };
-    const filtrar = ini => { lista = orden.filter(p => p.op === mop && (!T.value || p.tipo === T.value) && (!Zs.value || p.loc === Zs.value)); m.props = lista; $('.mando div').hidden = lista.length < 2; if (!lista.length) { m.act = null; $('.dato strong').textContent = 'Nada por acá'; $('.que').textContent = 'Probá con otra zona o tipo.'; $('.donde').textContent = ''; $('.cta').textContent = ''; m.pintar(); return } const o = lista.includes(m.act) ? m.act : lista.find(p => p.id === 85789 || p.id === 91552) || cerca(...m.D.oficina); if (o === m.act) $('.cta').textContent = `${lista.indexOf(o) + 1} de ${lista.length}`; mostrar(o); if (ini) { m.cam = { x: o.xy[0], y: o.xy[1] }; m.pintar() } else volar(o) };
-    const B = $$('.franja .quiero button'), pon = () => B.forEach(b => b.setAttribute('aria-pressed', b.dataset.op === mop)); B.forEach(b => b.onclick = () => { mop = b.dataset.op; pon(); llenar(); filtrar() }); T.onchange = Zs.onchange = () => filtrar();
-    let ag = null; const lim = (v, a, b) => Math.max(a, Math.min(b, v));
-    for (const n of [cv, $('.c-rojo')]) {
-      n.addEventListener('pointerdown', ev => { if (ev.button) return; ag = { x: ev.clientX, y: ev.clientY, cx: m.cam.x, cy: m.cam.y, m: 0 }; meta = null; n.setPointerCapture(ev.pointerId) });
-      n.addEventListener('pointermove', ev => { if (!ag || !lista.length) return; const dx = ev.clientX - ag.x, dy = ev.clientY - ag.y; ag.m = Math.max(ag.m, Math.hypot(dx, dy)); m.cam = { x: lim(ag.cx - dx / m.Z, -2150, 2150), y: lim(ag.cy - dy / m.Z, -1950, 1250) }; mostrar(cerca(m.cam.x, m.cam.y)); pedir() });
-      n.addEventListener('pointerup', ev => { if (!ag) return; const t = ag.m < 6; ag = null; if (!lista.length) return; if (t) { const b = cv.getBoundingClientRect(); mostrar(cerca(m.cam.x + (ev.clientX - b.left - m.foco[0]) / m.Z, m.cam.y + (ev.clientY - b.top - m.foco[1]) / m.Z)) } volar(m.act) });
-      n.addEventListener('pointercancel', () => { ag = null; m.act && volar(m.act) });
-    }
-    const salto = s => { const p = lista[(lista.indexOf(m.act) + s + lista.length) % lista.length]; mostrar(p); volar(p) }; $('.barrio .ant').onclick = () => salto(-1); $('.barrio .sig').onclick = () => salto(1);
-    pon(); llenar(); filtrar(true);
+    if (!l[0].isIntersecting) return; ob.disconnect(); const { props } = await datos, caja = $('.mapa'), cv = $('canvas', caja), T = $('#tipo2'), Zs = $('#zona2'), g = $('.globo', caja); let mop = op, lista = [], grupo = null, n = 0, fijo = false, sale = 0;
+    const cerrar = () => { grupo = null; fijo = false; g.hidden = true; m.act = null; m.pintar() };
+    const ubicar = () => { if (!grupo) return; const [x, y] = m.pantalla(m.act.xy), w = g.offsetWidth, h = g.offsetHeight, W = caja.clientWidth, H = caja.clientHeight; if (x < -30 || x > W + 30 || y < -30 || y > H + 30) return cerrar(); const izq = x + 24 + w > W - 10, px = innerWidth < 768 ? (W - w) / 2 : izq ? Math.max(10, x - 24 - w) : x + 24, py = innerWidth < 768 ? (y > h + 34 ? y - h - 24 : y + 24) : y - h / 2; g.style.transform = `translate(${Math.round(px)}px,${Math.round(Math.max(10, Math.min(H - h - 10, py)))}px)` };
+    const ver = () => { const p = grupo[n]; m.act = p; const i = $('img', g); i.src = p.f; i.alt = `${p.tipo} en ${p.loc}`; $('a', g).href = p.u; $('strong', g).textContent = p.pr; $('b', g).textContent = p.tipo + (p.amb ? ', ' + p.amb : ''); $('.g-dir', g).textContent = [p.calle, p.loc].filter(Boolean).join(', '); $('.g-mas', g).hidden = grupo.length < 2; $('.g-n', g).textContent = `${n + 1} de ${grupo.length}`; g.hidden = false; ubicar(); m.pintar() };
+    const abrirG = l => { if (grupo && l.length === grupo.length && l.every(p => grupo.includes(p))) return; grupo = l; n = 0; ver() };
+    const irse = () => { clearTimeout(sale); sale = setTimeout(() => { if (!fijo) cerrar() }, 260) };
+    const m = await crearMapa(cv, {
+      alEmpezar: M => setTimeout(() => filtrar(true)), alVolver: () => { cerrar(); inicio() }, alPintar: () => ubicar(),
+      alPasar(q) { if (fijo) return; if (q) { clearTimeout(sale); abrirG(q.l) } else if (grupo) irse() },
+      alTocar(q, M, con) {
+        if (!q) return cerrar(); const xs = q.l.map(p => p.xy), junto = Math.max(...xs.map(a => Math.hypot(a[0] - xs[0][0], a[1] - xs[0][1]))) * 2.6 < 26;
+        if (q.l.length > 1 && !junto) { cerrar(); const c = [0, 1].map(k => xs.reduce((s, a) => s + a[k], 0) / xs.length); return M.ir(...c, M.cam.z * 2.1) }
+        if (con === 'mouse' && q.l.length === 1) { location.href = q.l[0].u; return } fijo = true; clearTimeout(sale); abrirG(q.l);
+      }
+    });
+    g.onpointerenter = () => clearTimeout(sale); g.onpointerleave = ev => ev.pointerType === 'mouse' && irse(); cv.addEventListener('pointerleave', ev => ev.pointerType === 'mouse' && irse()); $('.g-x', g).onclick = cerrar;
+    $('.g-a', g).onclick = () => { n = (n - 1 + grupo.length) % grupo.length; ver() }; $('.g-s', g).onclick = () => { n = (n + 1) % grupo.length; ver() };
+    addEventListener('keydown', ev => ev.key === 'Escape' && grupo && cerrar());
+    // arranca mostrando el barrio; con una zona elegida, encuadra esa zona
+    const inicio = ya => { const c = m.D.oficina, cer = lista.filter(p => Math.hypot(p.xy[0] - c[0], p.xy[1] - c[1]) < 1150); m.encuadrar(Zs.value || T.value || cer.length < 4 ? lista : cer, ya) };
+    const llenar = () => { const l = props.filter(p => p.op === mop); opciones(T, 'tipo', l, 'Todos', T.value); opciones(Zs, 'loc', l, 'Todas', Zs.value) };
+    const filtrar = ini => { cerrar(); lista = props.filter(p => p.op === mop && (!T.value || p.tipo === T.value) && (!Zs.value || p.loc === Zs.value)); m.props = lista; $('.m-n', caja).textContent = lista.length ? `${lista.length} en el mapa` : 'Nada con esos filtros. Probá otra zona o tipo.'; m.pintar(); inicio(ini === true) };
+    const B = $$('.franja .quiero button'), pon = () => B.forEach(b => b.setAttribute('aria-pressed', b.dataset.op === mop)); B.forEach(b => b.onclick = () => { mop = b.dataset.op; pon(); llenar(); filtrar() }); T.onchange = Zs.onchange = filtrar;
+    pon(); llenar();
   }, { rootMargin: '500px' }).observe($('.mapa'));
 }
