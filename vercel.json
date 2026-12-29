@@ -1,0 +1,1196 @@
+{
+ "cleanUrls": true,
+ "trailingSlash": false,
+ "framework": null,
+ "buildCommand": "node generar.mjs",
+ "installCommand": "",
+ "outputDirectory": "public",
+ "redirects": [
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/casa-de-3-ambientes-en-billinghurst-92039",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*92039"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/casa-de-5-o-mas-ambientes-en-ciudad-jardin-91895",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*91895"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/duplex-de-3-ambientes-en-martin-coronado-91796",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*91796"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/local-con-vivienda-en-villa-bosch-91730",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*91730"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/casa-de-5-o-mas-ambientes-en-billinghurst-91572",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*91572"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/ph-de-3-ambientes-en-villa-bosch-91170",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*91170"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/lote-en-caseros-91090",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*91090"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/casa-de-3-ambientes-en-caseros-90990",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*90990"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/ph-de-3-ambientes-en-villa-bosch-90966",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*90966"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/casa-de-4-ambientes-en-villa-bosch-90800",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*90800"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/casa-de-4-ambientes-en-caseros-90102",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*90102"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/departamento-de-3-ambientes-en-caseros-90006",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*90006"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/departamento-de-2-ambientes-en-villa-bosch-89641",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*89641"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/departamento-de-2-ambientes-en-villa-bosch-89632",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*89632"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/departamento-de-2-ambientes-en-villa-bosch-89631",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*89631"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/departamento-de-3-ambientes-en-villa-bosch-89552",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*89552"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/lote-en-martin-coronado-89197",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*89197"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/casa-de-3-ambientes-en-villa-bosch-88792",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*88792"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/ph-de-4-ambientes-en-villa-bosch-88208",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*88208"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/casa-de-4-ambientes-en-villa-bosch-88105",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*88105"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/casa-de-4-ambientes-en-pilar-87635",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*87635"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/ph-de-3-ambientes-en-villa-bosch-87550",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*87550"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/casa-de-3-ambientes-en-villa-bosch-87215",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*87215"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/lote-en-villa-bosch-87055",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*87055"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/departamento-de-2-ambientes-en-villa-bosch-86920",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*86920"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/casa-de-5-o-mas-ambientes-en-villa-bosch-85789",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*85789"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/ph-de-3-ambientes-en-villa-bosch-84280",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*84280"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/casa-de-3-ambientes-en-caseros-84192",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*84192"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/negocio-especial-en-villa-bosch-83764",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*83764"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/duplex-de-3-ambientes-en-martin-coronado-83715",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*83715"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/casa-de-3-ambientes-en-villa-bosch-83556",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*83556"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/duplex-de-3-ambientes-en-villa-bosch-83546",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*83546"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/ph-de-2-ambientes-en-villa-bosch-83506",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*83506"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/departamento-de-3-ambientes-en-villa-bosch-83472",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*83472"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/casa-de-4-ambientes-en-loma-hermosa-83458",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*83458"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/casa-de-3-ambientes-en-martin-coronado-83456",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*83456"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/casa-de-3-ambientes-en-villa-bosch-83138",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*83138"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/casa-de-4-ambientes-en-villa-bosch-81629",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*81629"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/casa-de-5-o-mas-ambientes-en-villa-bosch-81560",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*81560"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/casa-de-3-ambientes-en-loma-hermosa-81421",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*81421"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/departamento-de-2-ambientes-en-santa-teresita-80984",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*80984"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/casa-de-3-ambientes-en-general-madariaga-80738",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*80738"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/chalet-de-4-ambientes-en-martin-coronado-80061",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*80061"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/casa-de-4-ambientes-en-villa-bosch-79436",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*79436"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/galpon-en-villa-libertad-79435",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*79435"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/cochera-en-villa-bosch-79328",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*79328"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/casa-de-5-o-mas-ambientes-en-villa-bosch-78974",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*78974"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/duplex-de-4-ambientes-en-villa-bosch-78001",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*78001"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/casa-de-4-ambientes-en-martin-coronado-76267",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*76267"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/casa-de-4-ambientes-en-villa-lynch-74297",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*74297"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/local-en-villa-bosch-73881",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*73881"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/departamento-de-2-ambientes-en-villa-bosch-73162",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*73162"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/ph-de-3-ambientes-en-villa-bosch-73075",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*73075"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/local-con-vivienda-en-villa-bosch-72999",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*72999"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/casa-de-4-ambientes-en-villa-bosch-72955",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*72955"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/casa-de-4-ambientes-en-villa-bosch-71479",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*71479"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/casa-de-3-ambientes-en-martin-coronado-70614",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*70614"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/casa-de-5-o-mas-ambientes-en-villa-libertad-69817",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*69817"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/casa-de-4-ambientes-en-villa-bosch-69040",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*69040"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/casa-de-4-ambientes-en-villa-bosch-68731",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*68731"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/casa-de-3-ambientes-en-villa-bosch-66711",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*66711"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/ph-de-3-ambientes-en-villa-bosch-66485",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*66485"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/casa-de-4-ambientes-en-martin-coronado-63743",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*63743"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/departamento-de-3-ambientes-en-villa-bosch-63307",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*63307"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/casa-de-3-ambientes-en-san-martin-63292",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*63292"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/local-con-vivienda-en-villa-bosch-62922",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*62922"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/casa-de-3-ambientes-en-loma-hermosa-62225",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*62225"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/casa-de-4-ambientes-en-villa-bosch-61869",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*61869"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/lote-en-caseros-60261",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*60261"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/departamento-de-2-ambientes-en-villa-bosch-51236",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*51236"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/ph-de-4-ambientes-en-villa-bosch-45568",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*45568"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/ph-de-3-ambientes-en-villa-bosch-45527",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*45527"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/casa-de-4-ambientes-en-villa-bosch-45462",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*45462"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/departamento-de-2-ambientes-en-caseros-40647",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*40647"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/casa-de-5-o-mas-ambientes-en-villa-bosch-40584",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*40584"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/casa-de-4-ambientes-en-villa-bosch-39551",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*39551"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/departamento-de-3-ambientes-en-villa-bosch-38764",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*38764"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/casa-de-3-ambientes-en-martin-coronado-29687",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*29687"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/ph-de-2-ambientes-en-martin-coronado-91899",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*91899"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/local-en-villa-bosch-91883",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*91883"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/galpon-en-villa-bosch-91797",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*91797"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/departamento-de-3-ambientes-en-villa-bosch-91552",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*91552"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/ph-de-3-ambientes-en-loma-hermosa-91325",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*91325"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/departamento-de-2-ambientes-en-villa-bosch-90671",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*90671"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/departamento-de-2-ambientes-en-villa-bosch-90009",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*90009"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/departamento-monoambiente-en-villa-bosch-89800",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*89800"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/departamento-de-2-ambientes-en-villa-ballester-89551",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*89551"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/departamento-de-3-ambientes-en-martin-coronado-89198",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*89198"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/departamento-monoambiente-en-villa-bosch-88312",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*88312"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/departamento-de-2-ambientes-en-caseros-88190",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*88190"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/departamento-de-2-ambientes-en-villa-bosch-88161",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*88161"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/local-en-villa-bosch-87488",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*87488"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/propiedad/casa-de-3-ambientes-en-villa-bosch-82235",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "item_id",
+     "value": "0*82235"
+    }
+   ]
+  },
+  {
+   "source": "/detalle-item.php",
+   "destination": "/venta",
+   "permanent": false
+  },
+  {
+   "source": "/busca_prop.php",
+   "destination": "/alquiler",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "tipo_operacion",
+     "value": "Alquiler.*"
+    }
+   ]
+  },
+  {
+   "source": "/busca_prop.php",
+   "destination": "/venta",
+   "permanent": false
+  },
+  {
+   "source": "/propiedades.php",
+   "destination": "/alquiler",
+   "permanent": false,
+   "has": [
+    {
+     "type": "query",
+     "key": "ope",
+     "value": "a"
+    }
+   ]
+  },
+  {
+   "source": "/propiedades.php",
+   "destination": "/venta",
+   "permanent": false
+  },
+  {
+   "source": "/index.php",
+   "destination": "/",
+   "permanent": false
+  },
+  {
+   "source": "/tasaciones.php",
+   "destination": "/#tasar",
+   "permanent": false
+  },
+  {
+   "source": "/contacto.php",
+   "destination": "/#donde",
+   "permanent": false
+  },
+  {
+   "source": "/result_emprendimientos.php",
+   "destination": "/venta",
+   "permanent": false
+  }
+ ],
+ "headers": [
+  {
+   "source": "/(fotos|fonts|img|og)/(.*)",
+   "headers": [
+    {
+     "key": "Cache-Control",
+     "value": "public, max-age=2592000"
+    }
+   ]
+  }
+ ]
+}

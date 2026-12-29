@@ -1,0 +1,17 @@
+{
+ "version": 1,
+ "publicada": false,
+ "dominio": "https://www.rattoballi.com.ar",
+ "prueba": "https://rattoballi.vercel.app",
+ "whatsapp": "5491124693121",
+ "mail": "carlosjrattoballi@gmail.com",
+ "direccion": "Santos Vega 5707, Villa Bosch",
+ "lat": -34.5873129, "lng": -58.5756221,
+ "mapa": "https://www.google.com/maps/search/?api=1&query=Inmobiliaria+Carlos+J.+Rattoballi+Santos+Vega+5707+Villa+Bosch&query_place_id=ChIJZz6Ik8m5vJURiXRbziZESEE",
+ "instagram": "https://www.instagram.com/inmobiliariarattoballi/",
+ "facebook": "https://www.facebook.com/inmobiliariarattoballi",
+ "horario": [["10:00","12:30"],["16:30","19:00"]],
+ "dolarOrden": 1500,
+ "tapas": {"84280":"02"},
+ "noDestacar": [91883, 91797]
+}

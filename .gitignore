@@ -1,0 +1,8 @@
+node_modules
+public/*.html
+public/propiedad
+public/venta
+public/alquiler
+public/sitemap.xml
+public/robots.txt
+public/datos/mapa.json

@@ -1,0 +1,8764 @@
+[
+ {
+  "id": 92039,
+  "cod": "5595",
+  "op": "Venta",
+  "tipo": "Casa",
+  "amb": "3",
+  "titulo": "CASA 3 AMBIENTES",
+  "calle": "25 de Mayo",
+  "altura": 3500,
+  "loc": "Billinghurst",
+  "partido": "General San Martín",
+  "moneda": "USD",
+  "precio": 68000,
+  "expensas": null,
+  "m2": 120,
+  "terreno": 372,
+  "dorm": 2,
+  "banos": 1,
+  "coch": null,
+  "antig": null,
+  "servicios": [
+   "Patio",
+   "Jardín",
+   "Gas natural",
+   "Agua corriente",
+   "Luz",
+   "Asfalto"
+  ],
+  "nota": "",
+  "ajuste": "",
+  "texto": "Casa en una sola planta. terreno de 8.66 x 43.\nConsta de : dos dormitorios, un baño completo, cocicna, living comedor, lavadero, patio con fondo libre y parrilla. Posee un deposito familiar y entrada para auto.",
+  "lat": -34.5823,
+  "lng": -58.5717,
+  "video": "",
+  "ml": "MLA2427871739",
+  "fotos": [
+   [
+    "01",
+    1200,
+    900
+   ],
+   [
+    "02",
+    1200,
+    675
+   ],
+   [
+    "03",
+    1200,
+    675
+   ],
+   [
+    "04",
+    1200,
+    675
+   ],
+   [
+    "05",
+    1200,
+    675
+   ],
+   [
+    "06",
+    1200,
+    675
+   ],
+   [
+    "07",
+    1200,
+    675
+   ],
+   [
+    "08",
+    675,
+    1200
+   ],
+   [
+    "09",
+    1200,
+    900
+   ],
+   [
+    "10",
+    1200,
+    675
+   ],
+   [
+    "11",
+    675,
+    1200
+   ],
+   [
+    "12",
+    1200,
+    675
+   ],
+   [
+    "13",
+    1200,
+    675
+   ],
+   [
+    "14",
+    675,
+    1200
+   ],
+   [
+    "15",
+    1200,
+    900
+   ],
+   [
+    "16",
+    1200,
+    675
+   ],
+   [
+    "17",
+    1200,
+    675
+   ]
+  ]
+ },
+ {
+  "id": 91895,
+  "cod": "5591",
+  "op": "Venta",
+  "tipo": "Casa",
+  "amb": "5+",
+  "titulo": "CASA 5 AMBIENTES",
+  "calle": "Aviador Lilienthal",
+  "altura": 2600,
+  "loc": "Ciudad Jardín",
+  "partido": "Tres De Febrero",
+  "moneda": "USD",
+  "precio": 290000,
+  "expensas": null,
+  "m2": 240,
+  "terreno": 300,
+  "dorm": 4,
+  "banos": 4,
+  "coch": 2,
+  "antig": null,
+  "servicios": [
+   "Pileta",
+   "Quincho",
+   "Patio",
+   "Balcón",
+   "Gas natural",
+   "Agua corriente",
+   "Cloacas",
+   "Luz",
+   "Asfalto"
+  ],
+  "nota": "",
+  "ajuste": "",
+  "texto": "Hermosa casa en dos plantas, en excelente estado.\nPlanta baja, cocina comedor, comedor diario, baño, dos dormitorios en suite.\nPatio con pileta, quincho.\nPlanta alta: dormitorio en suite, hall con lavadero, altillo y balcon.\nGaraje pasante para dos autos.",
+  "lat": -34.5989,
+  "lng": -58.5893,
+  "video": "",
+  "ml": "MLA2371335897",
+  "fotos": [
+   [
+    "01",
+    1200,
+    900
+   ],
+   [
+    "02",
+    900,
+    1200
+   ],
+   [
+    "03",
+    1200,
+    900
+   ],
+   [
+    "04",
+    900,
+    1200
+   ],
+   [
+    "05",
+    900,
+    1200
+   ],
+   [
+    "06",
+    900,
+    1200
+   ],
+   [
+    "07",
+    900,
+    1200
+   ],
+   [
+    "08",
+    900,
+    1200
+   ],
+   [
+    "09",
+    900,
+    1200
+   ],
+   [
+    "10",
+    900,
+    1200
+   ],
+   [
+    "11",
+    900,
+    1200
+   ],
+   [
+    "12",
+    900,
+    1200
+   ],
+   [
+    "13",
+    900,
+    1200
+   ],
+   [
+    "14",
+    900,
+    1200
+   ],
+   [
+    "15",
+    900,
+    1200
+   ],
+   [
+    "16",
+    900,
+    1200
+   ],
+   [
+    "17",
+    900,
+    1200
+   ],
+   [
+    "18",
+    900,
+    1200
+   ],
+   [
+    "19",
+    900,
+    1200
+   ],
+   [
+    "20",
+    900,
+    1200
+   ]
+  ]
+ },
+ {
+  "id": 91796,
+  "cod": "5587",
+  "op": "Venta",
+  "tipo": "Dúplex",
+  "amb": "3",
+  "titulo": "DUPLEX  3 AMBIENTES",
+  "calle": "San Guillermo",
+  "altura": 7600,
+  "loc": "Martín Coronado",
+  "partido": "Tres De Febrero",
+  "moneda": "USD",
+  "precio": 85000,
+  "expensas": null,
+  "m2": 70,
+  "terreno": 80,
+  "dorm": 2,
+  "banos": 1,
+  "coch": 1,
+  "antig": null,
+  "servicios": [
+   "Patio",
+   "Gas natural",
+   "Agua corriente",
+   "Cloacas",
+   "Luz"
+  ],
+  "nota": "",
+  "ajuste": "",
+  "texto": "Duplex de tres ambientes en complejo, entrada de auto.\nComodidades; planta baja, cocina comedor, toilete, patio\nPlanta alta, dos dormitorios con placard, baño completo.",
+  "lat": -34.5804,
+  "lng": -58.5942,
+  "video": "",
+  "ml": "MLA2344084947",
+  "fotos": [
+   [
+    "01",
+    1200,
+    900
+   ],
+   [
+    "02",
+    900,
+    1200
+   ],
+   [
+    "03",
+    900,
+    1200
+   ],
+   [
+    "04",
+    900,
+    1200
+   ],
+   [
+    "05",
+    900,
+    1200
+   ],
+   [
+    "06",
+    900,
+    1200
+   ],
+   [
+    "07",
+    900,
+    1200
+   ],
+   [
+    "08",
+    900,
+    1200
+   ],
+   [
+    "09",
+    900,
+    1200
+   ],
+   [
+    "10",
+    900,
+    1200
+   ]
+  ]
+ },
+ {
+  "id": 91730,
+  "cod": "5583",
+  "op": "Venta",
+  "tipo": "Local con vivienda",
+  "amb": "",
+  "titulo": "Departamento 3 ambientes con local",
+  "calle": "Jose Maria Bosch",
+  "altura": 1000,
+  "loc": "Villa Bosch",
+  "partido": "Tres De Febrero",
+  "moneda": "USD",
+  "precio": 180000,
+  "expensas": null,
+  "m2": 120,
+  "terreno": 127,
+  "dorm": null,
+  "banos": 1,
+  "coch": null,
+  "antig": null,
+  "servicios": [
+   "Gas natural",
+   "Agua corriente",
+   "Cloacas",
+   "Luz",
+   "Asfalto"
+  ],
+  "nota": "",
+  "ajuste": "",
+  "texto": "VENTA DE LOCAL COMERCIAL + DEPARTAMENTO 3 AMBIENTES EN VILLA BOSCH \nPropiedad ubicada en plena estación de Villa Bosch, en una zona de gran circulación y con excelente acceso a comercios y medios de transporte. Una opción ideal para combinar vivienda y actividad comercial.\nEl departamento, de 99 m², se encuentra en primer piso y cuenta con 2 dormitorios, living comedor, cocina independiente totalmente equipada y lavadero cubierto. Además, posee patio terraza con vista a la calle.\nEn planta baja se encuentra el local comercial de 28 m², con frente de vidriera, excelente visibilidad y fácil acceso, en un punto estratégico de Villa Bosch.\nLas propiedades cuentan con subdivisión realizada, ofreciendo mayor versatilidad tanto para uso residencial como comercial.\nContactanos para recibir más información o coordinar una visita.",
+  "lat": -34.5894,
+  "lng": -58.5711,
+  "video": "",
+  "ml": "MLA2328066121",
+  "fotos": [
+   [
+    "01",
+    900,
+    1200
+   ],
+   [
+    "02",
+    900,
+    1200
+   ],
+   [
+    "03",
+    900,
+    1200
+   ],
+   [
+    "04",
+    900,
+    1200
+   ],
+   [
+    "05",
+    900,
+    1200
+   ],
+   [
+    "06",
+    900,
+    1200
+   ],
+   [
+    "07",
+    900,
+    1200
+   ],
+   [
+    "08",
+    900,
+    1200
+   ],
+   [
+    "09",
+    900,
+    1200
+   ],
+   [
+    "10",
+    900,
+    1200
+   ],
+   [
+    "11",
+    900,
+    1200
+   ],
+   [
+    "12",
+    900,
+    1200
+   ],
+   [
+    "13",
+    900,
+    1200
+   ],
+   [
+    "14",
+    900,
+    1200
+   ]
+  ]
+ },
+ {
+  "id": 91572,
+  "cod": "5582",
+  "op": "Venta",
+  "tipo": "Casa",
+  "amb": "5+",
+  "titulo": "CASA 5 AMBIENTES",
+  "calle": "Lacroze",
+  "altura": 6000,
+  "loc": "Billinghurst",
+  "partido": "General San Martín",
+  "moneda": "USD",
+  "precio": 110000,
+  "expensas": null,
+  "m2": 150,
+  "terreno": 407,
+  "dorm": 4,
+  "banos": 2,
+  "coch": 1,
+  "antig": 65,
+  "servicios": [
+   "Jardín",
+   "Terraza",
+   "Gas natural",
+   "Luz",
+   "Asfalto"
+  ],
+  "nota": "",
+  "ajuste": "",
+  "texto": "Casa sobre lote de 8.66 x 47 mts.\nEstado regular\nComodidades: \nPlanta baja posee dormitorio con placard, baño completo, cocina, comedor. Patio con jardin y parrilla, lavadero cubierto. Cochera para un auto.\nPlanta alta: tres dormitorios con placard, baño completo y pequeña terraza.",
+  "lat": -34.5833,
+  "lng": -58.569,
+  "video": "",
+  "ml": "MLA2298547223",
+  "fotos": [
+   [
+    "01",
+    900,
+    1200
+   ],
+   [
+    "02",
+    900,
+    1200
+   ],
+   [
+    "03",
+    900,
+    1200
+   ],
+   [
+    "04",
+    900,
+    1200
+   ],
+   [
+    "05",
+    900,
+    1200
+   ],
+   [
+    "06",
+    900,
+    1200
+   ],
+   [
+    "07",
+    900,
+    1200
+   ],
+   [
+    "08",
+    900,
+    1200
+   ],
+   [
+    "09",
+    900,
+    1200
+   ],
+   [
+    "10",
+    900,
+    1200
+   ],
+   [
+    "11",
+    900,
+    1200
+   ],
+   [
+    "12",
+    900,
+    1200
+   ],
+   [
+    "13",
+    900,
+    1200
+   ],
+   [
+    "14",
+    900,
+    1200
+   ]
+  ]
+ },
+ {
+  "id": 91170,
+  "cod": "5574",
+  "op": "Venta",
+  "tipo": "PH",
+  "amb": "3",
+  "titulo": "PH FRENTE 3 AMBIENTES",
+  "calle": "Gaucho Cruz",
+  "altura": 5000,
+  "loc": "Villa Bosch",
+  "partido": "Tres De Febrero",
+  "moneda": "USD",
+  "precio": 85000,
+  "expensas": null,
+  "m2": 65,
+  "terreno": 85,
+  "dorm": 2,
+  "banos": 2,
+  "coch": null,
+  "antig": null,
+  "servicios": [
+   "Patio",
+   "Gas natural",
+   "Agua corriente",
+   "Cloacas",
+   "Luz",
+   "Asfalto"
+  ],
+  "nota": "",
+  "ajuste": "",
+  "texto": "Oportunidad de venta de un ph en Villa Bosch, partido de Tres de Febrero, Provincia de Buenos Aires.\n\nEsta propiedad, . Cuenta con dos dormitorios y dos baños completos, ideal para quienes buscan funcionalidad y espacio. La distribución incluye una cocina comedor diario, un living acogedor, lavadero y un patio para disfrutar al aire libre.\n\nEl ph se encuentra en un estado bueno y dispone de servicios esenciales como agua corriente, luz, cloaca y gas, además de contar con asfalto en la calle.\n\nInvitamos a los interesados a consultar por esta propiedad y coordinar una visita.",
+  "lat": -34.6083,
+  "lng": -58.3712,
+  "video": "",
+  "ml": "MLA2298521713",
+  "fotos": [
+   [
+    "01",
+    1200,
+    675
+   ],
+   [
+    "02",
+    1200,
+    675
+   ],
+   [
+    "03",
+    1200,
+    675
+   ],
+   [
+    "04",
+    675,
+    1200
+   ],
+   [
+    "05",
+    1200,
+    675
+   ],
+   [
+    "06",
+    1200,
+    675
+   ],
+   [
+    "07",
+    1200,
+    675
+   ],
+   [
+    "08",
+    1200,
+    675
+   ],
+   [
+    "09",
+    675,
+    1200
+   ],
+   [
+    "10",
+    1200,
+    675
+   ]
+  ]
+ },
+ {
+  "id": 91090,
+  "cod": "5572",
+  "op": "Venta",
+  "tipo": "Lote",
+  "amb": "",
+  "titulo": "terreno",
+  "calle": "Dante",
+  "altura": 5200,
+  "loc": "Caseros",
+  "partido": "Tres De Febrero",
+  "moneda": "USD",
+  "precio": 90000,
+  "expensas": null,
+  "m2": null,
+  "terreno": 340,
+  "dorm": null,
+  "banos": null,
+  "coch": null,
+  "antig": null,
+  "servicios": [
+   "Gas natural",
+   "Agua corriente",
+   "Luz",
+   "Asfalto"
+  ],
+  "nota": "",
+  "ajuste": "",
+  "texto": "Oportunidad de inversión en Caseros.\n\nSe ofrece a la venta un lote de 10 x 33.79 metros, con una superficie total que varía entre 300 y 500 m². Sobre este terreno se encuentra una casa a refaccionar, actualmente distribuida en 3 ambientes. El lote cuenta con servicios de agua corriente, luz, gas y acceso a calle asfaltada.\n\nUbicado en Caseros, partido de Tres de Febrero, en la provincia de Buenos Aires, G.B.A. Zona Oeste.\n\nConsulte para más información o para coordinar una visita.",
+  "lat": -34.5973,
+  "lng": -58.5718,
+  "video": "",
+  "ml": "",
+  "fotos": [
+   [
+    "01",
+    1200,
+    675
+   ]
+  ]
+ },
+ {
+  "id": 90990,
+  "cod": "5571",
+  "op": "Venta",
+  "tipo": "Casa",
+  "amb": "3",
+  "titulo": "CASA 3 AMBIENTES",
+  "calle": "Maestra Baldino",
+  "altura": 1400,
+  "loc": "Caseros",
+  "partido": "Tres De Febrero",
+  "moneda": "USD",
+  "precio": 220000,
+  "expensas": null,
+  "m2": 150,
+  "terreno": 350,
+  "dorm": 2,
+  "banos": 2,
+  "coch": 1,
+  "antig": null,
+  "servicios": [
+   "Quincho",
+   "Patio",
+   "Terraza",
+   "Gas natural",
+   "Agua corriente",
+   "Cloacas",
+   "Luz",
+   "Asfalto"
+  ],
+  "nota": "",
+  "ajuste": "",
+  "texto": "Excelente propiedad desarrollada sobre lote propio de 350 m² (10 x 35 mts), completamente refaccionada a nueva y lista para habitar.\n\nAl ingresar, nos recibe un amplio y luminoso Living Comedor, seguido por una cómoda Cocina Comedor equipada con bajo mesada y alacena completa, hall distribuidor con acceso a baño con ducha, Garaje cubierto con portón automatizado y espacio de guardado.\n\nLa vivienda cuenta con dos dormitorios con placard, destacándose el dormitorio principal por disponer de baño en suite.\n\nAdemás cuenta un espectacular quincho de aproximadamente 42 m², equipado con parrilla y conexión de gas para cocina, ideal para reuniones familiares y sociales. Además, posee sector de lavadero con pileta de lavar.\n\nEl amplio fondo libre ofrece múltiples posibilidades de uso: espacio de recreación, jardín, huerta o la posibilidad de incorporar una piscina.\n\nLa propiedad dispone también de doble acceso (ingreso principal y acceso lateral por pasillo), terraza amplia transitable, cerco eléctrico y sistema de cámaras de seguridad.\n\nUbicación privilegiada, sobre calle Maestra Baldini ( Caseros Norte) a tan solo 300 metros de la Estación Villa Bosch, con rápido acceso al Tren Urquiza, múltiples líneas de colectivos y centro comercial.\n\nUna propiedad funcional, segura y en excelente estado de conservación, ideal para quienes buscan comodidad, amplitud y una ubicación estratégica.\n\nConsúltanos para más información o coordinar una visita.",
+  "lat": -34.595,
+  "lng": -58.5705,
+  "video": "",
+  "ml": "MLA4039251646",
+  "fotos": [
+   [
+    "01",
+    900,
+    1200
+   ],
+   [
+    "02",
+    900,
+    1200
+   ],
+   [
+    "03",
+    1200,
+    900
+   ],
+   [
+    "04",
+    900,
+    1200
+   ],
+   [
+    "05",
+    960,
+    1200
+   ],
+   [
+    "06",
+    900,
+    1200
+   ],
+   [
+    "07",
+    900,
+    1200
+   ],
+   [
+    "08",
+    900,
+    1200
+   ],
+   [
+    "09",
+    900,
+    1200
+   ],
+   [
+    "10",
+    900,
+    1200
+   ],
+   [
+    "11",
+    900,
+    1200
+   ],
+   [
+    "12",
+    900,
+    1200
+   ],
+   [
+    "13",
+    900,
+    1200
+   ],
+   [
+    "14",
+    1200,
+    900
+   ],
+   [
+    "15",
+    900,
+    1200
+   ],
+   [
+    "16",
+    900,
+    1200
+   ]
+  ]
+ },
+ {
+  "id": 90966,
+  "cod": "5570",
+  "op": "Venta",
+  "tipo": "PH",
+  "amb": "3",
+  "titulo": "PH 3 AMBIENTES PLANTA BAJA",
+  "calle": "Jose Maria Bosch",
+  "altura": 1700,
+  "loc": "Villa Bosch",
+  "partido": "Tres De Febrero",
+  "moneda": "USD",
+  "precio": 68000,
+  "expensas": null,
+  "m2": 75,
+  "terreno": 80,
+  "dorm": 2,
+  "banos": 1,
+  "coch": null,
+  "antig": null,
+  "servicios": [
+   "Patio",
+   "Terraza",
+   "Gas natural",
+   "Agua corriente",
+   "Cloacas",
+   "Luz",
+   "Asfalto"
+  ],
+  "nota": "",
+  "ajuste": "",
+  "texto": "Ph en planta baja, sin garaje\nConsta de dos dormitorios, uno con placard, baño completo sin bañera, cocina comedor, patio, lavadero cubierto y terraza.",
+  "lat": -34.5966,
+  "lng": -58.5742,
+  "video": "",
+  "ml": "MLA4032189280",
+  "fotos": [
+   [
+    "01",
+    1200,
+    675
+   ],
+   [
+    "02",
+    1200,
+    675
+   ],
+   [
+    "03",
+    1200,
+    675
+   ],
+   [
+    "04",
+    675,
+    1200
+   ],
+   [
+    "05",
+    1200,
+    675
+   ],
+   [
+    "06",
+    1200,
+    675
+   ],
+   [
+    "07",
+    1200,
+    675
+   ],
+   [
+    "08",
+    1200,
+    675
+   ],
+   [
+    "09",
+    1200,
+    675
+   ],
+   [
+    "10",
+    1200,
+    675
+   ],
+   [
+    "11",
+    675,
+    1200
+   ]
+  ]
+ },
+ {
+  "id": 90800,
+  "cod": "5530",
+  "op": "Venta",
+  "tipo": "Casa",
+  "amb": "4",
+  "titulo": "CASA 4 AMBIENTES",
+  "calle": "Triunvirato",
+  "altura": 6900,
+  "loc": "Villa Bosch",
+  "partido": "Tres De Febrero",
+  "moneda": "USD",
+  "precio": 230000,
+  "expensas": null,
+  "m2": 195,
+  "terreno": 200,
+  "dorm": 3,
+  "banos": 3,
+  "coch": 3,
+  "antig": null,
+  "servicios": [
+   "Quincho",
+   "Patio",
+   "Jardín",
+   "Gas natural",
+   "Agua corriente",
+   "Cloacas",
+   "Luz",
+   "Asfalto"
+  ],
+  "nota": "",
+  "ajuste": "",
+  "texto": "Hermosa casa en dos plantas.\nCompuesta por: \nPlanta Baja: living, comedor, cocina comedor diario completa, baño completo.\nLavadero cubierto, garaje pasante, quincho con parrilla y toilete.\nPlanta Alta: dos dormitorios con placard y terraza balcon, dormitorio principal con balcon y en suite, baño completo.\nFondo libre de verde",
+  "lat": -34.5774,
+  "lng": -58.5799,
+  "video": "",
+  "ml": "MLA2120997067",
+  "fotos": [
+   [
+    "01",
+    675,
+    1200
+   ],
+   [
+    "02",
+    675,
+    1200
+   ],
+   [
+    "03",
+    675,
+    1200
+   ],
+   [
+    "04",
+    1200,
+    675
+   ],
+   [
+    "05",
+    675,
+    1200
+   ],
+   [
+    "06",
+    675,
+    1200
+   ],
+   [
+    "07",
+    675,
+    1200
+   ],
+   [
+    "08",
+    675,
+    1200
+   ],
+   [
+    "09",
+    675,
+    1200
+   ],
+   [
+    "10",
+    675,
+    1200
+   ],
+   [
+    "11",
+    675,
+    1200
+   ],
+   [
+    "12",
+    675,
+    1200
+   ],
+   [
+    "13",
+    675,
+    1200
+   ],
+   [
+    "14",
+    675,
+    1200
+   ],
+   [
+    "15",
+    675,
+    1200
+   ],
+   [
+    "16",
+    675,
+    1200
+   ],
+   [
+    "17",
+    675,
+    1200
+   ],
+   [
+    "18",
+    675,
+    1200
+   ],
+   [
+    "19",
+    675,
+    1200
+   ],
+   [
+    "20",
+    675,
+    1200
+   ],
+   [
+    "21",
+    675,
+    1200
+   ],
+   [
+    "22",
+    675,
+    1200
+   ],
+   [
+    "23",
+    675,
+    1200
+   ],
+   [
+    "24",
+    675,
+    1200
+   ]
+  ]
+ },
+ {
+  "id": 90102,
+  "cod": "5356",
+  "op": "Venta",
+  "tipo": "Casa",
+  "amb": "4",
+  "titulo": "CASA 4 AMBIENTES",
+  "calle": "Esquiu",
+  "altura": 5300,
+  "loc": "Caseros",
+  "partido": "Tres De Febrero",
+  "moneda": "USD",
+  "precio": 185000,
+  "expensas": null,
+  "m2": 200,
+  "terreno": 360,
+  "dorm": 3,
+  "banos": 2,
+  "coch": 1,
+  "antig": null,
+  "servicios": [
+   "Jardín",
+   "Gas natural",
+   "Agua corriente",
+   "Cloacas",
+   "Luz",
+   "Asfalto"
+  ],
+  "nota": "",
+  "ajuste": "",
+  "texto": "Casa en dos plantas, lote de 10 x 36 mts2\nPlanta baja: jardin al frente, living, cocina comedor, un dormitorio, baño completo, galeria con lavadero, garaje y fonfo libre\n\nPlanta alta: dos dormitorios, un baño completo.\n\nDos terrazas",
+  "lat": -34.5981,
+  "lng": -58.5729,
+  "video": "",
+  "ml": "MLA1981795653",
+  "fotos": [
+   [
+    "01",
+    1200,
+    675
+   ],
+   [
+    "02",
+    675,
+    1200
+   ],
+   [
+    "03",
+    675,
+    1200
+   ],
+   [
+    "04",
+    675,
+    1200
+   ],
+   [
+    "05",
+    675,
+    1200
+   ],
+   [
+    "06",
+    675,
+    1200
+   ],
+   [
+    "07",
+    675,
+    1200
+   ],
+   [
+    "08",
+    675,
+    1200
+   ],
+   [
+    "09",
+    675,
+    1200
+   ],
+   [
+    "10",
+    675,
+    1200
+   ],
+   [
+    "11",
+    675,
+    1200
+   ],
+   [
+    "12",
+    1200,
+    675
+   ],
+   [
+    "13",
+    675,
+    1200
+   ]
+  ]
+ },
+ {
+  "id": 90006,
+  "cod": "5354",
+  "op": "Venta",
+  "tipo": "Departamento",
+  "amb": "3",
+  "titulo": "DEPARTAMENTO CON GALPON",
+  "calle": "Dante",
+  "altura": 5700,
+  "loc": "Caseros",
+  "partido": "Tres De Febrero",
+  "moneda": "USD",
+  "precio": 190000,
+  "expensas": null,
+  "m2": 120,
+  "terreno": 250,
+  "dorm": 2,
+  "banos": 2,
+  "coch": 2,
+  "antig": null,
+  "servicios": [
+   "Terraza",
+   "Gas natural",
+   "Agua corriente",
+   "Cloacas",
+   "Luz",
+   "Asfalto"
+  ],
+  "nota": "",
+  "ajuste": "",
+  "texto": "Galpon en planta baja de 10 x 15.5 mts2 con oficina baño con antebaño, techo de losa, altura 3 mts aprox, garaje para varios autos, fondo libre y pileta de fibra.\nPlanta alta, departamento de 3 ambientes, dos dormitorios, uno en suite, baño completo, cocina comedor, living todo integrado, terraza con lavadero y deposito familiar.",
+  "lat": -34.5924,
+  "lng": -58.5787,
+  "video": "",
+  "ml": "MLA3732698536",
+  "fotos": [
+   [
+    "01",
+    1200,
+    675
+   ],
+   [
+    "02",
+    675,
+    1200
+   ],
+   [
+    "03",
+    675,
+    1200
+   ],
+   [
+    "04",
+    1200,
+    675
+   ],
+   [
+    "05",
+    675,
+    1200
+   ],
+   [
+    "06",
+    675,
+    1200
+   ],
+   [
+    "07",
+    675,
+    1200
+   ],
+   [
+    "08",
+    1200,
+    675
+   ],
+   [
+    "09",
+    675,
+    1200
+   ],
+   [
+    "10",
+    675,
+    1200
+   ],
+   [
+    "11",
+    1200,
+    675
+   ],
+   [
+    "12",
+    675,
+    1200
+   ],
+   [
+    "13",
+    1200,
+    675
+   ],
+   [
+    "14",
+    675,
+    1200
+   ]
+  ]
+ },
+ {
+  "id": 89641,
+  "cod": "5352",
+  "op": "Venta",
+  "tipo": "Departamento",
+  "amb": "2",
+  "titulo": "DEPARTAMENTO DOS AMBIENTES",
+  "calle": "Gaucho Cruz",
+  "altura": 5000,
+  "loc": "Villa Bosch",
+  "partido": "Tres De Febrero",
+  "moneda": "USD",
+  "precio": 75000,
+  "expensas": 120000,
+  "m2": 45,
+  "terreno": 50,
+  "dorm": 1,
+  "banos": 1,
+  "coch": null,
+  "antig": 10,
+  "servicios": [
+   "Balcón",
+   "Ascensor",
+   "Gas natural",
+   "Agua corriente",
+   "Cloacas",
+   "Luz",
+   "Asfalto"
+  ],
+  "nota": "",
+  "ajuste": "",
+  "texto": "Hermoso departamento, dos ambientes contrafrente, con balcon.\nSin cochera\nComodidades: dormitorio con placard, baño completo, cocina comedor integrada.",
+  "lat": -34.5889,
+  "lng": -58.5656,
+  "video": "",
+  "ml": "MLA1882482467",
+  "fotos": [
+   [
+    "01",
+    675,
+    1200
+   ],
+   [
+    "02",
+    675,
+    1200
+   ],
+   [
+    "03",
+    675,
+    1200
+   ],
+   [
+    "04",
+    675,
+    1200
+   ],
+   [
+    "05",
+    675,
+    1200
+   ],
+   [
+    "06",
+    675,
+    1200
+   ],
+   [
+    "07",
+    675,
+    1200
+   ],
+   [
+    "08",
+    675,
+    1200
+   ],
+   [
+    "09",
+    675,
+    1200
+   ]
+  ]
+ },
+ {
+  "id": 89632,
+  "cod": "5351",
+  "op": "Venta",
+  "tipo": "Departamento",
+  "amb": "2",
+  "titulo": "DEPARTAMENTO DOS AMBIENTES CON COCHERA",
+  "calle": "Gaucho Cruz",
+  "altura": 5200,
+  "loc": "Villa Bosch",
+  "partido": "Tres De Febrero",
+  "moneda": "USD",
+  "precio": 80000,
+  "expensas": 120000,
+  "m2": 45,
+  "terreno": 45,
+  "dorm": 1,
+  "banos": 1,
+  "coch": 1,
+  "antig": null,
+  "servicios": [
+   "Ascensor",
+   "Gas natural",
+   "Agua corriente",
+   "Cloacas",
+   "Luz"
+  ],
+  "nota": "",
+  "ajuste": "",
+  "texto": "Hermoso departamento, segundo piso, sin balcon.\nMuy buena ubicacion.\nCon Cochera\nComodidades: dormitorio con placard, cocina comedor integrada",
+  "lat": -34.5884,
+  "lng": -58.5694,
+  "video": "",
+  "ml": "MLA1882450479",
+  "fotos": [
+   [
+    "01",
+    675,
+    1200
+   ],
+   [
+    "02",
+    675,
+    1200
+   ],
+   [
+    "03",
+    675,
+    1200
+   ],
+   [
+    "04",
+    675,
+    1200
+   ],
+   [
+    "05",
+    675,
+    1200
+   ],
+   [
+    "06",
+    675,
+    1200
+   ],
+   [
+    "07",
+    675,
+    1200
+   ],
+   [
+    "08",
+    675,
+    1200
+   ],
+   [
+    "09",
+    675,
+    1200
+   ]
+  ]
+ },
+ {
+  "id": 89631,
+  "cod": "5350",
+  "op": "Venta",
+  "tipo": "Departamento",
+  "amb": "2",
+  "titulo": "DEPARTAMENTO DOS AMBIENTES",
+  "calle": "El Payador",
+  "altura": 5500,
+  "loc": "Villa Bosch",
+  "partido": "Tres De Febrero",
+  "moneda": "USD",
+  "precio": 110000,
+  "expensas": 120000,
+  "m2": 45,
+  "terreno": 50,
+  "dorm": 1,
+  "banos": 1,
+  "coch": 1,
+  "antig": 7,
+  "servicios": [
+   "Balcón",
+   "Ascensor",
+   "Gas natural",
+   "Agua corriente",
+   "Cloacas",
+   "Luz",
+   "Asfalto"
+  ],
+  "nota": "",
+  "ajuste": "",
+  "texto": "Hermoso departamento a metros de la estacion de Villa Bosch, quinto piso contrafrente. \nCon cochera\nComodidades: dormitorio con placard, cocina comedor integrada, baño completo.",
+  "lat": -34.5887,
+  "lng": -58.5737,
+  "video": "",
+  "ml": "MLA3577342060",
+  "fotos": [
+   [
+    "01",
+    675,
+    1200
+   ],
+   [
+    "02",
+    675,
+    1200
+   ],
+   [
+    "03",
+    675,
+    1200
+   ],
+   [
+    "04",
+    675,
+    1200
+   ],
+   [
+    "05",
+    675,
+    1200
+   ],
+   [
+    "06",
+    675,
+    1200
+   ],
+   [
+    "07",
+    675,
+    1200
+   ],
+   [
+    "08",
+    675,
+    1200
+   ],
+   [
+    "09",
+    675,
+    1200
+   ]
+  ]
+ },
+ {
+  "id": 89552,
+  "cod": "5270",
+  "op": "Venta",
+  "tipo": "Departamento",
+  "amb": "3",
+  "titulo": "DEPARTAMENTO 3 AMBIENTES con cochera",
+  "calle": "Maestra Baldini",
+  "altura": 800,
+  "loc": "Villa Bosch",
+  "partido": "Tres De Febrero",
+  "moneda": "USD",
+  "precio": 105000,
+  "expensas": 120000,
+  "m2": 50,
+  "terreno": 56,
+  "dorm": 2,
+  "banos": 1,
+  "coch": 1,
+  "antig": null,
+  "servicios": [
+   "Balcón",
+   "Ascensor",
+   "Gas natural",
+   "Agua corriente",
+   "Cloacas",
+   "Luz",
+   "Asfalto"
+  ],
+  "nota": "",
+  "ajuste": "",
+  "texto": "Hermoso departamento contrafrente tercer pisco de tres ambientes con cochera techada.\nDos dormitorios con placard, baño completo, cocina comedor integrada.\nAmplio balcon\nCochera cubierta",
+  "lat": -34.6083,
+  "lng": -58.3712,
+  "video": "",
+  "ml": "MLA3553115586",
+  "fotos": [
+   [
+    "01",
+    675,
+    1200
+   ],
+   [
+    "02",
+    675,
+    1200
+   ],
+   [
+    "03",
+    675,
+    1200
+   ],
+   [
+    "04",
+    675,
+    1200
+   ],
+   [
+    "05",
+    675,
+    1200
+   ],
+   [
+    "06",
+    675,
+    1200
+   ],
+   [
+    "07",
+    675,
+    1200
+   ],
+   [
+    "08",
+    675,
+    1200
+   ],
+   [
+    "09",
+    675,
+    1200
+   ],
+   [
+    "10",
+    675,
+    1200
+   ],
+   [
+    "11",
+    1200,
+    675
+   ],
+   [
+    "12",
+    1200,
+    675
+   ],
+   [
+    "13",
+    1200,
+    675
+   ]
+  ]
+ },
+ {
+  "id": 89197,
+  "cod": "5244",
+  "op": "Venta",
+  "tipo": "Lote",
+  "amb": "",
+  "titulo": "LOTE 600 M2",
+  "calle": "Presidente Peron",
+  "altura": 7400,
+  "loc": "Martín Coronado",
+  "partido": "Tres De Febrero",
+  "moneda": "USD",
+  "precio": 190000,
+  "expensas": null,
+  "m2": null,
+  "terreno": 600,
+  "dorm": null,
+  "banos": null,
+  "coch": null,
+  "antig": null,
+  "servicios": [
+   "Gas natural",
+   "Agua corriente",
+   "Cloacas",
+   "Luz",
+   "Asfalto"
+  ],
+  "nota": "Acepta m2 y efectivo",
+  "ajuste": "",
+  "texto": "Lote sobre importante avenida a pocas cuadras de Avenida Marquez. Zona comercial.",
+  "lat": -34.5853,
+  "lng": -58.5967,
+  "video": "",
+  "ml": "MLA1836744345",
+  "fotos": [
+   [
+    "01",
+    1200,
+    674
+   ],
+   [
+    "02",
+    1200,
+    674
+   ],
+   [
+    "03",
+    1200,
+    674
+   ],
+   [
+    "04",
+    674,
+    1200
+   ]
+  ]
+ },
+ {
+  "id": 88792,
+  "cod": "5045",
+  "op": "Venta",
+  "tipo": "Casa",
+  "amb": "3",
+  "titulo": "CASA 3 AMBIENTES",
+  "calle": "Cochabamba",
+  "altura": 1000,
+  "loc": "Villa Bosch",
+  "partido": "Tres De Febrero",
+  "moneda": "USD",
+  "precio": 110000,
+  "expensas": null,
+  "m2": 80,
+  "terreno": 103,
+  "dorm": 2,
+  "banos": 1,
+  "coch": null,
+  "antig": null,
+  "servicios": [
+   "Patio",
+   "Gas natural",
+   "Agua corriente",
+   "Cloacas",
+   "Luz",
+   "Asfalto"
+  ],
+  "nota": "",
+  "ajuste": "",
+  "texto": "Casa en una sola planta en buen estado, buena ubicacion.\nConsta de dormitorio amplio sin placard, dormitorio secundario con placard, baño sin bañera, cocina comedor, pequeño patio y lavadero cubierto.\n\nNo posee cochera.",
+  "lat": -34.59,
+  "lng": -58.5673,
+  "video": "",
+  "ml": "MLA1797436825",
+  "fotos": [
+   [
+    "01",
+    1200,
+    900
+   ],
+   [
+    "02",
+    900,
+    1200
+   ],
+   [
+    "03",
+    900,
+    1200
+   ],
+   [
+    "04",
+    900,
+    1200
+   ],
+   [
+    "05",
+    1200,
+    900
+   ],
+   [
+    "06",
+    1200,
+    900
+   ],
+   [
+    "07",
+    1200,
+    900
+   ],
+   [
+    "08",
+    674,
+    1200
+   ],
+   [
+    "09",
+    1200,
+    900
+   ],
+   [
+    "10",
+    900,
+    1200
+   ]
+  ]
+ },
+ {
+  "id": 88208,
+  "cod": "5342",
+  "op": "Venta",
+  "tipo": "PH",
+  "amb": "4",
+  "titulo": "HERMOSO PH TIPO CASA DE 4 AMBIENTES MUY BUEN ESTADO",
+  "calle": "San Leonardo Murialdo",
+  "altura": 1700,
+  "loc": "Villa Bosch",
+  "partido": "Tres De Febrero",
+  "moneda": "USD",
+  "precio": 140000,
+  "expensas": null,
+  "m2": 120,
+  "terreno": 150,
+  "dorm": 3,
+  "banos": 2,
+  "coch": 1,
+  "antig": null,
+  "servicios": [
+   "Patio",
+   "Gas natural",
+   "Agua corriente",
+   "Cloacas",
+   "Luz",
+   "Asfalto"
+  ],
+  "nota": "",
+  "ajuste": "",
+  "texto": "Hermoso PH tipo casa de 150 ms2, 30 mts2 descubiertos \n3 dormitorios, dos de los actuales con placard embutido. Otro más chico sin placard. Dos baños completos\nCocina\nComedor diario\nGaraje para un auto\nLavadero cubierto\nPequeño patio atrás y frente de casa. \nMuy buen estado.",
+  "lat": -34.5913,
+  "lng": -58.5807,
+  "video": "",
+  "ml": "MLA3232152302",
+  "fotos": [
+   [
+    "01",
+    1200,
+    900
+   ],
+   [
+    "02",
+    1200,
+    900
+   ],
+   [
+    "03",
+    1200,
+    900
+   ],
+   [
+    "04",
+    1200,
+    900
+   ],
+   [
+    "05",
+    1200,
+    900
+   ],
+   [
+    "06",
+    1200,
+    900
+   ],
+   [
+    "07",
+    1200,
+    900
+   ],
+   [
+    "08",
+    900,
+    1200
+   ],
+   [
+    "09",
+    1200,
+    900
+   ],
+   [
+    "10",
+    1200,
+    900
+   ],
+   [
+    "11",
+    1200,
+    900
+   ],
+   [
+    "12",
+    1200,
+    900
+   ],
+   [
+    "13",
+    1200,
+    900
+   ],
+   [
+    "14",
+    1200,
+    900
+   ],
+   [
+    "15",
+    1200,
+    900
+   ],
+   [
+    "16",
+    1200,
+    900
+   ],
+   [
+    "17",
+    1200,
+    900
+   ],
+   [
+    "18",
+    1200,
+    900
+   ],
+   [
+    "19",
+    1200,
+    900
+   ]
+  ]
+ },
+ {
+  "id": 88105,
+  "cod": "5238",
+  "op": "Venta",
+  "tipo": "Casa",
+  "amb": "4",
+  "titulo": "CASA 4 AMBIENTES CON COCHERA Y PATIO",
+  "calle": "Murialdo",
+  "altura": 800,
+  "loc": "Villa Bosch",
+  "partido": "Tres De Febrero",
+  "moneda": "USD",
+  "precio": 230000,
+  "expensas": null,
+  "m2": 205,
+  "terreno": 340,
+  "dorm": 3,
+  "banos": 2,
+  "coch": 2,
+  "antig": null,
+  "servicios": [
+   "Patio",
+   "Gas natural",
+   "Agua corriente",
+   "Cloacas",
+   "Luz",
+   "Asfalto"
+  ],
+  "nota": "",
+  "ajuste": "",
+  "texto": "Casa de 4 ambientes en muy buena ubicación. \nTodo en planta baja. \nCuenta con 3 dormitorios, Cocina, Comedor diario, Living comedor, 2 baños, Lavadero cubierto, dos cocheras independientes, Patio con verde y terraza transitable. En la terraza depósito familiar. \nTerreno libre sobre esquina de 51 m2 .",
+  "lat": -34.5852,
+  "lng": -58.5747,
+  "video": "",
+  "ml": "MLA3232139364",
+  "fotos": [
+   [
+    "01",
+    1200,
+    900
+   ],
+   [
+    "02",
+    1200,
+    900
+   ],
+   [
+    "03",
+    1200,
+    900
+   ],
+   [
+    "04",
+    1200,
+    900
+   ],
+   [
+    "05",
+    1200,
+    900
+   ],
+   [
+    "06",
+    1200,
+    900
+   ],
+   [
+    "07",
+    1200,
+    900
+   ],
+   [
+    "08",
+    1200,
+    900
+   ],
+   [
+    "09",
+    1200,
+    900
+   ],
+   [
+    "10",
+    1200,
+    900
+   ],
+   [
+    "11",
+    1200,
+    900
+   ],
+   [
+    "12",
+    1200,
+    900
+   ],
+   [
+    "13",
+    1200,
+    900
+   ],
+   [
+    "14",
+    1200,
+    900
+   ],
+   [
+    "15",
+    1200,
+    900
+   ],
+   [
+    "16",
+    1200,
+    900
+   ],
+   [
+    "17",
+    1200,
+    900
+   ],
+   [
+    "18",
+    1200,
+    900
+   ],
+   [
+    "19",
+    1200,
+    900
+   ],
+   [
+    "20",
+    1200,
+    900
+   ]
+  ]
+ },
+ {
+  "id": 87635,
+  "cod": "5041",
+  "op": "Venta",
+  "tipo": "Casa",
+  "amb": "4",
+  "titulo": "CASA EN COUNTRY MAPUCHE",
+  "calle": "Ruta 8 Km 47.500",
+  "altura": null,
+  "loc": "Pilar",
+  "partido": "Pilar",
+  "moneda": "USD",
+  "precio": 580000,
+  "expensas": 600000,
+  "m2": 338,
+  "terreno": 650,
+  "dorm": 3,
+  "banos": 5,
+  "coch": 3,
+  "antig": null,
+  "servicios": [
+   "Gas natural",
+   "Agua corriente",
+   "Luz",
+   "Asfalto"
+  ],
+  "nota": "",
+  "ajuste": "",
+  "texto": "COPAHUE 20\nImpecable y única Casa en venta en el Country Mapuche CC solo para exigentes, equipada con la mejor calidad del mercado.\nCasa en dos plantas con ascensor, con lote de 650 m2, superficie cubierta de 338 m2 aprox. más 40 m2 semicubiertos aprox.\nPlanta baja\nCocina comedor amplia, con muebles de cocina en roble francés hechos a medida. Equipada con cocina y lavavajillas marca Ariston.\nAmplio Lavadero. \nBaño de servicio.\nToilet.\nParrilla integrada a la galería y/o a la cocina ideal invierno ? verano.\nAmplia galería.\nDos cocheras total 3 autos.\nAmplio Living comedor.\nHabitación en suite con vestidor.\nPileta de natación revestida con venecitas de 34 m2 aprox.\nPlanta alta\nDos dormitorios en suite con vestidor con placares totalmente revestidos y puertas con cerradura.\nEscritorio o dormitorio de huéspedes.\nPlayroom grande.\nAltillo\nAccesible por cómoda escalera de viraró.\nSala de maquinas.\nEspacio para almacenamiento.\nEquipamiento\nConstrucción antisísmica sobre pilotes, paredes exteriores dobles con cámara de aire.\nAberturas exteriores de aluminio anodizado con doble vidrio, con mosquiteros.\nMarcos interiores de madera maciza.\nPisos de porcelanato en cocina, living y baños.\nEscaleras de viraró.\nPisos de habitaciones en viraró.\nPisos exteriores de porcelanato antideslizable.\nAscensor hidráulico, cabina y puertas en acero inoxidable, interior espejado.\nGriferías FV cierre cerámico, alta gama en todos los baños.\nPersiana tipo barrio, madera raulí, motorizadas.\nCalefacción central por radiadores, cañerías de hidrobronce.\nAire acondicionado Central con equipos independientes para Planta Alta y Planta baja, con difusores de aluminio anodizado regulables.\nSistema de Riego con aspersores, programable.\nLuces de cortesía nocturna, programable.\nFiltrado de pileta, programable.\nPortero visor.",
+  "lat": -34.4408,
+  "lng": -58.9042,
+  "video": "",
+  "ml": "MLA3232170160",
+  "fotos": [
+   [
+    "01",
+    1200,
+    900
+   ],
+   [
+    "02",
+    1200,
+    900
+   ],
+   [
+    "03",
+    1200,
+    900
+   ],
+   [
+    "04",
+    900,
+    1200
+   ],
+   [
+    "05",
+    1200,
+    900
+   ],
+   [
+    "06",
+    900,
+    1200
+   ],
+   [
+    "07",
+    900,
+    1200
+   ],
+   [
+    "08",
+    900,
+    1200
+   ],
+   [
+    "09",
+    900,
+    1200
+   ],
+   [
+    "10",
+    900,
+    1200
+   ],
+   [
+    "11",
+    900,
+    1200
+   ],
+   [
+    "12",
+    900,
+    1200
+   ],
+   [
+    "13",
+    900,
+    1200
+   ],
+   [
+    "14",
+    900,
+    1200
+   ],
+   [
+    "15",
+    900,
+    1200
+   ],
+   [
+    "16",
+    900,
+    1200
+   ],
+   [
+    "17",
+    900,
+    1200
+   ],
+   [
+    "18",
+    900,
+    1200
+   ]
+  ]
+ },
+ {
+  "id": 87550,
+  "cod": "5039",
+  "op": "Venta",
+  "tipo": "PH",
+  "amb": "3",
+  "titulo": "PH 3 AMBIENTES PLANTA BAJA",
+  "calle": "Poggio",
+  "altura": 1000,
+  "loc": "Villa Bosch",
+  "partido": "Tres De Febrero",
+  "moneda": "USD",
+  "precio": 210000,
+  "expensas": null,
+  "m2": 180,
+  "terreno": 220,
+  "dorm": 2,
+  "banos": 2,
+  "coch": 1,
+  "antig": null,
+  "servicios": [
+   "Quincho",
+   "Patio",
+   "Gas natural",
+   "Agua corriente",
+   "Cloacas",
+   "Luz"
+  ],
+  "nota": "",
+  "ajuste": "",
+  "texto": "Ph de 3 ambientes en muy buen estado, planta baja con cochera.\nPosee dos dormitorios con placard, baño completo, cocina comedor, living, patio, quincho con baño y parrilla, lavadero cubierto\n\nPh planta alta tres ambientes, dos dormitorios, cocina comedor, comedor, patio y terraza",
+  "lat": -34.5843,
+  "lng": -58.5792,
+  "video": "",
+  "ml": "MLA3232131546",
+  "fotos": [
+   [
+    "01",
+    1200,
+    900
+   ],
+   [
+    "02",
+    1200,
+    900
+   ],
+   [
+    "03",
+    1200,
+    900
+   ],
+   [
+    "04",
+    1200,
+    900
+   ],
+   [
+    "05",
+    1200,
+    900
+   ],
+   [
+    "06",
+    1200,
+    900
+   ],
+   [
+    "07",
+    1200,
+    900
+   ],
+   [
+    "08",
+    1200,
+    900
+   ],
+   [
+    "09",
+    1200,
+    900
+   ],
+   [
+    "10",
+    1200,
+    900
+   ],
+   [
+    "11",
+    900,
+    1200
+   ],
+   [
+    "12",
+    1200,
+    900
+   ]
+  ]
+ },
+ {
+  "id": 87215,
+  "cod": "5038",
+  "op": "Venta",
+  "tipo": "Casa",
+  "amb": "3",
+  "titulo": "casa 3 ambientes",
+  "calle": "Fray Justo Santa Maria de Oro",
+  "altura": 5500,
+  "loc": "Villa Bosch",
+  "partido": "Tres De Febrero",
+  "moneda": "USD",
+  "precio": 198000,
+  "expensas": null,
+  "m2": 220,
+  "terreno": 238,
+  "dorm": 2,
+  "banos": 1,
+  "coch": 1,
+  "antig": 45,
+  "servicios": [
+   "Quincho",
+   "Patio",
+   "Apta crédito",
+   "Gas natural",
+   "Agua corriente",
+   "Cloacas",
+   "Luz",
+   "Asfalto"
+  ],
+  "nota": "",
+  "ajuste": "",
+  "texto": "Casa en lote propio 10.35 x 23 mts2 aproximadamente - eb muy buen estado.\nConsta de dos dormitorios con placard, baño completo, cocina, living comedor, lavadero, amplio playroom.\nDeposito familiar, quincho con baño y parrilla y fondo libre \nGaraje",
+  "lat": -34.5923,
+  "lng": -58.5745,
+  "video": "",
+  "ml": "MLA3232144304",
+  "fotos": [
+   [
+    "01",
+    1200,
+    674
+   ],
+   [
+    "02",
+    674,
+    1200
+   ],
+   [
+    "03",
+    674,
+    1200
+   ],
+   [
+    "04",
+    674,
+    1200
+   ],
+   [
+    "05",
+    674,
+    1200
+   ],
+   [
+    "06",
+    674,
+    1200
+   ],
+   [
+    "07",
+    674,
+    1200
+   ],
+   [
+    "08",
+    674,
+    1200
+   ],
+   [
+    "09",
+    674,
+    1200
+   ],
+   [
+    "10",
+    674,
+    1200
+   ],
+   [
+    "11",
+    674,
+    1200
+   ]
+  ]
+ },
+ {
+  "id": 87055,
+  "cod": "5236",
+  "op": "Venta",
+  "tipo": "Lote",
+  "amb": "",
+  "titulo": "2 LOTES EN BLOCK O POR SEPARADOS",
+  "calle": "Gaucho Cruz",
+  "altura": 5300,
+  "loc": "Villa Bosch",
+  "partido": "Tres De Febrero",
+  "moneda": "USD",
+  "precio": 300000,
+  "expensas": null,
+  "m2": null,
+  "terreno": 476,
+  "dorm": null,
+  "banos": null,
+  "coch": null,
+  "antig": null,
+  "servicios": [
+   "Asfalto"
+  ],
+  "nota": "",
+  "ajuste": "",
+  "texto": "2 LOTES uno de 414 m2 y otro de 476 m2, en block o por separados, en excelente ubicación, cuadra residencial, a 200 mts de la estación de Villa Bosch del FFCC Urquiza.\nU$S 300.000.- cada uno de los lotes.",
+  "lat": -34.5892,
+  "lng": -58.5714,
+  "video": "",
+  "ml": "MLA3232131540",
+  "fotos": [
+   [
+    "01",
+    1200,
+    674
+   ],
+   [
+    "02",
+    1200,
+    674
+   ],
+   [
+    "03",
+    1200,
+    674
+   ]
+  ]
+ },
+ {
+  "id": 86920,
+  "cod": "5300",
+  "op": "Venta",
+  "tipo": "Departamento",
+  "amb": "2",
+  "titulo": "DEPARTAMENTO DOS AMBIENTES",
+  "calle": "El Payador",
+  "altura": 5500,
+  "loc": "Villa Bosch",
+  "partido": "Tres De Febrero",
+  "moneda": "USD",
+  "precio": 50000,
+  "expensas": 80000,
+  "m2": 38,
+  "terreno": 38,
+  "dorm": 1,
+  "banos": 1,
+  "coch": null,
+  "antig": 16,
+  "servicios": [
+   "Ascensor",
+   "Gas natural",
+   "Agua corriente",
+   "Cloacas",
+   "Luz",
+   "Asfalto"
+  ],
+  "nota": "",
+  "ajuste": "",
+  "texto": "Departamento dos ambientes a media cuadra de la estacion\nComodidades: dormitorio con placard, cocia comedor integrada, baño completo, no posee balcon.",
+  "lat": -34.5892,
+  "lng": -58.5728,
+  "video": "",
+  "ml": "MLA1763084059",
+  "fotos": [
+   [
+    "01",
+    900,
+    1200
+   ],
+   [
+    "02",
+    900,
+    1200
+   ],
+   [
+    "03",
+    900,
+    1200
+   ],
+   [
+    "04",
+    900,
+    1200
+   ],
+   [
+    "05",
+    900,
+    1200
+   ],
+   [
+    "06",
+    900,
+    1200
+   ],
+   [
+    "07",
+    900,
+    1200
+   ]
+  ]
+ },
+ {
+  "id": 85789,
+  "cod": "5231",
+  "op": "Venta",
+  "tipo": "Casa",
+  "amb": "5+",
+  "titulo": "HERMOSA CASA DE CATEGORIA A 20 MTS DE PLAZA PIO XII",
+  "calle": "Jose Hernandez",
+  "altura": 800,
+  "loc": "Villa Bosch",
+  "partido": "Tres De Febrero",
+  "moneda": "USD",
+  "precio": 320000,
+  "expensas": null,
+  "m2": 290,
+  "terreno": 312,
+  "dorm": 3,
+  "banos": 3,
+  "coch": 2,
+  "antig": null,
+  "servicios": [
+   "Quincho",
+   "Patio",
+   "Jardín",
+   "Balcón",
+   "Terraza",
+   "Lavadero",
+   "Calefacción",
+   "Apta crédito"
+  ],
+  "nota": "Acepta permuta menor valor",
+  "ajuste": "",
+  "texto": "Hermosa y amplia casa, en muy buena ubicación, a sólo 20 mts de la plaza del Pío XXII y a cuatro cuadras de la estación de Villa Bosch.\nEsta propiedad cuenta en planta baja, al frente con pequeño jardín y entrada de auto con capacidad para 2 vehículos en paralelo, acceso al garage cubierto y cerrado con capacidad para 2 vehículos también. \nIngreso por corta escalera a living comedor, con ventanal al frente, escalera de madera maciza para acceder al primer piso. Yendo hacia el fondo , encontramos un baño toilette, la cocina y comedor diario, acceso a escritorio por pasillo , a un cuarto de guardado y al garage. Desde la cocina y desde el escritorio se accede al jardín del fondo con amplio verde y un quincho cerrado con ventanales, con parrilla.\nEn planta alta , dormitorio principal con vestidor y 2 placares, baño con Jacuzzi en suite y un pequeño balcón al frente. dormitorios secundarios, ambos con placard, un baño completo con bañadera y hacia el fondo, un amplio balcón terraza con techo de madera en altura. Los pisos de los dormitorios y del living comedor en maderas de excelente calidad. \nSe escuchan ofertas con posibilidad de permuta por casa de menor valor o departamentos..",
+  "lat": -34.5857,
+  "lng": -58.5738,
+  "video": "",
+  "ml": "MLA1763058401",
+  "fotos": [
+   [
+    "01",
+    1200,
+    900
+   ],
+   [
+    "02",
+    1200,
+    900
+   ],
+   [
+    "03",
+    1200,
+    900
+   ],
+   [
+    "04",
+    1200,
+    900
+   ],
+   [
+    "05",
+    1200,
+    900
+   ],
+   [
+    "06",
+    1200,
+    900
+   ],
+   [
+    "07",
+    1200,
+    900
+   ],
+   [
+    "08",
+    1200,
+    900
+   ],
+   [
+    "09",
+    900,
+    1200
+   ],
+   [
+    "10",
+    900,
+    1200
+   ],
+   [
+    "11",
+    1200,
+    900
+   ],
+   [
+    "12",
+    1200,
+    900
+   ],
+   [
+    "13",
+    1200,
+    900
+   ],
+   [
+    "14",
+    900,
+    1200
+   ],
+   [
+    "15",
+    1200,
+    900
+   ],
+   [
+    "16",
+    1200,
+    900
+   ],
+   [
+    "17",
+    1200,
+    900
+   ],
+   [
+    "18",
+    1200,
+    900
+   ],
+   [
+    "19",
+    1200,
+    900
+   ],
+   [
+    "20",
+    1200,
+    900
+   ]
+  ]
+ },
+ {
+  "id": 84280,
+  "cod": "5226",
+  "op": "Venta",
+  "tipo": "PH",
+  "amb": "3",
+  "titulo": "P H  AL FRENTE EN PLANTA ALTA",
+  "calle": "Bazzini",
+  "altura": 1400,
+  "loc": "Villa Bosch",
+  "partido": "Tres De Febrero",
+  "moneda": "USD",
+  "precio": 68000,
+  "expensas": null,
+  "m2": 50,
+  "terreno": 64,
+  "dorm": 2,
+  "banos": 1,
+  "coch": null,
+  "antig": null,
+  "servicios": [
+   "Patio",
+   "Terraza",
+   "Gas natural",
+   "Agua corriente",
+   "Cloacas",
+   "Luz",
+   "Asfalto"
+  ],
+  "nota": "",
+  "ajuste": "",
+  "texto": "P H al frente en planta alta en buen estado, cuenta con living comedor, cocina comedor diario, un baño completo, dos dormitorios, un patio pequeño y terraza.",
+  "lat": -34.5874,
+  "lng": -58.5816,
+  "video": "",
+  "ml": "MLA1763058389",
+  "fotos": [
+   [
+    "01",
+    674,
+    1200
+   ],
+   [
+    "02",
+    674,
+    1200
+   ],
+   [
+    "03",
+    674,
+    1200
+   ],
+   [
+    "04",
+    674,
+    1200
+   ],
+   [
+    "05",
+    674,
+    1200
+   ],
+   [
+    "06",
+    674,
+    1200
+   ],
+   [
+    "07",
+    674,
+    1200
+   ],
+   [
+    "08",
+    674,
+    1200
+   ],
+   [
+    "09",
+    674,
+    1200
+   ],
+   [
+    "10",
+    674,
+    1200
+   ],
+   [
+    "11",
+    674,
+    1200
+   ],
+   [
+    "12",
+    674,
+    1200
+   ],
+   [
+    "13",
+    674,
+    1200
+   ],
+   [
+    "14",
+    674,
+    1200
+   ]
+  ]
+ },
+ {
+  "id": 84192,
+  "cod": "5224",
+  "op": "Venta",
+  "tipo": "Casa",
+  "amb": "3",
+  "titulo": "CASA MULTI FAMILIAR CON PATIO",
+  "calle": "Intendente Larralde",
+  "altura": 1300,
+  "loc": "Caseros",
+  "partido": "Tres De Febrero",
+  "moneda": "USD",
+  "precio": 120000,
+  "expensas": null,
+  "m2": 170,
+  "terreno": 200,
+  "dorm": 3,
+  "banos": 2,
+  "coch": null,
+  "antig": null,
+  "servicios": [
+   "Patio",
+   "Terraza",
+   "Apto profesional",
+   "Apta crédito",
+   "Gas natural",
+   "Agua corriente",
+   "Cloacas",
+   "Luz",
+   "Asfalto"
+  ],
+  "nota": "",
+  "ajuste": "",
+  "texto": "2 casas en block, en lote de 12 x 15 mts aprox. \nAmbas propiedades al frente. \nUna cuenta con 2 dormitorios , living comedor, comedor, cocina independiente, baño con receptaculo de ducha, patio. \nLa segunda propiedad, consta de 1 dormitorio, baño sin bañera, comedor diario, cocina y patio con pequeño depósito familiar. Las entradas y los servicios son independientes.",
+  "lat": -34.5941,
+  "lng": -58.5678,
+  "video": "",
+  "ml": "MLA1763083637",
+  "fotos": [
+   [
+    "01",
+    1200,
+    900
+   ],
+   [
+    "02",
+    900,
+    1200
+   ],
+   [
+    "03",
+    1200,
+    900
+   ],
+   [
+    "04",
+    1200,
+    900
+   ],
+   [
+    "05",
+    900,
+    1200
+   ],
+   [
+    "06",
+    900,
+    1200
+   ],
+   [
+    "07",
+    1200,
+    900
+   ],
+   [
+    "08",
+    1200,
+    900
+   ],
+   [
+    "09",
+    1200,
+    900
+   ],
+   [
+    "10",
+    1200,
+    900
+   ],
+   [
+    "11",
+    1200,
+    900
+   ],
+   [
+    "12",
+    900,
+    1200
+   ],
+   [
+    "13",
+    1200,
+    900
+   ]
+  ]
+ },
+ {
+  "id": 83764,
+  "cod": "5221",
+  "op": "Venta",
+  "tipo": "Negocio especial",
+  "amb": "",
+  "titulo": "COMPLEJO DE DEPARTAMENTOS Y LOCALES EN BLOCK O POR SEPARADOS",
+  "calle": "Santos Vega",
+  "altura": 7400,
+  "loc": "Villa Bosch",
+  "partido": "Tres De Febrero",
+  "moneda": "USD",
+  "precio": 480000,
+  "expensas": null,
+  "m2": 694,
+  "terreno": 440,
+  "dorm": null,
+  "banos": null,
+  "coch": null,
+  "antig": null,
+  "servicios": [
+   "Terraza",
+   "Apta crédito",
+   "Gas natural",
+   "Agua corriente",
+   "Cloacas",
+   "Luz",
+   "Asfalto"
+  ],
+  "nota": "",
+  "ajuste": "",
+  "texto": "Ideal inversor. Complejo de 7 locales en planta baja, uno de ellos con amplio depósito, completando una superficie de 100 m2 (u$100.000.-), dos locales de 48 m2 cada uno (u$65.000.-C/U), otros dos locales de 44 m2 cada uno (u$75.000.- C/U), 2 locales unidos en esquina con una superficie de 88 m2 (u$150.000.-) y en planta alta, 3 departamentos, uno de 3 ambientes de 46 m2 (u$70.000.-) y dos departamentos de 2 ambientes, uno de 42 m2 (u$65.000.-) y el otro de 35 m2 (u$60.000.-), toda la superficie con terraza compartida.\nAPTO CRÉDITO.",
+  "lat": null,
+  "lng": null,
+  "video": "",
+  "ml": "MLA1763083619",
+  "fotos": [
+   [
+    "01",
+    1200,
+    900
+   ],
+   [
+    "02",
+    900,
+    1200
+   ],
+   [
+    "03",
+    1200,
+    900
+   ],
+   [
+    "04",
+    1200,
+    900
+   ],
+   [
+    "05",
+    900,
+    1200
+   ],
+   [
+    "06",
+    900,
+    1200
+   ]
+  ]
+ },
+ {
+  "id": 83715,
+  "cod": "5219",
+  "op": "Venta",
+  "tipo": "Dúplex",
+  "amb": "3",
+  "titulo": "DUPLEX 3 AMBIENTES EN COMPLEJO",
+  "calle": "San Guillermo",
+  "altura": 7600,
+  "loc": "Martín Coronado",
+  "partido": "Tres De Febrero",
+  "moneda": "USD",
+  "precio": 85000,
+  "expensas": null,
+  "m2": 100,
+  "terreno": 120,
+  "dorm": 2,
+  "banos": 2,
+  "coch": 1,
+  "antig": null,
+  "servicios": [
+   "Patio",
+   "Balcón",
+   "Gas natural",
+   "Agua corriente",
+   "Cloacas",
+   "Luz",
+   "Asfalto"
+  ],
+  "nota": "",
+  "ajuste": "",
+  "texto": "Duplex en complejo cerrado, seguridad.\nComodidades: Planta baja posee toilete, cocina comedor, patio.\nPlanta alta: dos dormitorios con placard, baño completo sin bañera\nEntrada de auto",
+  "lat": -34.5804,
+  "lng": -58.5942,
+  "video": "",
+  "ml": "MLA1763070705",
+  "fotos": [
+   [
+    "01",
+    1200,
+    900
+   ],
+   [
+    "02",
+    900,
+    1200
+   ],
+   [
+    "03",
+    900,
+    1200
+   ],
+   [
+    "04",
+    900,
+    1200
+   ],
+   [
+    "05",
+    900,
+    1200
+   ],
+   [
+    "06",
+    900,
+    1200
+   ],
+   [
+    "07",
+    900,
+    1200
+   ],
+   [
+    "08",
+    900,
+    1200
+   ],
+   [
+    "09",
+    1200,
+    900
+   ],
+   [
+    "10",
+    900,
+    1200
+   ],
+   [
+    "11",
+    1200,
+    900
+   ]
+  ]
+ },
+ {
+  "id": 83556,
+  "cod": "5218",
+  "op": "Venta",
+  "tipo": "Casa",
+  "amb": "3",
+  "titulo": "CASA 3 AMBIENTES EN MUY BUENA UBICACION",
+  "calle": "Victor Hugo",
+  "altura": 5500,
+  "loc": "Villa Bosch",
+  "partido": "Tres De Febrero",
+  "moneda": "USD",
+  "precio": 160000,
+  "expensas": null,
+  "m2": 81,
+  "terreno": 130,
+  "dorm": 2,
+  "banos": 1,
+  "coch": 1,
+  "antig": null,
+  "servicios": [
+   "Patio",
+   "Gas natural",
+   "Agua corriente",
+   "Cloacas",
+   "Luz",
+   "Asfalto"
+  ],
+  "nota": "",
+  "ajuste": "",
+  "texto": "Casa ubicada a pocas cuadras de la estación de Villa Bosch, todo en planta baja.\nCuenta con cocina living comedor integrados, baño completo, dos dormitorios, uno con placard, patio con parrilla, cochera semi cubierta.",
+  "lat": -34.5863,
+  "lng": -58.5712,
+  "video": "",
+  "ml": "MLA1763057929",
+  "fotos": [
+   [
+    "01",
+    1200,
+    900
+   ],
+   [
+    "02",
+    1200,
+    900
+   ],
+   [
+    "03",
+    1200,
+    900
+   ],
+   [
+    "04",
+    1200,
+    900
+   ],
+   [
+    "05",
+    1200,
+    900
+   ],
+   [
+    "06",
+    1200,
+    900
+   ],
+   [
+    "07",
+    1200,
+    900
+   ],
+   [
+    "08",
+    1200,
+    900
+   ],
+   [
+    "09",
+    1200,
+    900
+   ],
+   [
+    "10",
+    1200,
+    900
+   ],
+   [
+    "11",
+    1200,
+    900
+   ],
+   [
+    "12",
+    1200,
+    900
+   ],
+   [
+    "13",
+    1200,
+    900
+   ]
+  ]
+ },
+ {
+  "id": 83546,
+  "cod": "5217",
+  "op": "Venta",
+  "tipo": "Dúplex",
+  "amb": "3",
+  "titulo": "DUPLEX 3 AMBIENTES CON GARAGE",
+  "calle": "Victor Hugo",
+  "altura": 5200,
+  "loc": "Villa Bosch",
+  "partido": "Tres De Febrero",
+  "moneda": "USD",
+  "precio": 145000,
+  "expensas": null,
+  "m2": 100,
+  "terreno": 120,
+  "dorm": 2,
+  "banos": 2,
+  "coch": 1,
+  "antig": null,
+  "servicios": [
+   "Patio",
+   "Balcón",
+   "Gas natural",
+   "Agua corriente",
+   "Cloacas",
+   "Luz",
+   "Asfalto"
+  ],
+  "nota": "",
+  "ajuste": "",
+  "texto": "Hermoso duplex 3 ambientes a tres cuadras de la estación de Villa Bosch.\nCOMODIDADES: Planta baja: Consta de living comedor, cocina, baño completo\nPlanta alta: dos dormitorios con placard, baño completo\npatio y cochera.",
+  "lat": null,
+  "lng": null,
+  "video": "",
+  "ml": "MLA1763109595",
+  "fotos": [
+   [
+    "01",
+    1200,
+    900
+   ],
+   [
+    "02",
+    1200,
+    900
+   ],
+   [
+    "03",
+    1200,
+    900
+   ],
+   [
+    "04",
+    1200,
+    900
+   ],
+   [
+    "05",
+    1200,
+    900
+   ],
+   [
+    "06",
+    1200,
+    900
+   ],
+   [
+    "07",
+    1200,
+    900
+   ],
+   [
+    "08",
+    1200,
+    900
+   ],
+   [
+    "09",
+    1200,
+    900
+   ],
+   [
+    "10",
+    1200,
+    900
+   ],
+   [
+    "11",
+    1200,
+    900
+   ],
+   [
+    "12",
+    1200,
+    900
+   ],
+   [
+    "13",
+    1200,
+    900
+   ],
+   [
+    "14",
+    1200,
+    900
+   ],
+   [
+    "15",
+    1200,
+    900
+   ],
+   [
+    "16",
+    900,
+    1200
+   ]
+  ]
+ },
+ {
+  "id": 83506,
+  "cod": "5217",
+  "op": "Venta",
+  "tipo": "PH",
+  "amb": "2",
+  "titulo": "DEPARTAMENTO TIPO PH 2 AMBIENTES",
+  "calle": "Lagorio",
+  "altura": 1000,
+  "loc": "Villa Bosch",
+  "partido": "Tres De Febrero",
+  "moneda": "USD",
+  "precio": 65000,
+  "expensas": null,
+  "m2": 54,
+  "terreno": 64,
+  "dorm": 1,
+  "banos": 1,
+  "coch": null,
+  "antig": null,
+  "servicios": [
+   "Terraza",
+   "Gas natural",
+   "Agua corriente",
+   "Cloacas",
+   "Luz",
+   "Asfalto"
+  ],
+  "nota": "",
+  "ajuste": "",
+  "texto": "Amplio departamento tipo PH en primer piso por escalera al frente, cuenta con cocina living comedor integrados, una habitación con placard, un baño completo, un hall de distribución con placard, lavadero interno con acceso por escalera y salida a la terraza con depósito guarda herramientas.",
+  "lat": null,
+  "lng": null,
+  "video": "",
+  "ml": "MLA1763109587",
+  "fotos": [
+   [
+    "01",
+    900,
+    1200
+   ],
+   [
+    "02",
+    1200,
+    900
+   ],
+   [
+    "03",
+    1200,
+    900
+   ],
+   [
+    "04",
+    1200,
+    900
+   ],
+   [
+    "05",
+    900,
+    1200
+   ],
+   [
+    "06",
+    900,
+    1200
+   ],
+   [
+    "07",
+    900,
+    1200
+   ],
+   [
+    "08",
+    1200,
+    900
+   ],
+   [
+    "09",
+    900,
+    1200
+   ],
+   [
+    "10",
+    900,
+    1200
+   ],
+   [
+    "11",
+    1200,
+    900
+   ],
+   [
+    "12",
+    1200,
+    900
+   ],
+   [
+    "13",
+    1200,
+    900
+   ],
+   [
+    "14",
+    900,
+    1200
+   ],
+   [
+    "15",
+    1200,
+    900
+   ]
+  ]
+ },
+ {
+  "id": 83472,
+  "cod": "5216",
+  "op": "Venta",
+  "tipo": "Departamento",
+  "amb": "3",
+  "titulo": "HERMOSO DEPARTAMENTO 3 AMBIENTES CON COCHERA",
+  "calle": "Gaucho Cruz",
+  "altura": 5200,
+  "loc": "Villa Bosch",
+  "partido": "Tres De Febrero",
+  "moneda": "USD",
+  "precio": 130000,
+  "expensas": null,
+  "m2": 61,
+  "terreno": 65,
+  "dorm": 2,
+  "banos": 1,
+  "coch": 1,
+  "antig": null,
+  "servicios": [
+   "Balcón",
+   "Ascensor",
+   "Gas natural",
+   "Agua corriente",
+   "Cloacas",
+   "Luz",
+   "Asfalto"
+  ],
+  "nota": "",
+  "ajuste": "",
+  "texto": "Hermoso departamento , muy buena ubicación, cuenta con cocina comedor integrados con balcón, baño completo, 2 habitaciones con placard, cochera para un vehículo..",
+  "lat": -34.5884,
+  "lng": -58.5694,
+  "video": "",
+  "ml": "MLA1763070687",
+  "fotos": [
+   [
+    "01",
+    900,
+    1200
+   ],
+   [
+    "02",
+    1200,
+    900
+   ],
+   [
+    "03",
+    1200,
+    900
+   ],
+   [
+    "04",
+    1200,
+    900
+   ],
+   [
+    "05",
+    1200,
+    900
+   ],
+   [
+    "06",
+    1200,
+    900
+   ],
+   [
+    "07",
+    1200,
+    900
+   ],
+   [
+    "08",
+    1200,
+    900
+   ]
+  ]
+ },
+ {
+  "id": 83458,
+  "cod": "5215",
+  "op": "Venta",
+  "tipo": "Casa",
+  "amb": "4",
+  "titulo": "CASA EN LOTE 10 X 20 3 AMBIENTES",
+  "calle": "Jose Morganti",
+  "altura": 8300,
+  "loc": "Loma Hermosa",
+  "partido": "Tres De Febrero",
+  "moneda": "USD",
+  "precio": 115000,
+  "expensas": null,
+  "m2": 192,
+  "terreno": 400,
+  "dorm": 3,
+  "banos": 2,
+  "coch": 2,
+  "antig": null,
+  "servicios": [
+   "Patio",
+   "Jardín",
+   "Terraza",
+   "Gas natural",
+   "Agua corriente",
+   "Cloacas",
+   "Luz",
+   "Asfalto"
+  ],
+  "nota": "",
+  "ajuste": "",
+  "texto": "Casa en muy buen estado en una planta, cuenta con amplio jardin al frente, 3 dormitorios, 2 baños completos, cocina comedor, living, amplio jardin al frente. Al fondo, patio con verde, quincho y lavadero.. Garage para 2 vehículos.",
+  "lat": -34.5721,
+  "lng": -58.598,
+  "video": "",
+  "ml": "MLA1763427613",
+  "fotos": [
+   [
+    "01",
+    674,
+    1200
+   ],
+   [
+    "02",
+    674,
+    1200
+   ],
+   [
+    "03",
+    674,
+    1200
+   ],
+   [
+    "04",
+    674,
+    1200
+   ],
+   [
+    "05",
+    674,
+    1200
+   ],
+   [
+    "06",
+    674,
+    1200
+   ],
+   [
+    "07",
+    674,
+    1200
+   ],
+   [
+    "08",
+    674,
+    1200
+   ],
+   [
+    "09",
+    674,
+    1200
+   ],
+   [
+    "10",
+    674,
+    1200
+   ],
+   [
+    "11",
+    674,
+    1200
+   ],
+   [
+    "12",
+    674,
+    1200
+   ],
+   [
+    "13",
+    674,
+    1200
+   ],
+   [
+    "14",
+    674,
+    1200
+   ],
+   [
+    "15",
+    674,
+    1200
+   ],
+   [
+    "16",
+    674,
+    1200
+   ],
+   [
+    "17",
+    674,
+    1200
+   ],
+   [
+    "18",
+    674,
+    1200
+   ],
+   [
+    "19",
+    674,
+    1200
+   ],
+   [
+    "20",
+    674,
+    1200
+   ]
+  ]
+ },
+ {
+  "id": 83456,
+  "cod": "5214",
+  "op": "Venta",
+  "tipo": "Casa",
+  "amb": "3",
+  "titulo": "CASA EN MUY BUEN ESTADO 3 AMBIENTES",
+  "calle": "L. N. Alem",
+  "altura": 7500,
+  "loc": "Martín Coronado",
+  "partido": "Tres De Febrero",
+  "moneda": "USD",
+  "precio": 155000,
+  "expensas": null,
+  "m2": 100,
+  "terreno": 200,
+  "dorm": 2,
+  "banos": 1,
+  "coch": 1,
+  "antig": null,
+  "servicios": [
+   "Patio",
+   "Jardín",
+   "Terraza",
+   "Gas natural",
+   "Agua corriente",
+   "Cloacas",
+   "Luz",
+   "Asfalto"
+  ],
+  "nota": "",
+  "ajuste": "",
+  "texto": "Hermosa casa en muy buen estado, en una sola planta. Cuenta con living comedor, cocina comedor independiente, un baño , 2 habitaciones, patio , lavadero, quincho, terraza, garage..",
+  "lat": -34.5836,
+  "lng": -58.5955,
+  "video": "",
+  "ml": "MLA1763415171",
+  "fotos": [
+   [
+    "01",
+    674,
+    1200
+   ],
+   [
+    "02",
+    674,
+    1200
+   ],
+   [
+    "03",
+    674,
+    1200
+   ],
+   [
+    "04",
+    674,
+    1200
+   ],
+   [
+    "05",
+    674,
+    1200
+   ],
+   [
+    "06",
+    674,
+    1200
+   ],
+   [
+    "07",
+    674,
+    1200
+   ],
+   [
+    "08",
+    674,
+    1200
+   ],
+   [
+    "09",
+    674,
+    1200
+   ],
+   [
+    "10",
+    674,
+    1200
+   ],
+   [
+    "11",
+    674,
+    1200
+   ],
+   [
+    "12",
+    674,
+    1200
+   ],
+   [
+    "13",
+    674,
+    1200
+   ],
+   [
+    "14",
+    674,
+    1200
+   ],
+   [
+    "15",
+    674,
+    1200
+   ],
+   [
+    "16",
+    674,
+    1200
+   ],
+   [
+    "17",
+    674,
+    1200
+   ],
+   [
+    "18",
+    674,
+    1200
+   ]
+  ]
+ },
+ {
+  "id": 83138,
+  "cod": "5025",
+  "op": "Venta",
+  "tipo": "Casa",
+  "amb": "3",
+  "titulo": "CASA 3 AMBIENTES CON GALPON A REFACCIONAR",
+  "calle": "Campo de Mayo",
+  "altura": 5900,
+  "loc": "Villa Bosch",
+  "partido": "Tres De Febrero",
+  "moneda": "USD",
+  "precio": 130000,
+  "expensas": null,
+  "m2": 100,
+  "terreno": 360,
+  "dorm": 2,
+  "banos": 1,
+  "coch": 1,
+  "antig": null,
+  "servicios": [
+   "Patio",
+   "Gas natural",
+   "Agua corriente",
+   "Cloacas",
+   "Luz",
+   "Asfalto"
+  ],
+  "nota": "",
+  "ajuste": "",
+  "texto": "Casa a refaccionar, dos dormitorios, cocina, comedor, living, patio, galpon.\n10 x 36 mts2 terreno aproximadamente.",
+  "lat": -34.5879,
+  "lng": -58.5799,
+  "video": "",
+  "ml": "MLA1763415163",
+  "fotos": [
+   [
+    "01",
+    1200,
+    900
+   ]
+  ]
+ },
+ {
+  "id": 81629,
+  "cod": "5194",
+  "op": "Venta",
+  "tipo": "Casa",
+  "amb": "4",
+  "titulo": "CASA REMODELADA EN PRIMER PISO 2 PLANTAS",
+  "calle": "Sargento Palma",
+  "altura": 1400,
+  "loc": "Villa Bosch",
+  "partido": "Tres De Febrero",
+  "moneda": "USD",
+  "precio": 158000,
+  "expensas": null,
+  "m2": 160,
+  "terreno": 220,
+  "dorm": 3,
+  "banos": 2,
+  "coch": null,
+  "antig": null,
+  "servicios": [
+   "Patio",
+   "Terraza",
+   "Lavadero",
+   "Gas natural",
+   "Agua corriente",
+   "Cloacas",
+   "Luz",
+   "Asfalto"
+  ],
+  "nota": "",
+  "ajuste": "",
+  "texto": "Amplia y hermosa casa en primer piso, distribuida en 2 plantas. Primer piso Amplia cocina independiente, comedor diario, living, baño completo, patio.\n2° piso Play Room con baño, terraza.",
+  "lat": -34.5859,
+  "lng": -58.5837,
+  "video": "",
+  "ml": "MLA1763427597",
+  "fotos": [
+   [
+    "01",
+    674,
+    1200
+   ],
+   [
+    "02",
+    674,
+    1200
+   ],
+   [
+    "03",
+    674,
+    1200
+   ],
+   [
+    "04",
+    674,
+    1200
+   ],
+   [
+    "05",
+    674,
+    1200
+   ],
+   [
+    "06",
+    674,
+    1200
+   ],
+   [
+    "07",
+    674,
+    1200
+   ],
+   [
+    "08",
+    674,
+    1200
+   ],
+   [
+    "09",
+    674,
+    1200
+   ],
+   [
+    "10",
+    674,
+    1200
+   ],
+   [
+    "11",
+    674,
+    1200
+   ],
+   [
+    "12",
+    674,
+    1200
+   ],
+   [
+    "13",
+    674,
+    1200
+   ],
+   [
+    "14",
+    674,
+    1200
+   ],
+   [
+    "15",
+    674,
+    1200
+   ],
+   [
+    "16",
+    674,
+    1200
+   ],
+   [
+    "17",
+    674,
+    1200
+   ],
+   [
+    "18",
+    674,
+    1200
+   ],
+   [
+    "19",
+    674,
+    1200
+   ],
+   [
+    "20",
+    674,
+    1200
+   ]
+  ]
+ },
+ {
+  "id": 81560,
+  "cod": "5193",
+  "op": "Venta",
+  "tipo": "Casa",
+  "amb": "5+",
+  "titulo": "HERMOSA CASA EN EXCELENTE UBICACION",
+  "calle": "Segundo Sombra",
+  "altura": 5300,
+  "loc": "Villa Bosch",
+  "partido": "Tres De Febrero",
+  "moneda": "USD",
+  "precio": 700000,
+  "expensas": null,
+  "m2": 282,
+  "terreno": 533,
+  "dorm": 4,
+  "banos": 4,
+  "coch": 1,
+  "antig": null,
+  "servicios": [
+   "Pileta",
+   "Quincho",
+   "Patio",
+   "Jardín",
+   "Balcón",
+   "Terraza",
+   "Solárium",
+   "Lavadero",
+   "Calefacción",
+   "Gas natural",
+   "Agua corriente",
+   "Cloacas",
+   "Luz",
+   "Asfalto"
+  ],
+  "nota": "",
+  "ajuste": "",
+  "texto": "Hermosa casa de 6 ambientes con amplio parque y cochera cubierta. Excelente ubicación a 3 cuadras de la Estación de la Línea Urquiza y de fácil acceso a Gral. Paz. Lote 11.69m2 x 46m2. Excelente estado. Luminosa y moderna. Superficie cubierta 282.40 m2. Detalles de categoría: Cortinas de aluminio eléctricas, aberturas A30, ventanas de aluminio DVH, radiadores y aire acondicionado frio/calor en todos los ambientes. Consta de tres plantas:\nPlanta Baja: Amplio living comedor, cocina con desayunador, dormitorio en suite, toilette de recepción. Importante cochera cubierta con aire acondicionado y radiador. Parque con parrilla, horno de barro, piscina y lavadero con baño completo.\n1º Piso: Dormitorio principal en Suite, 2 amplios dormitorios con placard, baño completo y acceso a un amplio balcón terraza\n2º Piso: amplia terraza",
+  "lat": -34.5878,
+  "lng": -58.5698,
+  "video": "https://youtu.be/2NZ6-21yaXE",
+  "ml": "MLA1763389471",
+  "fotos": [
+   [
+    "01",
+    1200,
+    900
+   ],
+   [
+    "02",
+    1200,
+    900
+   ],
+   [
+    "03",
+    1200,
+    900
+   ],
+   [
+    "04",
+    1200,
+    900
+   ],
+   [
+    "05",
+    1200,
+    900
+   ],
+   [
+    "06",
+    1200,
+    900
+   ],
+   [
+    "07",
+    1200,
+    900
+   ],
+   [
+    "08",
+    1200,
+    900
+   ],
+   [
+    "09",
+    1200,
+    900
+   ],
+   [
+    "10",
+    1200,
+    900
+   ],
+   [
+    "11",
+    1200,
+    900
+   ],
+   [
+    "12",
+    1200,
+    900
+   ],
+   [
+    "13",
+    1200,
+    900
+   ],
+   [
+    "14",
+    1200,
+    900
+   ],
+   [
+    "15",
+    1200,
+    900
+   ],
+   [
+    "16",
+    1200,
+    900
+   ],
+   [
+    "17",
+    1200,
+    900
+   ],
+   [
+    "18",
+    1200,
+    900
+   ],
+   [
+    "19",
+    1200,
+    900
+   ],
+   [
+    "20",
+    1200,
+    900
+   ]
+  ]
+ },
+ {
+  "id": 81421,
+  "cod": "5166",
+  "op": "Venta",
+  "tipo": "Casa",
+  "amb": "3",
+  "titulo": "CASA 3 AMBIENTES CON FONDO LIBRE Y GARAGE",
+  "calle": "Rio Salado",
+  "altura": 8600,
+  "loc": "Loma Hermosa",
+  "partido": "General San Martín",
+  "moneda": "USD",
+  "precio": 85000,
+  "expensas": null,
+  "m2": 95,
+  "terreno": 230,
+  "dorm": 2,
+  "banos": 1,
+  "coch": 1,
+  "antig": null,
+  "servicios": [
+   "Pileta",
+   "Patio",
+   "Jardín",
+   "Gas natural",
+   "Agua corriente",
+   "Cloacas",
+   "Luz",
+   "Asfalto"
+  ],
+  "nota": "",
+  "ajuste": "",
+  "texto": "Casa de 3 ambientes, cercana a Ruta 8 y a Av Márquez. Cuenta con pequeño jardín al frente, entrada a amplio Living, Cocina comedor integrados a través de pasa platos. Hall de distribución para pasar a baño completo con receptáculo en la ducha y Dos dormitorios de generosas dimensiones. Por la cocina acceso interno al garage. En el fondo patio semi techado y amplio verde con pileta.",
+  "lat": -34.5678,
+  "lng": -58.5972,
+  "video": "",
+  "ml": "MLA3233162864",
+  "fotos": [
+   [
+    "01",
+    1200,
+    900
+   ],
+   [
+    "02",
+    1200,
+    900
+   ],
+   [
+    "03",
+    1200,
+    900
+   ],
+   [
+    "04",
+    1200,
+    900
+   ],
+   [
+    "05",
+    1200,
+    900
+   ],
+   [
+    "06",
+    1200,
+    900
+   ],
+   [
+    "07",
+    1200,
+    900
+   ],
+   [
+    "08",
+    1200,
+    900
+   ],
+   [
+    "09",
+    900,
+    1200
+   ],
+   [
+    "10",
+    1200,
+    900
+   ],
+   [
+    "11",
+    1200,
+    900
+   ],
+   [
+    "12",
+    1200,
+    900
+   ],
+   [
+    "13",
+    1200,
+    900
+   ]
+  ]
+ },
+ {
+  "id": 80984,
+  "cod": "5188",
+  "op": "Venta",
+  "tipo": "Departamento",
+  "amb": "2",
+  "titulo": "2 DEPARTAMENTOS EN BLOCK DE 2 AMBIENTES",
+  "calle": "Avenida 41",
+  "altura": 600,
+  "loc": "Santa Teresita",
+  "partido": "Santa Teresita",
+  "moneda": "USD",
+  "precio": 105000,
+  "expensas": null,
+  "m2": 72,
+  "terreno": 90,
+  "dorm": 1,
+  "banos": 1,
+  "coch": 1,
+  "antig": 30,
+  "servicios": [
+   "Jardín",
+   "Gas natural",
+   "Agua corriente",
+   "Cloacas",
+   "Luz",
+   "Asfalto"
+  ],
+  "nota": "",
+  "ajuste": "",
+  "texto": "2 Locales comerciales acondicionados a 2 departamentos de 2 ambientes cada uno.\nCocina, living comedor, baño completo, fondo parquizado, cochera. Ubicado sobre avenida comercial a 6 cuadras del mar.",
+  "lat": -36.5439,
+  "lng": -56.6984,
+  "video": "",
+  "ml": "MLA3233214132",
+  "fotos": [
+   [
+    "01",
+    1200,
+    900
+   ],
+   [
+    "02",
+    1200,
+    900
+   ],
+   [
+    "03",
+    1200,
+    900
+   ],
+   [
+    "04",
+    1200,
+    900
+   ],
+   [
+    "05",
+    1200,
+    900
+   ],
+   [
+    "06",
+    1200,
+    900
+   ],
+   [
+    "07",
+    1200,
+    900
+   ],
+   [
+    "08",
+    1200,
+    900
+   ],
+   [
+    "09",
+    1200,
+    900
+   ],
+   [
+    "10",
+    1200,
+    900
+   ],
+   [
+    "11",
+    1200,
+    900
+   ],
+   [
+    "12",
+    1200,
+    900
+   ],
+   [
+    "13",
+    1200,
+    900
+   ],
+   [
+    "14",
+    1200,
+    900
+   ],
+   [
+    "15",
+    1200,
+    900
+   ],
+   [
+    "16",
+    1200,
+    900
+   ],
+   [
+    "17",
+    1200,
+    900
+   ]
+  ]
+ },
+ {
+  "id": 80738,
+  "cod": "5176",
+  "op": "Venta",
+  "tipo": "Casa",
+  "amb": "3",
+  "titulo": "CASA 3 AMB EN MADARIAGA",
+  "calle": "Moreno",
+  "altura": 500,
+  "loc": "General Madariaga",
+  "partido": "General Madariaga",
+  "moneda": "USD",
+  "precio": 100000,
+  "expensas": null,
+  "m2": 90,
+  "terreno": 200,
+  "dorm": 2,
+  "banos": 1,
+  "coch": 1,
+  "antig": null,
+  "servicios": [
+   "Gas natural",
+   "Agua corriente",
+   "Cloacas",
+   "Luz",
+   "Asfalto"
+  ],
+  "nota": "",
+  "ajuste": "",
+  "texto": "A solamente 20 minutos de Pinamar, Casa en esquina de 3 ambientes, 2 dormitorios, living, comedor diario, cocina independiente, baño completo, amplio parque con entrada para vehiculos.",
+  "lat": -36.9936,
+  "lng": -57.1412,
+  "video": "",
+  "ml": "MLA3233175774",
+  "fotos": [
+   [
+    "01",
+    902,
+    1200
+   ],
+   [
+    "02",
+    902,
+    1200
+   ],
+   [
+    "03",
+    902,
+    1200
+   ],
+   [
+    "04",
+    902,
+    1200
+   ],
+   [
+    "05",
+    902,
+    1200
+   ],
+   [
+    "06",
+    902,
+    1200
+   ],
+   [
+    "07",
+    902,
+    1200
+   ],
+   [
+    "08",
+    902,
+    1200
+   ],
+   [
+    "09",
+    902,
+    1200
+   ],
+   [
+    "10",
+    902,
+    1200
+   ],
+   [
+    "11",
+    902,
+    1200
+   ],
+   [
+    "12",
+    902,
+    1200
+   ],
+   [
+    "13",
+    902,
+    1200
+   ],
+   [
+    "14",
+    902,
+    1200
+   ],
+   [
+    "15",
+    902,
+    1200
+   ],
+   [
+    "16",
+    902,
+    1200
+   ],
+   [
+    "17",
+    902,
+    1200
+   ],
+   [
+    "18",
+    902,
+    1200
+   ]
+  ]
+ },
+ {
+  "id": 80061,
+  "cod": "5166",
+  "op": "Venta",
+  "tipo": "Chalet",
+  "amb": "4",
+  "titulo": "HERMOSA CASA  4 AMBIENTES CON COCHERA",
+  "calle": "Suipacha",
+  "altura": 2000,
+  "loc": "Martín Coronado",
+  "partido": "Tres De Febrero",
+  "moneda": "USD",
+  "precio": 200000,
+  "expensas": null,
+  "m2": 100,
+  "terreno": 583,
+  "dorm": 3,
+  "banos": 2,
+  "coch": 2,
+  "antig": null,
+  "servicios": [
+   "Pileta",
+   "Jardín",
+   "Gas natural",
+   "Agua corriente",
+   "Cloacas",
+   "Luz",
+   "Asfalto"
+  ],
+  "nota": "",
+  "ajuste": "",
+  "texto": "Hermoso terreno en Martin Coronado, con dos propiedades ideal multifamiliar! en el lote de adelante casa en con cocina. Living comedor. comedor, tres dormitorios con placard, dos baños completos con receptáculo. Amplio jardín al fondo con verde y pileta embutida. Cochera para 2 autos, una descubierta y la otra techada.\nEn la parte de atrás, casa tipo loft, con dos dormitorios, amplia cocina comedor y baño completo\nA dos cuadras de la estación y frente al Carrefour de Coronado, excelente ubicación.",
+  "lat": -34.5874,
+  "lng": -58.5927,
+  "video": "",
+  "ml": "MLA1762975847",
+  "fotos": [
+   [
+    "01",
+    1200,
+    900
+   ],
+   [
+    "02",
+    1200,
+    900
+   ],
+   [
+    "03",
+    1200,
+    900
+   ],
+   [
+    "04",
+    1200,
+    900
+   ],
+   [
+    "05",
+    1200,
+    900
+   ],
+   [
+    "06",
+    1200,
+    900
+   ],
+   [
+    "07",
+    1200,
+    900
+   ],
+   [
+    "08",
+    1200,
+    900
+   ],
+   [
+    "09",
+    1200,
+    900
+   ],
+   [
+    "10",
+    1200,
+    900
+   ],
+   [
+    "11",
+    1200,
+    900
+   ],
+   [
+    "12",
+    1200,
+    900
+   ],
+   [
+    "13",
+    1200,
+    900
+   ],
+   [
+    "14",
+    1200,
+    900
+   ],
+   [
+    "15",
+    674,
+    1200
+   ],
+   [
+    "16",
+    674,
+    1200
+   ],
+   [
+    "17",
+    674,
+    1200
+   ],
+   [
+    "18",
+    674,
+    1200
+   ],
+   [
+    "19",
+    674,
+    1200
+   ]
+  ]
+ },
+ {
+  "id": 79436,
+  "cod": "5160",
+  "op": "Venta",
+  "tipo": "Casa",
+  "amb": "4",
+  "titulo": "AMPLIO GALPÓN Y HERMOSA CASA EN PLANTA ALTA",
+  "calle": "Pastor Luna",
+  "altura": 7700,
+  "loc": "Villa Bosch",
+  "partido": "Tres De Febrero",
+  "moneda": "USD",
+  "precio": 250000,
+  "expensas": null,
+  "m2": 160,
+  "terreno": 200,
+  "dorm": 3,
+  "banos": 2,
+  "coch": null,
+  "antig": null,
+  "servicios": [
+   "Patio",
+   "Gas natural",
+   "Agua corriente",
+   "Cloacas",
+   "Luz",
+   "Asfalto"
+  ],
+  "nota": "",
+  "ajuste": "",
+  "texto": "Propiedad en venta, 2 plantas.\nPlanta Baja: Galpón amplio múltiple destino, con baño.\nPlanta Alta: Hermosa casa con cocina comedor diario, living comedor, 2 baños completos, habitación principal, 2 habitaciones secundarias, patio-terraza con lavadero cubierto.\nVenta en block o por separado.\nCasa: U$110.000.-\nGalpón: U$160.000.-\nEn Block: U$270.000.-",
+  "lat": -34.6083,
+  "lng": -58.3712,
+  "video": "",
+  "ml": "MLA3233214124",
+  "fotos": [
+   [
+    "01",
+    1200,
+    900
+   ],
+   [
+    "02",
+    1200,
+    900
+   ],
+   [
+    "03",
+    1200,
+    900
+   ],
+   [
+    "04",
+    1200,
+    900
+   ],
+   [
+    "05",
+    1200,
+    900
+   ],
+   [
+    "06",
+    1200,
+    900
+   ],
+   [
+    "07",
+    900,
+    1200
+   ],
+   [
+    "08",
+    1200,
+    900
+   ],
+   [
+    "09",
+    1200,
+    900
+   ],
+   [
+    "10",
+    1200,
+    900
+   ],
+   [
+    "11",
+    1200,
+    900
+   ],
+   [
+    "12",
+    1200,
+    900
+   ],
+   [
+    "13",
+    1200,
+    900
+   ],
+   [
+    "14",
+    1200,
+    900
+   ],
+   [
+    "15",
+    1200,
+    900
+   ],
+   [
+    "16",
+    1200,
+    900
+   ]
+  ]
+ },
+ {
+  "id": 79435,
+  "cod": "5159",
+  "op": "Venta",
+  "tipo": "Galpón",
+  "amb": "",
+  "titulo": "GALPON 500 MTS2",
+  "calle": "Avenida Eva Peron",
+  "altura": 3100,
+  "loc": "Villa Libertad",
+  "partido": "General San Martín",
+  "moneda": "USD",
+  "precio": 340000,
+  "expensas": null,
+  "m2": 460,
+  "terreno": 460,
+  "dorm": null,
+  "banos": 1,
+  "coch": null,
+  "antig": null,
+  "servicios": [
+   "Gas natural",
+   "Agua corriente",
+   "Cloacas",
+   "Luz",
+   "Asfalto"
+  ],
+  "nota": "",
+  "ajuste": "",
+  "texto": "Galpón de 330 mts2 sobre importante avenida a 15 minutos de la Avenida General Paz. Sobre lote de 10 x 33 mts. Vestuario con baño y ducha, 130 m2 de oficinas. Loza de altura y también en parte trasera con techo parabólico. Apto múltiples usos.\nSe escuchan ofertas.",
+  "lat": -34.579,
+  "lng": -58.562,
+  "video": "",
+  "ml": "MLA3233214120",
+  "fotos": [
+   [
+    "01",
+    1200,
+    900
+   ],
+   [
+    "02",
+    1200,
+    900
+   ],
+   [
+    "03",
+    1200,
+    900
+   ],
+   [
+    "04",
+    1200,
+    900
+   ],
+   [
+    "05",
+    1200,
+    900
+   ],
+   [
+    "06",
+    900,
+    1200
+   ],
+   [
+    "07",
+    1200,
+    900
+   ],
+   [
+    "08",
+    1200,
+    900
+   ],
+   [
+    "09",
+    1200,
+    900
+   ],
+   [
+    "10",
+    1200,
+    900
+   ],
+   [
+    "11",
+    1200,
+    900
+   ],
+   [
+    "12",
+    1200,
+    900
+   ],
+   [
+    "13",
+    1200,
+    900
+   ],
+   [
+    "14",
+    900,
+    1200
+   ]
+  ]
+ },
+ {
+  "id": 79328,
+  "cod": "5157",
+  "op": "Venta",
+  "tipo": "Cochera",
+  "amb": "",
+  "titulo": "COCHERA SOBRE AVENIDA TRIUNVIRATO",
+  "calle": "Avenida Triunvirato",
+  "altura": 5600,
+  "loc": "Villa Bosch",
+  "partido": "Tres De Febrero",
+  "moneda": "USD",
+  "precio": 16000,
+  "expensas": null,
+  "m2": null,
+  "terreno": null,
+  "dorm": null,
+  "banos": null,
+  "coch": null,
+  "antig": null,
+  "servicios": [],
+  "nota": "",
+  "ajuste": "",
+  "texto": "Cochera 16 m2 apta camioneta sobre Avenida Triunvirato, entre José Hernández y Manuel Quintana, a metros de estación de servicio YPF.",
+  "lat": -34.5844,
+  "lng": -58.5711,
+  "video": "",
+  "ml": "MLA3233214110",
+  "fotos": []
+ },
+ {
+  "id": 78974,
+  "cod": "5138",
+  "op": "Venta",
+  "tipo": "Casa",
+  "amb": "5+",
+  "titulo": "AMPLIA Y HERMOSA CASA 5 AMBIENTES",
+  "calle": "Illia",
+  "altura": 900,
+  "loc": "Villa Bosch",
+  "partido": "Tres De Febrero",
+  "moneda": "USD",
+  "precio": 350000,
+  "expensas": null,
+  "m2": 240,
+  "terreno": 390,
+  "dorm": 4,
+  "banos": 4,
+  "coch": 2,
+  "antig": null,
+  "servicios": [
+   "Pileta",
+   "Quincho",
+   "Patio",
+   "Jardín",
+   "Balcón",
+   "Lavadero",
+   "Gas natural",
+   "Agua corriente",
+   "Cloacas",
+   "Luz",
+   "Asfalto"
+  ],
+  "nota": "",
+  "ajuste": "",
+  "texto": "Hermosa casa en excelente ubicación, a sólo 3 cuadras de la estación de Villa Bosch, del FF.CC. Urquiza, a 2 cuadras del centro comercial de Villa Bosch, a 1 cuadra del Colegio Pío XII. Ideal para familia con 2 o 3 hijos en edad escolar. \nLa casa cuenta en Planta Baja con un pequeño jardín al frente, se ingresa por puerta principal al living comedor y cocina comedor en L, por lo que la cocina es integrada , pero reservada. Tiene una habitación pequeña que da al frente y un baño Toilette. Desde la cocina se accede al jardín del fondo, donde se encuentra la piscina de 24 m2, hacia el frente y en un lateral , un garage cubierto para capacidad para 2 autos medianos. Al fondo en todo el ancho del terreno un quincho completo con cocina y baño con bañera.\nEn Planta Alta: 4 habitaciones con placard, una de ellas con vestidor, 2 con baños en suite, una sala de estar y otro baño completo.\nBalcón al frente. \nExcelente oportunidad !! \nConsultas a nuestro WhatsApp 1124693121",
+  "lat": -34.5872,
+  "lng": -58.5731,
+  "video": "",
+  "ml": "MLA3233201388",
+  "fotos": [
+   [
+    "01",
+    1200,
+    900
+   ],
+   [
+    "02",
+    1200,
+    900
+   ],
+   [
+    "03",
+    1200,
+    900
+   ],
+   [
+    "04",
+    1200,
+    900
+   ],
+   [
+    "05",
+    1200,
+    900
+   ],
+   [
+    "06",
+    900,
+    1200
+   ],
+   [
+    "07",
+    900,
+    1200
+   ],
+   [
+    "08",
+    1200,
+    900
+   ],
+   [
+    "09",
+    1200,
+    900
+   ],
+   [
+    "10",
+    1200,
+    900
+   ],
+   [
+    "11",
+    1200,
+    900
+   ],
+   [
+    "12",
+    900,
+    1200
+   ],
+   [
+    "13",
+    900,
+    1200
+   ],
+   [
+    "14",
+    1200,
+    900
+   ],
+   [
+    "15",
+    1200,
+    900
+   ],
+   [
+    "16",
+    900,
+    1200
+   ],
+   [
+    "17",
+    1200,
+    900
+   ],
+   [
+    "18",
+    1200,
+    900
+   ],
+   [
+    "19",
+    900,
+    1200
+   ],
+   [
+    "20",
+    900,
+    1200
+   ]
+  ]
+ },
+ {
+  "id": 78001,
+  "cod": "5125",
+  "op": "Venta",
+  "tipo": "Dúplex",
+  "amb": "4",
+  "titulo": "DUPLEX 4 AMBIENTES EN MUY BUEN ESTADO Y UBICACION",
+  "calle": "Carlos Echague",
+  "altura": 1300,
+  "loc": "Villa Bosch",
+  "partido": "Tres De Febrero",
+  "moneda": "USD",
+  "precio": 110000,
+  "expensas": null,
+  "m2": 100,
+  "terreno": 150,
+  "dorm": 3,
+  "banos": 2,
+  "coch": null,
+  "antig": 15,
+  "servicios": [
+   "Patio",
+   "Gas natural",
+   "Agua corriente",
+   "Cloacas",
+   "Luz",
+   "Asfalto"
+  ],
+  "nota": "",
+  "ajuste": "",
+  "texto": "Duplex en muy buen estado. Living comedor, comedor diario, cocina, 3 domitorios, 1 baño completo. 1 baño toilette, patio con parrilla y lavadero. Buena ubicación.",
+  "lat": -34.5874,
+  "lng": -58.5798,
+  "video": "",
+  "ml": "MLA3322776254",
+  "fotos": [
+   [
+    "01",
+    1200,
+    1200
+   ],
+   [
+    "02",
+    1200,
+    1200
+   ],
+   [
+    "03",
+    1200,
+    1200
+   ],
+   [
+    "04",
+    1200,
+    1200
+   ],
+   [
+    "05",
+    1200,
+    1200
+   ],
+   [
+    "06",
+    1200,
+    1200
+   ],
+   [
+    "07",
+    1200,
+    1200
+   ],
+   [
+    "08",
+    1200,
+    1200
+   ],
+   [
+    "09",
+    1200,
+    1200
+   ],
+   [
+    "10",
+    1200,
+    1200
+   ],
+   [
+    "11",
+    1200,
+    1200
+   ],
+   [
+    "12",
+    1200,
+    1200
+   ]
+  ]
+ },
+ {
+  "id": 76267,
+  "cod": "5098",
+  "op": "Venta",
+  "tipo": "Casa",
+  "amb": "4",
+  "titulo": "IMPORTANTE CASA EN ESQUINA",
+  "calle": "Panama",
+  "altura": 6900,
+  "loc": "Martín Coronado",
+  "partido": "Tres De Febrero",
+  "moneda": "USD",
+  "precio": 150000,
+  "expensas": null,
+  "m2": 130,
+  "terreno": 175,
+  "dorm": 3,
+  "banos": 1,
+  "coch": 2,
+  "antig": null,
+  "servicios": [
+   "Patio",
+   "Terraza",
+   "Gas natural",
+   "Agua corriente",
+   "Cloacas",
+   "Luz",
+   "Asfalto"
+  ],
+  "nota": "Acepta permuta depto 3 amb c/ cochera",
+  "ajuste": "",
+  "texto": "Importante casa en esquina , buena ubicación y en buen estado de conservación. \n3 dormitorios, cocina , living , un baño , patio y terraza. \nGarage con capacidad para 2 vehículos.\nAcepta permuta por departamento de 3 ambientes con cochera.",
+  "lat": -34.586,
+  "lng": -58.5888,
+  "video": "",
+  "ml": "MLA3322899636",
+  "fotos": [
+   [
+    "01",
+    1200,
+    674
+   ],
+   [
+    "02",
+    674,
+    1200
+   ],
+   [
+    "03",
+    674,
+    1200
+   ],
+   [
+    "04",
+    674,
+    1200
+   ],
+   [
+    "05",
+    674,
+    1200
+   ],
+   [
+    "06",
+    674,
+    1200
+   ],
+   [
+    "07",
+    674,
+    1200
+   ],
+   [
+    "08",
+    674,
+    1200
+   ],
+   [
+    "09",
+    674,
+    1200
+   ],
+   [
+    "10",
+    674,
+    1200
+   ],
+   [
+    "11",
+    674,
+    1200
+   ],
+   [
+    "12",
+    674,
+    1200
+   ],
+   [
+    "13",
+    674,
+    1200
+   ],
+   [
+    "14",
+    674,
+    1200
+   ]
+  ]
+ },
+ {
+  "id": 74297,
+  "cod": "5070",
+  "op": "Venta",
+  "tipo": "Casa",
+  "amb": "4",
+  "titulo": "CASA 4 AMB CON COCHERA",
+  "calle": "Av. Eva Peron",
+  "altura": 1600,
+  "loc": "Villa Lynch",
+  "partido": "General San Martín",
+  "moneda": "USD",
+  "precio": 180000,
+  "expensas": null,
+  "m2": 210,
+  "terreno": 220,
+  "dorm": 3,
+  "banos": 2,
+  "coch": 1,
+  "antig": null,
+  "servicios": [
+   "Quincho",
+   "Jardín",
+   "Terraza",
+   "Gas natural",
+   "Agua corriente",
+   "Cloacas",
+   "Luz",
+   "Asfalto"
+  ],
+  "nota": "",
+  "ajuste": "",
+  "texto": "IMPORTANTE CASA CON AMPLIOS AMBIENTES . \nPROPIEDAD EN DOS PLANTAS. EN PLANTA BAJA. , DOS DORMITORIOS , UN BAÑO COMPLETO , COCINA COMEDOR , LIVING COMEDOR , GARAGE CUBIERTO Y PASANTE , PATIO CON PARRILLA Y JARDIN.\nEN PLANTA ALTA , UN DORMITORIO CON BAÑO COMPLETO Y TERRAZA.",
+  "lat": -34.5903,
+  "lng": -58.5477,
+  "video": "",
+  "ml": "MLA3322899630",
+  "fotos": [
+   [
+    "01",
+    1200,
+    900
+   ],
+   [
+    "02",
+    900,
+    1200
+   ],
+   [
+    "03",
+    900,
+    1200
+   ],
+   [
+    "04",
+    900,
+    1200
+   ],
+   [
+    "05",
+    900,
+    1200
+   ],
+   [
+    "06",
+    900,
+    1200
+   ],
+   [
+    "07",
+    900,
+    1200
+   ],
+   [
+    "08",
+    900,
+    1200
+   ],
+   [
+    "09",
+    900,
+    1200
+   ],
+   [
+    "10",
+    900,
+    1200
+   ],
+   [
+    "11",
+    900,
+    1200
+   ],
+   [
+    "12",
+    900,
+    1200
+   ],
+   [
+    "13",
+    900,
+    1200
+   ],
+   [
+    "14",
+    900,
+    1200
+   ],
+   [
+    "15",
+    900,
+    1200
+   ],
+   [
+    "16",
+    900,
+    1200
+   ],
+   [
+    "17",
+    900,
+    1200
+   ],
+   [
+    "18",
+    900,
+    1200
+   ],
+   [
+    "19",
+    900,
+    1200
+   ],
+   [
+    "20",
+    900,
+    1200
+   ]
+  ]
+ },
+ {
+  "id": 73881,
+  "cod": "5068",
+  "op": "Venta",
+  "tipo": "Local",
+  "amb": "",
+  "titulo": "LOCAL",
+  "calle": "Blas Parera",
+  "altura": 1000,
+  "loc": "Villa Bosch",
+  "partido": "Tres De Febrero",
+  "moneda": "USD",
+  "precio": 180000,
+  "expensas": null,
+  "m2": 193,
+  "terreno": 193,
+  "dorm": null,
+  "banos": 2,
+  "coch": null,
+  "antig": null,
+  "servicios": [
+   "Gas natural",
+   "Agua corriente",
+   "Cloacas",
+   "Luz",
+   "Asfalto"
+  ],
+  "nota": "",
+  "ajuste": "",
+  "texto": "Local de 193 mts2, con oficina, cocicna y baños.",
+  "lat": -34.5817,
+  "lng": -58.5813,
+  "video": "",
+  "ml": "",
+  "fotos": [
+   [
+    "01",
+    1200,
+    674
+   ]
+  ]
+ },
+ {
+  "id": 73162,
+  "cod": "5062",
+  "op": "Venta",
+  "tipo": "Departamento",
+  "amb": "2",
+  "titulo": "DTO 2 AMB",
+  "calle": "Murialdo",
+  "altura": 700,
+  "loc": "Villa Bosch",
+  "partido": "Tres De Febrero",
+  "moneda": "USD",
+  "precio": 68000,
+  "expensas": null,
+  "m2": 45,
+  "terreno": 50,
+  "dorm": 1,
+  "banos": 1,
+  "coch": null,
+  "antig": null,
+  "servicios": [],
+  "nota": "",
+  "ajuste": "",
+  "texto": "Departamento dos ambientes, planta baja.\nDormitorio, cocina comedor, baño completo y patio",
+  "lat": -34.5845,
+  "lng": -58.5736,
+  "video": "",
+  "ml": "MLA3322899624",
+  "fotos": [
+   [
+    "01",
+    900,
+    1200
+   ],
+   [
+    "02",
+    900,
+    1200
+   ],
+   [
+    "03",
+    1200,
+    900
+   ],
+   [
+    "04",
+    900,
+    1200
+   ],
+   [
+    "05",
+    900,
+    1200
+   ]
+  ]
+ },
+ {
+  "id": 73075,
+  "cod": "5061",
+  "op": "Venta",
+  "tipo": "PH",
+  "amb": "3",
+  "titulo": "PH FRENTE 3 AMBIENTES",
+  "calle": "17 de Agosto",
+  "altura": 1200,
+  "loc": "Villa Bosch",
+  "partido": "Tres De Febrero",
+  "moneda": "USD",
+  "precio": 98000,
+  "expensas": null,
+  "m2": null,
+  "terreno": null,
+  "dorm": 2,
+  "banos": 1,
+  "coch": null,
+  "antig": null,
+  "servicios": [
+   "Patio",
+   "Gas natural",
+   "Agua corriente",
+   "Cloacas",
+   "Luz",
+   "Asfalto"
+  ],
+  "nota": "",
+  "ajuste": "",
+  "texto": "Hermoso ph al frente de 3 ambientes.\nMuy luminoso\nIngreso por escalera, patio con parrilla y lavadero, cocina amoblada completamente, patio, comedor amplio con barra tipo bar, balcon al frente amplio, baño completo, dos habitaciones amplias con ventilacion cruzada",
+  "lat": -34.5821,
+  "lng": -58.5842,
+  "video": "",
+  "ml": "MLA3322887574",
+  "fotos": [
+   [
+    "01",
+    900,
+    1200
+   ],
+   [
+    "02",
+    900,
+    1200
+   ],
+   [
+    "03",
+    900,
+    1200
+   ],
+   [
+    "04",
+    900,
+    1200
+   ],
+   [
+    "05",
+    900,
+    1200
+   ],
+   [
+    "06",
+    900,
+    1200
+   ],
+   [
+    "07",
+    900,
+    1200
+   ],
+   [
+    "08",
+    900,
+    1200
+   ],
+   [
+    "09",
+    900,
+    1200
+   ],
+   [
+    "10",
+    900,
+    1200
+   ],
+   [
+    "11",
+    900,
+    1200
+   ],
+   [
+    "12",
+    900,
+    1200
+   ]
+  ]
+ },
+ {
+  "id": 72999,
+  "cod": "5059",
+  "op": "Venta",
+  "tipo": "Local con vivienda",
+  "amb": "",
+  "titulo": "CASA 4 AMB.  CON LOCAL",
+  "calle": "Blas Parera",
+  "altura": 1100,
+  "loc": "Villa Bosch",
+  "partido": "Tres De Febrero",
+  "moneda": "USD",
+  "precio": 135000,
+  "expensas": null,
+  "m2": 220,
+  "terreno": 227,
+  "dorm": 3,
+  "banos": 2,
+  "coch": 1,
+  "antig": null,
+  "servicios": [
+   "Gas natural",
+   "Agua corriente",
+   "Cloacas",
+   "Luz",
+   "Asfalto"
+  ],
+  "nota": "",
+  "ajuste": "",
+  "texto": "Viviendas con local\nLote de 10 x 22.70 mts\nLocal al frente\nTodo a refaccionar.\nDepartamento al frente: cochera y entrada compartida, 3 ambientes, dos dormitorios, cocina y baño.\nDepartamento fondo: 3 ambientes, dos dormitorios con cocina, baño, lavadero y parrilla\nDepartamento primer piso: 3 ambientes con cocina y baño.",
+  "lat": -34.583,
+  "lng": -58.5825,
+  "video": "",
+  "ml": "MLA1764407733",
+  "fotos": [
+   [
+    "01",
+    1200,
+    654
+   ],
+   [
+    "02",
+    1200,
+    687
+   ],
+   [
+    "03",
+    1200,
+    1144
+   ],
+   [
+    "04",
+    1200,
+    1184
+   ],
+   [
+    "05",
+    1200,
+    1167
+   ],
+   [
+    "06",
+    1200,
+    1175
+   ],
+   [
+    "07",
+    1200,
+    1165
+   ],
+   [
+    "08",
+    1200,
+    1187
+   ],
+   [
+    "09",
+    1200,
+    1200
+   ],
+   [
+    "10",
+    1200,
+    1187
+   ],
+   [
+    "11",
+    1200,
+    1173
+   ],
+   [
+    "12",
+    1200,
+    1187
+   ],
+   [
+    "13",
+    1200,
+    1178
+   ],
+   [
+    "14",
+    1200,
+    1179
+   ]
+  ]
+ },
+ {
+  "id": 72955,
+  "cod": "5057",
+  "op": "Venta",
+  "tipo": "Casa",
+  "amb": "4",
+  "titulo": "CASA 4 AMB.",
+  "calle": "Bazzini",
+  "altura": 1300,
+  "loc": "Villa Bosch",
+  "partido": "Tres De Febrero",
+  "moneda": "USD",
+  "precio": 210000,
+  "expensas": null,
+  "m2": null,
+  "terreno": null,
+  "dorm": 3,
+  "banos": 2,
+  "coch": 1,
+  "antig": null,
+  "servicios": [
+   "Patio",
+   "Terraza",
+   "Gas natural",
+   "Agua corriente",
+   "Cloacas",
+   "Luz",
+   "Asfalto"
+  ],
+  "nota": "",
+  "ajuste": "",
+  "texto": "Casa en una sola planta en buen estado.\nComodidades: Dos dormitorios con placard, baño completo, cocina completa, comedor y living comedor.\nPatio, lavadero y parrilla techada.\nTercer dormitorio en patio con baño completo.\nGaraje cubierto y descubierto.",
+  "lat": -34.5865,
+  "lng": -58.581,
+  "video": "",
+  "ml": "MLA1764407731",
+  "fotos": [
+   [
+    "01",
+    1200,
+    587
+   ],
+   [
+    "02",
+    1200,
+    540
+   ],
+   [
+    "03",
+    1200,
+    540
+   ],
+   [
+    "04",
+    1200,
+    540
+   ],
+   [
+    "05",
+    1200,
+    540
+   ],
+   [
+    "06",
+    1200,
+    540
+   ],
+   [
+    "07",
+    1200,
+    540
+   ],
+   [
+    "08",
+    1200,
+    540
+   ],
+   [
+    "09",
+    1200,
+    540
+   ],
+   [
+    "10",
+    1200,
+    540
+   ],
+   [
+    "11",
+    1200,
+    540
+   ],
+   [
+    "12",
+    1200,
+    540
+   ],
+   [
+    "13",
+    1200,
+    540
+   ]
+  ]
+ },
+ {
+  "id": 71479,
+  "cod": "5036",
+  "op": "Venta",
+  "tipo": "Casa",
+  "amb": "4",
+  "titulo": "CASA 4 AMB.",
+  "calle": "A. de la Vega",
+  "altura": 1200,
+  "loc": "Villa Bosch",
+  "partido": "Tres De Febrero",
+  "moneda": "USD",
+  "precio": 130000,
+  "expensas": null,
+  "m2": 134,
+  "terreno": 528,
+  "dorm": 3,
+  "banos": 2,
+  "coch": null,
+  "antig": 40,
+  "servicios": [
+   "Quincho",
+   "Patio",
+   "Balcón",
+   "Terraza",
+   "Gas natural",
+   "Agua corriente",
+   "Cloacas",
+   "Luz",
+   "Asfalto"
+  ],
+  "nota": "",
+  "ajuste": "",
+  "texto": "Casa 4 ambientes primer piso en buen estado.\nComodidades: 3 Dormitorios, baño completo, cocina, living, comedor diario, terraza con un dormitorio, baño, lavadero y quincho con parrilla.-",
+  "lat": -34.5881,
+  "lng": -58.578,
+  "video": "",
+  "ml": "MLA3322776216",
+  "fotos": [
+   [
+    "01",
+    1200,
+    540
+   ],
+   [
+    "02",
+    1200,
+    540
+   ],
+   [
+    "03",
+    1200,
+    540
+   ],
+   [
+    "04",
+    1200,
+    540
+   ],
+   [
+    "05",
+    1200,
+    540
+   ],
+   [
+    "06",
+    1200,
+    540
+   ],
+   [
+    "07",
+    1200,
+    540
+   ],
+   [
+    "08",
+    1200,
+    540
+   ],
+   [
+    "09",
+    1200,
+    540
+   ],
+   [
+    "10",
+    1200,
+    540
+   ],
+   [
+    "11",
+    1200,
+    540
+   ]
+  ]
+ },
+ {
+  "id": 70614,
+  "cod": "5024",
+  "op": "Venta",
+  "tipo": "Casa",
+  "amb": "3",
+  "titulo": "CASA 3 AMB.",
+  "calle": "Suipacha",
+  "altura": 2100,
+  "loc": "Martín Coronado",
+  "partido": "Tres De Febrero",
+  "moneda": "USD",
+  "precio": 85000,
+  "expensas": null,
+  "m2": 88,
+  "terreno": 126,
+  "dorm": 2,
+  "banos": 1,
+  "coch": 1,
+  "antig": null,
+  "servicios": [
+   "Patio",
+   "Gas natural",
+   "Agua corriente",
+   "Cloacas",
+   "Luz",
+   "Asfalto"
+  ],
+  "nota": "",
+  "ajuste": "",
+  "texto": "Casa en una sola planta en buen estado.\nComodidades: Dos dormitorios con placard embutido, baño completo con bañera, cocina comedor, living, patio con lavadero y deposito familiar, garaje para un auto.",
+  "lat": -34.5882,
+  "lng": -58.5935,
+  "video": "",
+  "ml": "MLA1763427645",
+  "fotos": [
+   [
+    "01",
+    1200,
+    900
+   ],
+   [
+    "02",
+    1200,
+    900
+   ],
+   [
+    "03",
+    1200,
+    900
+   ],
+   [
+    "04",
+    1200,
+    900
+   ],
+   [
+    "05",
+    1200,
+    900
+   ],
+   [
+    "06",
+    1200,
+    900
+   ],
+   [
+    "07",
+    900,
+    1200
+   ],
+   [
+    "08",
+    1200,
+    900
+   ],
+   [
+    "09",
+    1200,
+    900
+   ],
+   [
+    "10",
+    1200,
+    900
+   ],
+   [
+    "11",
+    1200,
+    900
+   ]
+  ]
+ },
+ {
+  "id": 69817,
+  "cod": "5018",
+  "op": "Venta",
+  "tipo": "Casa",
+  "amb": "5+",
+  "titulo": "CASA 5 AMB.",
+  "calle": "Industria",
+  "altura": 5200,
+  "loc": "Villa Libertad",
+  "partido": "General San Martín",
+  "moneda": "USD",
+  "precio": 95000,
+  "expensas": null,
+  "m2": 200,
+  "terreno": 310,
+  "dorm": 4,
+  "banos": 2,
+  "coch": 1,
+  "antig": null,
+  "servicios": [
+   "Pileta",
+   "Patio",
+   "Jardín",
+   "Gas natural",
+   "Agua corriente",
+   "Cloacas",
+   "Luz",
+   "Asfalto"
+  ],
+  "nota": "",
+  "ajuste": "",
+  "texto": "Casa en buen estado.\nComodidades: posee 4 dormitorios, uno de los cuales se encuentra en planta alta, los restantes 3 en planta baja y uno solo con placard. Dos baños completos, cocina comedor completa, living, lavadero, patio con jardin y pileta.\nDeposito familiar\nGaraje para un auto y entrada de auto.",
+  "lat": -34.5887,
+  "lng": -58.5617,
+  "video": "",
+  "ml": "MLA1763402407",
+  "fotos": [
+   [
+    "01",
+    1200,
+    540
+   ],
+   [
+    "02",
+    1200,
+    540
+   ],
+   [
+    "03",
+    1200,
+    540
+   ],
+   [
+    "04",
+    1200,
+    540
+   ],
+   [
+    "05",
+    540,
+    1200
+   ],
+   [
+    "06",
+    540,
+    1200
+   ],
+   [
+    "07",
+    1200,
+    540
+   ],
+   [
+    "08",
+    540,
+    1200
+   ],
+   [
+    "09",
+    540,
+    1200
+   ],
+   [
+    "10",
+    1200,
+    540
+   ],
+   [
+    "11",
+    1200,
+    540
+   ]
+  ]
+ },
+ {
+  "id": 69040,
+  "cod": "5006",
+  "op": "Venta",
+  "tipo": "Casa",
+  "amb": "4",
+  "titulo": "CASA 4 AMB.",
+  "calle": "Blas Parera",
+  "altura": 1100,
+  "loc": "Villa Bosch",
+  "partido": "Tres De Febrero",
+  "moneda": "USD",
+  "precio": 158000,
+  "expensas": null,
+  "m2": 200,
+  "terreno": 156,
+  "dorm": 3,
+  "banos": 2,
+  "coch": 1,
+  "antig": null,
+  "servicios": [
+   "Patio",
+   "Terraza",
+   "Gas natural",
+   "Agua corriente",
+   "Cloacas",
+   "Luz",
+   "Asfalto"
+  ],
+  "nota": "",
+  "ajuste": "",
+  "texto": "Casa en planta alta en muy buen estado.\nComodidades:\nPlanta baja garaje y entrada a la casa.\nPlanta alta: tres dormitorios con placard y balcon, baño completo, toilete, cocina comedor completa, living, cocina pequeña adicional, patio.\nAmplia terraza",
+  "lat": -34.5826,
+  "lng": -58.5823,
+  "video": "",
+  "ml": "MLA1763389533",
+  "fotos": [
+   [
+    "01",
+    540,
+    1200
+   ],
+   [
+    "02",
+    540,
+    1200
+   ],
+   [
+    "03",
+    1200,
+    540
+   ],
+   [
+    "04",
+    1200,
+    540
+   ],
+   [
+    "05",
+    1200,
+    540
+   ],
+   [
+    "06",
+    540,
+    1200
+   ],
+   [
+    "07",
+    1200,
+    540
+   ],
+   [
+    "08",
+    540,
+    1200
+   ],
+   [
+    "09",
+    1200,
+    540
+   ],
+   [
+    "10",
+    1200,
+    540
+   ],
+   [
+    "11",
+    1200,
+    540
+   ],
+   [
+    "12",
+    1200,
+    540
+   ],
+   [
+    "13",
+    540,
+    1200
+   ],
+   [
+    "14",
+    1200,
+    540
+   ],
+   [
+    "15",
+    1200,
+    540
+   ],
+   [
+    "16",
+    540,
+    1200
+   ],
+   [
+    "17",
+    1200,
+    540
+   ],
+   [
+    "18",
+    1200,
+    540
+   ],
+   [
+    "19",
+    1200,
+    540
+   ]
+  ]
+ },
+ {
+  "id": 68731,
+  "cod": "4094",
+  "op": "Venta",
+  "tipo": "Casa",
+  "amb": "4",
+  "titulo": "CASA 4 AMB.",
+  "calle": "San Guillermo",
+  "altura": 6400,
+  "loc": "Villa Bosch",
+  "partido": "Tres De Febrero",
+  "moneda": "USD",
+  "precio": 230000,
+  "expensas": null,
+  "m2": 140,
+  "terreno": 200,
+  "dorm": 3,
+  "banos": 2,
+  "coch": 1,
+  "antig": 50,
+  "servicios": [
+   "Gas natural",
+   "Agua corriente",
+   "Cloacas",
+   "Luz",
+   "Asfalto"
+  ],
+  "nota": "",
+  "ajuste": "",
+  "texto": "Casa en muy buen estado, lote de 10 x 20 mst2, ideal para dos familias.\nPosee 3 dormitorios con placard, dos baños completos, cocina, comedor, living comedor. Lavadero, patio, terraza, garaje.",
+  "lat": -34.5875,
+  "lng": -58.585,
+  "video": "",
+  "ml": "MLA1763415201",
+  "fotos": [
+   [
+    "01",
+    1200,
+    900
+   ],
+   [
+    "02",
+    900,
+    1200
+   ],
+   [
+    "03",
+    900,
+    1200
+   ],
+   [
+    "04",
+    900,
+    1200
+   ],
+   [
+    "05",
+    900,
+    1200
+   ],
+   [
+    "06",
+    900,
+    1200
+   ],
+   [
+    "07",
+    900,
+    1200
+   ],
+   [
+    "08",
+    900,
+    1200
+   ],
+   [
+    "09",
+    900,
+    1200
+   ],
+   [
+    "10",
+    900,
+    1200
+   ],
+   [
+    "11",
+    900,
+    1200
+   ],
+   [
+    "12",
+    900,
+    1200
+   ],
+   [
+    "13",
+    900,
+    1200
+   ],
+   [
+    "14",
+    900,
+    1200
+   ],
+   [
+    "15",
+    900,
+    1200
+   ],
+   [
+    "16",
+    900,
+    1200
+   ],
+   [
+    "17",
+    900,
+    1200
+   ]
+  ]
+ },
+ {
+  "id": 66711,
+  "cod": "4061",
+  "op": "Venta",
+  "tipo": "Casa",
+  "amb": "3",
+  "titulo": "CASA 3 AMB C/ LOCAL",
+  "calle": "Dante",
+  "altura": 5300,
+  "loc": "Villa Bosch",
+  "partido": "Tres De Febrero",
+  "moneda": "USD",
+  "precio": 220000,
+  "expensas": null,
+  "m2": 200,
+  "terreno": 520,
+  "dorm": 2,
+  "banos": 2,
+  "coch": 1,
+  "antig": null,
+  "servicios": [
+   "Gas natural",
+   "Agua corriente",
+   "Cloacas",
+   "Luz",
+   "Asfalto"
+  ],
+  "nota": "",
+  "ajuste": "",
+  "texto": "Casa en una planta en buen estado con local\nDescripcion:\nLa casa cuenta con un dormitorio sin placard, dos baños completos sin bañera, cocina comedor, galeria cubierta, patio con parrilla, fondo libre.\nLocal con baño",
+  "lat": -34.5972,
+  "lng": -58.5725,
+  "video": "",
+  "ml": "MLA1763427637",
+  "fotos": [
+   [
+    "01",
+    1200,
+    900
+   ],
+   [
+    "02",
+    1200,
+    900
+   ],
+   [
+    "03",
+    900,
+    1200
+   ],
+   [
+    "04",
+    900,
+    1200
+   ],
+   [
+    "05",
+    900,
+    1200
+   ],
+   [
+    "06",
+    900,
+    1200
+   ],
+   [
+    "07",
+    900,
+    1200
+   ],
+   [
+    "08",
+    900,
+    1200
+   ],
+   [
+    "09",
+    900,
+    1200
+   ],
+   [
+    "10",
+    900,
+    1200
+   ],
+   [
+    "11",
+    900,
+    1200
+   ],
+   [
+    "12",
+    900,
+    1200
+   ],
+   [
+    "13",
+    900,
+    1200
+   ],
+   [
+    "14",
+    900,
+    1200
+   ],
+   [
+    "15",
+    900,
+    1200
+   ],
+   [
+    "16",
+    900,
+    1200
+   ],
+   [
+    "17",
+    900,
+    1200
+   ]
+  ]
+ },
+ {
+  "id": 66485,
+  "cod": "4058",
+  "op": "Venta",
+  "tipo": "PH",
+  "amb": "3",
+  "titulo": "PH 3 AMB.",
+  "calle": "Claudio Castro",
+  "altura": 1300,
+  "loc": "Villa Bosch",
+  "partido": "Tres De Febrero",
+  "moneda": "USD",
+  "precio": 130000,
+  "expensas": null,
+  "m2": null,
+  "terreno": null,
+  "dorm": 2,
+  "banos": 2,
+  "coch": null,
+  "antig": null,
+  "servicios": [
+   "Gas natural",
+   "Agua corriente",
+   "Cloacas",
+   "Luz",
+   "Asfalto"
+  ],
+  "nota": "",
+  "ajuste": "",
+  "texto": "PH interno en muy buenas condiciones\nComodidades:\nPlanta baja: cocina comedor, living, baño\nPlanta alta: 2 dormitorios, uno de los cuales con vestidor, el otro con placard, baño\nPatio chico arriba\nPatio interno\nAire acondicionado en el comedor de ingreso y uno en cada dormitorio\nSin cochera",
+  "lat": -34.5794,
+  "lng": -58.5907,
+  "video": "",
+  "ml": "MLA1763389527",
+  "fotos": [
+   [
+    "01",
+    1200,
+    898
+   ],
+   [
+    "02",
+    1200,
+    898
+   ],
+   [
+    "03",
+    1200,
+    898
+   ],
+   [
+    "04",
+    1200,
+    898
+   ],
+   [
+    "05",
+    1200,
+    898
+   ],
+   [
+    "06",
+    1200,
+    898
+   ],
+   [
+    "07",
+    1200,
+    898
+   ],
+   [
+    "08",
+    1200,
+    898
+   ]
+  ]
+ },
+ {
+  "id": 63743,
+  "cod": "4024",
+  "op": "Venta",
+  "tipo": "Casa",
+  "amb": "4",
+  "titulo": "CASA 4 AMB.",
+  "calle": "Julio Besada",
+  "altura": 6300,
+  "loc": "Martín Coronado",
+  "partido": "Tres De Febrero",
+  "moneda": "USD",
+  "precio": 210000,
+  "expensas": null,
+  "m2": 200,
+  "terreno": 300,
+  "dorm": 3,
+  "banos": 2,
+  "coch": 2,
+  "antig": null,
+  "servicios": [
+   "Gas natural",
+   "Agua corriente",
+   "Cloacas",
+   "Luz",
+   "Asfalto"
+  ],
+  "nota": "",
+  "ajuste": "",
+  "texto": "Casa en dos plantas en muy buen estado\nComodidades: Posee living comedor, cocina completa, comedor, tres dormitorios con placard, uno de los cuales con vestidor. Dos baños completos, lavadero, un amplio parque al frente, terraza, patio, altillo y deposito familiar.\nEntrada para varios autos, techado para uno.",
+  "lat": -34.5871,
+  "lng": -58.5832,
+  "video": "",
+  "ml": "",
+  "fotos": []
+ },
+ {
+  "id": 63307,
+  "cod": "4016",
+  "op": "Venta",
+  "tipo": "Departamento",
+  "amb": "3",
+  "titulo": "DTO 3 AMB.",
+  "calle": "Santos Vega",
+  "altura": 5900,
+  "loc": "Villa Bosch",
+  "partido": "Tres De Febrero",
+  "moneda": "USD",
+  "precio": 140000,
+  "expensas": null,
+  "m2": null,
+  "terreno": null,
+  "dorm": 2,
+  "banos": 2,
+  "coch": 1,
+  "antig": 19,
+  "servicios": [
+   "Ascensor",
+   "Gas natural",
+   "Agua corriente",
+   "Cloacas",
+   "Luz",
+   "Asfalto"
+  ],
+  "nota": "",
+  "ajuste": "",
+  "texto": "Departamento en dos plantas en muy buen estado en segundo piso.\nComodidades:\nPB: Cocina con barra, living, toilete, balcon\nPA: Dos dormitorios con placard, baño completo con bañera, balcon.\nGareje para un auto.",
+  "lat": -34.586,
+  "lng": -58.5777,
+  "video": "",
+  "ml": "MLA3234252278",
+  "fotos": [
+   [
+    "01",
+    674,
+    1200
+   ],
+   [
+    "02",
+    674,
+    1200
+   ],
+   [
+    "03",
+    674,
+    1200
+   ],
+   [
+    "04",
+    674,
+    1200
+   ],
+   [
+    "05",
+    674,
+    1200
+   ],
+   [
+    "06",
+    674,
+    1200
+   ],
+   [
+    "07",
+    674,
+    1200
+   ],
+   [
+    "08",
+    674,
+    1200
+   ]
+  ]
+ },
+ {
+  "id": 63292,
+  "cod": "4021",
+  "op": "Venta",
+  "tipo": "Casa",
+  "amb": "3",
+  "titulo": "CASA 3 AMB.",
+  "calle": "Ricardo Balbin",
+  "altura": 1500,
+  "loc": "San Martín",
+  "partido": "General San Martín",
+  "moneda": "USD",
+  "precio": 220000,
+  "expensas": null,
+  "m2": 200,
+  "terreno": 340,
+  "dorm": 2,
+  "banos": 2,
+  "coch": 1,
+  "antig": 50,
+  "servicios": [
+   "Gas natural",
+   "Agua corriente",
+   "Cloacas",
+   "Luz",
+   "Asfalto"
+  ],
+  "nota": "",
+  "ajuste": "",
+  "texto": "Casa sobre lote propio de 8 x 42.50 ms2 aproximadamente en buen estado.\nComodidades:\nDos dormitorios con placard, dos baños completos sin bañera, living comedor, cocina comedor, patio, fondo libre, deposito familiar, lavadero amplio, garaje cubirto , jardin con ingreso al fondo",
+  "lat": -34.5854,
+  "lng": -58.5367,
+  "video": "",
+  "ml": "MLA1763547463",
+  "fotos": [
+   [
+    "01",
+    1200,
+    674
+   ],
+   [
+    "02",
+    1200,
+    674
+   ],
+   [
+    "03",
+    1200,
+    674
+   ],
+   [
+    "04",
+    1200,
+    674
+   ],
+   [
+    "05",
+    674,
+    1200
+   ],
+   [
+    "06",
+    1200,
+    674
+   ],
+   [
+    "07",
+    1200,
+    674
+   ],
+   [
+    "08",
+    674,
+    1200
+   ],
+   [
+    "09",
+    674,
+    1200
+   ],
+   [
+    "10",
+    1200,
+    674
+   ],
+   [
+    "11",
+    674,
+    1200
+   ],
+   [
+    "12",
+    1200,
+    674
+   ]
+  ]
+ },
+ {
+  "id": 62922,
+  "cod": "4017",
+  "op": "Venta",
+  "tipo": "Local con vivienda",
+  "amb": "",
+  "titulo": "LOCAL Y DTO. ESQUINA",
+  "calle": "Martin Fierro",
+  "altura": 6800,
+  "loc": "Villa Bosch",
+  "partido": "Tres De Febrero",
+  "moneda": "USD",
+  "precio": 250000,
+  "expensas": null,
+  "m2": 300,
+  "terreno": 300,
+  "dorm": null,
+  "banos": null,
+  "coch": null,
+  "antig": null,
+  "servicios": [
+   "Gas natural",
+   "Agua corriente",
+   "Cloacas",
+   "Luz",
+   "Asfalto"
+  ],
+  "nota": "",
+  "ajuste": "",
+  "texto": "ESQUINA LOCAL Y VIVIENDA.\nEn planta baja amplio local-\nEn primer piso se encuentra un departamento de 4 ambientes con patio, lavadero y terraza.\nSobre Martin Fierro se encuentra un departamento de 2 ambientes con patio y cochera para auto chico.\nY otro departamento a refaccionar de dos ambientes.",
+  "lat": -34.5813,
+  "lng": -58.582,
+  "video": "",
+  "ml": "",
+  "fotos": []
+ },
+ {
+  "id": 62225,
+  "cod": "4012",
+  "op": "Venta",
+  "tipo": "Casa",
+  "amb": "3",
+  "titulo": "DOS CASAS 3 AMB. BLOCK",
+  "calle": "Jose Morganti",
+  "altura": 8800,
+  "loc": "Loma Hermosa",
+  "partido": "Tres De Febrero",
+  "moneda": "USD",
+  "precio": 130000,
+  "expensas": null,
+  "m2": 120,
+  "terreno": 200,
+  "dorm": 2,
+  "banos": 1,
+  "coch": 2,
+  "antig": null,
+  "servicios": [
+   "Gas natural",
+   "Agua corriente",
+   "Luz",
+   "Asfalto"
+  ],
+  "nota": "",
+  "ajuste": "",
+  "texto": "Venta en block, dos casa de 60 mts2 aproximadamente cada una.\nCasa Frente: 2 dormitorios sin placardes, baño completo, living comedor, cocina completa.\nCasa Fondo: 2 dormitorios sin placard, cocina comedor, baño completo, deposito familiar en terraza.\nPatio y garaje compartidos.\nSOLO VENTA EN BLOCK",
+  "lat": -34.5694,
+  "lng": -58.6013,
+  "video": "",
+  "ml": "MLA1763522259",
+  "fotos": [
+   [
+    "01",
+    1200,
+    675
+   ],
+   [
+    "02",
+    675,
+    1200
+   ],
+   [
+    "03",
+    1200,
+    675
+   ],
+   [
+    "04",
+    1200,
+    675
+   ],
+   [
+    "05",
+    1200,
+    675
+   ],
+   [
+    "06",
+    675,
+    1200
+   ],
+   [
+    "07",
+    1200,
+    675
+   ],
+   [
+    "08",
+    675,
+    1200
+   ],
+   [
+    "09",
+    1200,
+    675
+   ],
+   [
+    "10",
+    1200,
+    675
+   ],
+   [
+    "11",
+    675,
+    1200
+   ],
+   [
+    "12",
+    1200,
+    675
+   ],
+   [
+    "13",
+    1200,
+    675
+   ],
+   [
+    "14",
+    1200,
+    675
+   ],
+   [
+    "15",
+    1200,
+    675
+   ]
+  ]
+ },
+ {
+  "id": 61869,
+  "cod": "4006",
+  "op": "Venta",
+  "tipo": "Casa",
+  "amb": "4",
+  "titulo": "CASA 4 AMB.",
+  "calle": "Martin Fierro",
+  "altura": 7100,
+  "loc": "Villa Bosch",
+  "partido": "Tres De Febrero",
+  "moneda": "USD",
+  "precio": 180000,
+  "expensas": null,
+  "m2": 140,
+  "terreno": 320,
+  "dorm": 3,
+  "banos": 1,
+  "coch": 2,
+  "antig": null,
+  "servicios": [
+   "Gas natural",
+   "Agua corriente",
+   "Cloacas",
+   "Luz",
+   "Asfalto"
+  ],
+  "nota": "Acepta permuta depto",
+  "ajuste": "",
+  "texto": "Casa en primer piso en muy buen estado.\nGaraje para dos autos y fondo en la planta baja.\nPrimer piso comodidades: \nCocina amplia, living muy amplio y luminoso, baño completo, dos dormitorios con placard, dormitorio de servicio, escritorio, pequeño patio.\nEn segundo piso lavadero.\nACEPTA PERMUTA DEPARTAMENTO",
+  "lat": -34.5788,
+  "lng": -58.5848,
+  "video": "",
+  "ml": "MLA3234368698",
+  "fotos": [
+   [
+    "01",
+    1200,
+    674
+   ],
+   [
+    "02",
+    1200,
+    674
+   ],
+   [
+    "03",
+    1200,
+    674
+   ],
+   [
+    "04",
+    1200,
+    674
+   ],
+   [
+    "05",
+    1200,
+    674
+   ],
+   [
+    "06",
+    1200,
+    674
+   ],
+   [
+    "07",
+    1200,
+    674
+   ],
+   [
+    "08",
+    1200,
+    674
+   ],
+   [
+    "09",
+    1200,
+    674
+   ],
+   [
+    "10",
+    1200,
+    674
+   ],
+   [
+    "11",
+    1200,
+    674
+   ],
+   [
+    "12",
+    1200,
+    674
+   ],
+   [
+    "13",
+    1200,
+    674
+   ],
+   [
+    "14",
+    1200,
+    674
+   ]
+  ]
+ },
+ {
+  "id": 60261,
+  "cod": "3094",
+  "op": "Venta",
+  "tipo": "Lote",
+  "amb": "",
+  "titulo": "DOS LOTE",
+  "calle": "Jose Maria Bosch",
+  "altura": 1800,
+  "loc": "Caseros",
+  "partido": "Tres De Febrero",
+  "moneda": "USD",
+  "precio": 260000,
+  "expensas": null,
+  "m2": null,
+  "terreno": 600,
+  "dorm": null,
+  "banos": null,
+  "coch": null,
+  "antig": null,
+  "servicios": [],
+  "nota": "",
+  "ajuste": "",
+  "texto": "Jose Maria Bosch casi Peron, venta valor lote, dos lotes de 10 x 30 cada uno.",
+  "lat": -34.5979,
+  "lng": -58.5756,
+  "video": "",
+  "ml": "MLA3234252270",
+  "fotos": [
+   [
+    "01",
+    1200,
+    900
+   ]
+  ]
+ },
+ {
+  "id": 51236,
+  "cod": "3074",
+  "op": "Venta",
+  "tipo": "Departamento",
+  "amb": "2",
+  "titulo": "DTO 2 AMB POR ESCALERA 2 PISO",
+  "calle": "Garicoits",
+  "altura": 1200,
+  "loc": "Villa Bosch",
+  "partido": "Tres De Febrero",
+  "moneda": "USD",
+  "precio": 75000,
+  "expensas": 1600,
+  "m2": 45,
+  "terreno": 50,
+  "dorm": 1,
+  "banos": 1,
+  "coch": null,
+  "antig": null,
+  "servicios": [
+   "Gas natural",
+   "Agua corriente",
+   "Cloacas",
+   "Asfalto"
+  ],
+  "nota": "",
+  "ajuste": "",
+  "texto": "Dos ambientes por escalera segundo piso, con balcon.\nComodidades: dormitorio con placard embutido, baño completo con bañera, cocina comedor integrada.\nTerraza posee el edificio techada y descubierta.",
+  "lat": -34.5772,
+  "lng": -58.5387,
+  "video": "",
+  "ml": "MLA3234368696",
+  "fotos": [
+   [
+    "01",
+    900,
+    1200
+   ],
+   [
+    "02",
+    900,
+    1200
+   ],
+   [
+    "03",
+    900,
+    1200
+   ],
+   [
+    "04",
+    900,
+    1200
+   ],
+   [
+    "05",
+    900,
+    1200
+   ],
+   [
+    "06",
+    900,
+    1200
+   ]
+  ]
+ },
+ {
+  "id": 45568,
+  "cod": "3043",
+  "op": "Venta",
+  "tipo": "PH",
+  "amb": "4",
+  "titulo": "PHINTERNO 3 AMB.",
+  "calle": "Echague",
+  "altura": 800,
+  "loc": "Villa Bosch",
+  "partido": "Tres De Febrero",
+  "moneda": "USD",
+  "precio": 95000,
+  "expensas": null,
+  "m2": 63,
+  "terreno": 89,
+  "dorm": 4,
+  "banos": 1,
+  "coch": null,
+  "antig": null,
+  "servicios": [
+   "Patio",
+   "Terraza",
+   "Gas natural",
+   "Agua corriente",
+   "Cloacas",
+   "Luz",
+   "Asfalto"
+  ],
+  "nota": "",
+  "ajuste": "",
+  "texto": "Ph interno en buen estado.\nComodidades:\n3 dormitorios sin placard, cocina, comedor, baño, patio, terraza\nSin garaje",
+  "lat": -34.5842,
+  "lng": -58.5758,
+  "video": "",
+  "ml": "MLA1763547453",
+  "fotos": [
+   [
+    "01",
+    768,
+    576
+   ],
+   [
+    "02",
+    768,
+    576
+   ],
+   [
+    "03",
+    768,
+    576
+   ],
+   [
+    "04",
+    768,
+    576
+   ],
+   [
+    "05",
+    768,
+    576
+   ]
+  ]
+ },
+ {
+  "id": 45527,
+  "cod": "3038",
+  "op": "Venta",
+  "tipo": "PH",
+  "amb": "3",
+  "titulo": "PH 3 AMB.",
+  "calle": "Carlos Echague",
+  "altura": 900,
+  "loc": "Villa Bosch",
+  "partido": "Tres De Febrero",
+  "moneda": "USD",
+  "precio": 110000,
+  "expensas": null,
+  "m2": 80,
+  "terreno": 90,
+  "dorm": 2,
+  "banos": 1,
+  "coch": null,
+  "antig": null,
+  "servicios": [
+   "Gas natural",
+   "Agua corriente",
+   "Cloacas",
+   "Luz",
+   "Asfalto"
+  ],
+  "nota": "",
+  "ajuste": "",
+  "texto": "Ph al fondo de tres ambientes, en muy buen estado.\nComodidades:\nDormitorio dos, de los cuales uno con placard, cocina completa, living comedor, baño completo, patio y jardin.\nSin cochera",
+  "lat": null,
+  "lng": null,
+  "video": "",
+  "ml": "MLA1763547451",
+  "fotos": [
+   [
+    "01",
+    576,
+    768
+   ],
+   [
+    "02",
+    768,
+    576
+   ],
+   [
+    "03",
+    768,
+    576
+   ],
+   [
+    "04",
+    576,
+    768
+   ],
+   [
+    "05",
+    768,
+    576
+   ],
+   [
+    "06",
+    576,
+    768
+   ],
+   [
+    "07",
+    576,
+    768
+   ]
+  ]
+ },
+ {
+  "id": 45462,
+  "cod": "3032",
+  "op": "Venta",
+  "tipo": "Casa",
+  "amb": "4",
+  "titulo": "CASA 3 AMB",
+  "calle": "Miguenz",
+  "altura": 7700,
+  "loc": "Villa Bosch",
+  "partido": "Tres De Febrero",
+  "moneda": "USD",
+  "precio": 140000,
+  "expensas": null,
+  "m2": 180,
+  "terreno": 238,
+  "dorm": 3,
+  "banos": 2,
+  "coch": null,
+  "antig": 40,
+  "servicios": [
+   "Gas natural",
+   "Agua corriente",
+   "Cloacas",
+   "Luz",
+   "Asfalto"
+  ],
+  "nota": "",
+  "ajuste": "",
+  "texto": "Casa en muy buen estado, entre M. Pedraza y Juan XXIII.\nComodidades:\nLiving comedor, tres dormitorios con placard, cocina comedor diario, dos baño, garaje para dos autos.\nFondo libre sin verde, quincho, terraza, lavadero, deposito familiar.",
+  "lat": -34.5743,
+  "lng": -58.5892,
+  "video": "",
+  "ml": "MLA1764420295",
+  "fotos": [
+   [
+    "01",
+    768,
+    373
+   ],
+   [
+    "02",
+    373,
+    768
+   ],
+   [
+    "03",
+    373,
+    768
+   ],
+   [
+    "04",
+    373,
+    768
+   ],
+   [
+    "05",
+    373,
+    768
+   ],
+   [
+    "06",
+    373,
+    768
+   ],
+   [
+    "07",
+    373,
+    768
+   ],
+   [
+    "08",
+    373,
+    768
+   ],
+   [
+    "09",
+    373,
+    768
+   ],
+   [
+    "10",
+    373,
+    768
+   ],
+   [
+    "11",
+    373,
+    768
+   ]
+  ]
+ },
+ {
+  "id": 40647,
+  "cod": "2097",
+  "op": "Venta",
+  "tipo": "Departamento",
+  "amb": "2",
+  "titulo": "DEPARTAMENTOS 2 AMB. A ESTRENAR",
+  "calle": "Gascon",
+  "altura": 1600,
+  "loc": "Caseros",
+  "partido": "Tres De Febrero",
+  "moneda": "USD",
+  "precio": 75000,
+  "expensas": null,
+  "m2": 40,
+  "terreno": 45,
+  "dorm": 1,
+  "banos": 1,
+  "coch": 8,
+  "antig": null,
+  "servicios": [
+   "Balcón",
+   "Ascensor",
+   "Gas natural",
+   "Agua corriente",
+   "Cloacas",
+   "Luz",
+   "Asfalto"
+  ],
+  "nota": "",
+  "ajuste": "",
+  "texto": "Excelentes departamento a estrenar, todos frente con balcon. \n baño sin bañera, cocina completa, dormitorio con placard e interior del mismo.\n- U$S 75000 (45MTS2 APROX)- \n\nConsultar financiación.-",
+  "lat": -34.6138,
+  "lng": -58.543,
+  "video": "",
+  "ml": "MLA1764432857",
+  "fotos": [
+   [
+    "01",
+    768,
+    576
+   ],
+   [
+    "02",
+    768,
+    576
+   ],
+   [
+    "03",
+    768,
+    576
+   ],
+   [
+    "04",
+    768,
+    576
+   ],
+   [
+    "05",
+    576,
+    768
+   ],
+   [
+    "06",
+    576,
+    768
+   ],
+   [
+    "07",
+    576,
+    768
+   ],
+   [
+    "08",
+    768,
+    576
+   ],
+   [
+    "09",
+    576,
+    768
+   ]
+  ]
+ },
+ {
+  "id": 40584,
+  "cod": "2096",
+  "op": "Venta",
+  "tipo": "Casa",
+  "amb": "5+",
+  "titulo": "CASA 5 AMB.",
+  "calle": "Aldo de la Rosa",
+  "altura": 5500,
+  "loc": "Villa Bosch",
+  "partido": "Tres De Febrero",
+  "moneda": "USD",
+  "precio": 360000,
+  "expensas": null,
+  "m2": 350,
+  "terreno": 544,
+  "dorm": 4,
+  "banos": 4,
+  "coch": 3,
+  "antig": null,
+  "servicios": [
+   "Pileta",
+   "Quincho",
+   "Patio",
+   "Jardín",
+   "Gas natural",
+   "Agua corriente",
+   "Cloacas",
+   "Luz",
+   "Asfalto"
+  ],
+  "nota": "",
+  "ajuste": "",
+  "texto": "Casa en excelente estado\nComodidades\nCocina 4.40x3.45\nLiving comedor 3x8.85\nEstar 3.45x4.90\nDormitorio principal 3.75x4.16 con vestidor y baño en suite.\nDormitorio 2do y 3ro de 3.40x3\nDormitorio 4to de 3x4.70\n3 baños y 1 toilete\nQuincho con parrilla y pileta 7x 3.5\nGarage 3 autos\nAlarma y cámaras de seguridad\nCentral telefónica \n\nACEPTA PERMUTA DE MENOR VALOR",
+  "lat": -34.5931,
+  "lng": -58.575,
+  "video": "",
+  "ml": "MLA1764432853",
+  "fotos": [
+   [
+    "01",
+    768,
+    576
+   ],
+   [
+    "02",
+    768,
+    576
+   ],
+   [
+    "03",
+    768,
+    576
+   ],
+   [
+    "04",
+    768,
+    576
+   ]
+  ]
+ },
+ {
+  "id": 39551,
+  "cod": "2085",
+  "op": "Venta",
+  "tipo": "Casa",
+  "amb": "4",
+  "titulo": "CASA 4 AMB.",
+  "calle": "Victor Hugo",
+  "altura": 5600,
+  "loc": "Villa Bosch",
+  "partido": "Tres De Febrero",
+  "moneda": "USD",
+  "precio": 270000,
+  "expensas": null,
+  "m2": 200,
+  "terreno": 525,
+  "dorm": 3,
+  "banos": 2,
+  "coch": 1,
+  "antig": 50,
+  "servicios": [
+   "Patio",
+   "Jardín",
+   "Terraza",
+   "Gas natural",
+   "Agua corriente",
+   "Cloacas",
+   "Luz",
+   "Asfalto"
+  ],
+  "nota": "",
+  "ajuste": "",
+  "texto": "Casa sobre lote propio 12x47, muy buen estado, a dos cuadras del colegio Pio XII.\nComodidades:\nDos dormitorios sin placard, baño completo con bañera, cocina, living comedor, toillete, galeria cubierta, lavadero semi-cubierto, fondo libre, garaje pasante para dos autos. \nPequeño patio terraza, en la cual posee un dormitorio.\nPequeño departamento dos ambientes, con baño completo, en fondo de casa.",
+  "lat": -34.5865,
+  "lng": -58.5717,
+  "video": "",
+  "ml": "MLA1764407703",
+  "fotos": [
+   [
+    "01",
+    768,
+    432
+   ],
+   [
+    "02",
+    768,
+    432
+   ],
+   [
+    "03",
+    768,
+    432
+   ],
+   [
+    "04",
+    768,
+    432
+   ],
+   [
+    "05",
+    768,
+    432
+   ],
+   [
+    "06",
+    768,
+    432
+   ],
+   [
+    "07",
+    768,
+    432
+   ],
+   [
+    "08",
+    768,
+    432
+   ],
+   [
+    "09",
+    768,
+    432
+   ],
+   [
+    "10",
+    768,
+    432
+   ],
+   [
+    "11",
+    768,
+    432
+   ]
+  ]
+ },
+ {
+  "id": 38764,
+  "cod": "2070",
+  "op": "Venta",
+  "tipo": "Departamento",
+  "amb": "3",
+  "titulo": "DTO 3 AMB.",
+  "calle": "Gaucho Cruz",
+  "altura": 5500,
+  "loc": "Villa Bosch",
+  "partido": "Tres De Febrero",
+  "moneda": "USD",
+  "precio": 75000,
+  "expensas": null,
+  "m2": 56,
+  "terreno": 56,
+  "dorm": 2,
+  "banos": 1,
+  "coch": null,
+  "antig": null,
+  "servicios": [
+   "Terraza",
+   "Gas natural",
+   "Agua corriente",
+   "Cloacas",
+   "Luz",
+   "Asfalto"
+  ],
+  "nota": "",
+  "ajuste": "",
+  "texto": "Departamento en 1er piso al fondo; a una cuadra de la estación José María Bosch. Zona residencial/comercial. Posee muy buena iluminación. Cocina comedor amplia, con alacena y bajo mesada mesada; sala de estar, 2 habitaciones; baño amplio y completo. 2 aires acondicionados. El departamento tiene terraza con parrilla de material y lavadero cubierto propio/individual ). Se encuentra muy cuidado en su interior. NO HAY EXPENSAS.",
+  "lat": -34.5886,
+  "lng": -58.5727,
+  "video": "",
+  "ml": "MLA1764432843",
+  "fotos": [
+   [
+    "01",
+    432,
+    768
+   ],
+   [
+    "02",
+    432,
+    768
+   ],
+   [
+    "03",
+    432,
+    768
+   ],
+   [
+    "04",
+    432,
+    768
+   ],
+   [
+    "05",
+    432,
+    768
+   ],
+   [
+    "06",
+    432,
+    768
+   ],
+   [
+    "07",
+    432,
+    768
+   ],
+   [
+    "08",
+    432,
+    768
+   ],
+   [
+    "09",
+    432,
+    768
+   ]
+  ]
+ },
+ {
+  "id": 29687,
+  "cod": "1987",
+  "op": "Venta",
+  "tipo": "Casa",
+  "amb": "3",
+  "titulo": "CASA 3 AMBIENTES",
+  "calle": "Campo de Mayo",
+  "altura": 6400,
+  "loc": "Martín Coronado",
+  "partido": "Tres De Febrero",
+  "moneda": "USD",
+  "precio": 115000,
+  "expensas": null,
+  "m2": null,
+  "terreno": null,
+  "dorm": 2,
+  "banos": 2,
+  "coch": 1,
+  "antig": null,
+  "servicios": [
+   "Patio",
+   "Gas natural",
+   "Agua corriente",
+   "Cloacas",
+   "Luz",
+   "Asfalto"
+  ],
+  "nota": "",
+  "ajuste": "",
+  "texto": "Casa sobre esquina en una sola planta, en muy buen estado, cochera para dos o tres autos, patio con pequeño verde.\nDos dormitorios, uno a la calle y el otro al living. Dos baños completos, uno con bañera, otro con tabique. Cocina completa, living y comedor.\nLavadero interno, rejas en todas las aberturas, alarma Prosegur\n\nApta credito",
+  "lat": -34.586,
+  "lng": -58.5827,
+  "video": "",
+  "ml": "MLA1764432829",
+  "fotos": [
+   [
+    "01",
+    768,
+    576
+   ],
+   [
+    "02",
+    768,
+    576
+   ],
+   [
+    "03",
+    768,
+    576
+   ],
+   [
+    "04",
+    768,
+    576
+   ],
+   [
+    "05",
+    576,
+    768
+   ],
+   [
+    "06",
+    768,
+    576
+   ],
+   [
+    "07",
+    768,
+    576
+   ],
+   [
+    "08",
+    768,
+    576
+   ],
+   [
+    "09",
+    576,
+    768
+   ],
+   [
+    "10",
+    768,
+    576
+   ],
+   [
+    "11",
+    768,
+    576
+   ]
+  ]
+ },
+ {
+  "id": 91899,
+  "cod": "5592",
+  "op": "Alquiler",
+  "tipo": "PH",
+  "amb": "2",
+  "titulo": "ph 2 ambientes con entrada de auto",
+  "calle": "Campo de Mayo",
+  "altura": 5900,
+  "loc": "Martín Coronado",
+  "partido": "Tres De Febrero",
+  "moneda": "ARS",
+  "precio": 800000,
+  "expensas": null,
+  "m2": 65,
+  "terreno": 70,
+  "dorm": 1,
+  "banos": 1,
+  "coch": 1,
+  "antig": null,
+  "servicios": [
+   "Patio",
+   "Gas natural",
+   "Agua corriente",
+   "Cloacas",
+   "Luz",
+   "Asfalto"
+  ],
+  "nota": "",
+  "ajuste": "Trimestral IPC",
+  "texto": "Ph todo en planta baja, dos ambientes en muy buen estado, sobre la calle Campo de Mayo a pocas cuadras de la estacion de Villa Bosch.\nDormitorio con placard y salida al patio, cocina comedor integrada, baño completo, lavadero interno y deposito en la parte exterior\nEntrada de auto\n\nCon seguro de caucion finaer o garantia ya",
+  "lat": -34.5883,
+  "lng": -58.5799,
+  "video": "",
+  "ml": "MLA2375064147",
+  "fotos": [
+   [
+    "01",
+    1200,
+    900
+   ],
+   [
+    "02",
+    1200,
+    900
+   ],
+   [
+    "03",
+    1200,
+    900
+   ],
+   [
+    "04",
+    1200,
+    900
+   ],
+   [
+    "05",
+    1200,
+    900
+   ],
+   [
+    "06",
+    1200,
+    900
+   ],
+   [
+    "07",
+    1200,
+    900
+   ],
+   [
+    "08",
+    1200,
+    900
+   ],
+   [
+    "09",
+    1200,
+    900
+   ],
+   [
+    "10",
+    1200,
+    900
+   ]
+  ]
+ },
+ {
+  "id": 91883,
+  "cod": "5590",
+  "op": "Alquiler",
+  "tipo": "Local",
+  "amb": "",
+  "titulo": "local comercial",
+  "calle": "Santos Vega",
+  "altura": 5700,
+  "loc": "Villa Bosch",
+  "partido": "Tres De Febrero",
+  "moneda": "ARS",
+  "precio": 1000000,
+  "expensas": null,
+  "m2": 50,
+  "terreno": 50,
+  "dorm": null,
+  "banos": 1,
+  "coch": null,
+  "antig": null,
+  "servicios": [
+   "Agua corriente",
+   "Cloacas",
+   "Luz",
+   "Asfalto"
+  ],
+  "nota": "",
+  "ajuste": "Trimestral IPC",
+  "texto": "Local comercial, excelente ubicacion!!! sobre la principal de Villa Bosch a tres cuadras de la estacion..\nContrato a dos años, con seguro de caucion",
+  "lat": -34.5872,
+  "lng": -58.5756,
+  "video": "",
+  "ml": "MLA4301030500",
+  "fotos": [
+   [
+    "01",
+    1200,
+    900
+   ],
+   [
+    "02",
+    1200,
+    900
+   ],
+   [
+    "03",
+    1200,
+    900
+   ],
+   [
+    "04",
+    900,
+    1200
+   ],
+   [
+    "05",
+    900,
+    1200
+   ]
+  ]
+ },
+ {
+  "id": 91797,
+  "cod": "5586",
+  "op": "Alquiler",
+  "tipo": "Galpón",
+  "amb": "",
+  "titulo": "galpon",
+  "calle": "Poggio",
+  "altura": 1000,
+  "loc": "Villa Bosch",
+  "partido": "Tres De Febrero",
+  "moneda": "ARS",
+  "precio": 1200000,
+  "expensas": null,
+  "m2": 120,
+  "terreno": 120,
+  "dorm": null,
+  "banos": null,
+  "coch": null,
+  "antig": null,
+  "servicios": [
+   "Agua corriente",
+   "Cloacas",
+   "Luz",
+   "Asfalto"
+  ],
+  "nota": "",
+  "ajuste": "Trimestral IPC",
+  "texto": "galpon en buenas condiciones, aprox 120 mts2",
+  "lat": -34.584,
+  "lng": -58.5794,
+  "video": "",
+  "ml": "",
+  "fotos": [
+   [
+    "01",
+    900,
+    1200
+   ],
+   [
+    "02",
+    900,
+    1200
+   ],
+   [
+    "03",
+    900,
+    1200
+   ],
+   [
+    "04",
+    900,
+    1200
+   ]
+  ]
+ },
+ {
+  "id": 91552,
+  "cod": "5581",
+  "op": "Alquiler",
+  "tipo": "Departamento",
+  "amb": "3",
+  "titulo": "DEPARTAMENTO 3 AMBIENTES CON COCHERA",
+  "calle": "Victor Hugo",
+  "altura": 5400,
+  "loc": "Villa Bosch",
+  "partido": "Tres De Febrero",
+  "moneda": "ARS",
+  "precio": 1100000,
+  "expensas": 160000,
+  "m2": 55,
+  "terreno": 60,
+  "dorm": 2,
+  "banos": 1,
+  "coch": 1,
+  "antig": null,
+  "servicios": [
+   "Balcón",
+   "SUM",
+   "Gas natural",
+   "Agua corriente",
+   "Cloacas",
+   "Luz",
+   "Asfalto"
+  ],
+  "nota": "",
+  "ajuste": "",
+  "texto": "Hermoso departamento de tres ambientes con cochera, excelente ubicacion\nDos dormitorios con placard, cocina comedor integrada, balcon amplio, lavadero cubierto\nCochera cubierta\n\nCON SEGURO DE CAUCION, AJUSTE CADA 3 MESES A IPC",
+  "lat": -34.5867,
+  "lng": -58.5705,
+  "video": "",
+  "ml": "MLA4205596240",
+  "fotos": [
+   [
+    "01",
+    900,
+    1200
+   ],
+   [
+    "02",
+    900,
+    1200
+   ],
+   [
+    "03",
+    900,
+    1200
+   ],
+   [
+    "04",
+    900,
+    1200
+   ],
+   [
+    "05",
+    900,
+    1200
+   ],
+   [
+    "06",
+    900,
+    1200
+   ]
+  ]
+ },
+ {
+  "id": 91325,
+  "cod": "5579",
+  "op": "Alquiler",
+  "tipo": "PH",
+  "amb": "3",
+  "titulo": "PH FRENTE 3 AMBIENTES",
+  "calle": "Rio Salado",
+  "altura": 9000,
+  "loc": "Loma Hermosa",
+  "partido": "Tres De Febrero",
+  "moneda": "ARS",
+  "precio": 900000,
+  "expensas": null,
+  "m2": 80,
+  "terreno": 100,
+  "dorm": 2,
+  "banos": 1,
+  "coch": 2,
+  "antig": null,
+  "servicios": [
+   "Patio",
+   "Terraza",
+   "Gas natural",
+   "Agua corriente",
+   "Cloacas",
+   "Luz",
+   "Asfalto"
+  ],
+  "nota": "",
+  "ajuste": "Trimestral IPC",
+  "texto": "Ph al frente en muy buen estado.\nComodidades: dos dormitorios, uno de los cuales con placard, baño completo, cocina comedor, living, garaje para dos autos. Patio cubierto con lavadero, terraza amplia.\n \nCon seguro de caucion.",
+  "lat": -34.5657,
+  "lng": -58.6015,
+  "video": "",
+  "ml": "MLA4142867736",
+  "fotos": [
+   [
+    "01",
+    1200,
+    753
+   ],
+   [
+    "02",
+    900,
+    1200
+   ],
+   [
+    "03",
+    900,
+    1200
+   ],
+   [
+    "04",
+    900,
+    1200
+   ],
+   [
+    "05",
+    900,
+    1200
+   ],
+   [
+    "06",
+    900,
+    1200
+   ],
+   [
+    "07",
+    900,
+    1200
+   ],
+   [
+    "08",
+    900,
+    1200
+   ],
+   [
+    "09",
+    900,
+    1200
+   ],
+   [
+    "10",
+    900,
+    1200
+   ],
+   [
+    "11",
+    900,
+    1200
+   ]
+  ]
+ },
+ {
+  "id": 90671,
+  "cod": "5360",
+  "op": "Alquiler",
+  "tipo": "Departamento",
+  "amb": "2",
+  "titulo": "DEPARTAMENTO DOS AMBIENTES",
+  "calle": "Victor Hugo",
+  "altura": 5600,
+  "loc": "Villa Bosch",
+  "partido": "Tres De Febrero",
+  "moneda": "ARS",
+  "precio": 700000,
+  "expensas": 120000,
+  "m2": 50,
+  "terreno": 50,
+  "dorm": 1,
+  "banos": 1,
+  "coch": 1,
+  "antig": null,
+  "servicios": [
+   "Ascensor",
+   "Gas natural",
+   "Agua corriente",
+   "Cloacas",
+   "Luz",
+   "Asfalto"
+  ],
+  "nota": "",
+  "ajuste": "Trimestral IPC",
+  "texto": "Hermoso departamento tercer piso contrafrente con balcon frances y cochera.\nDormitorio con placard, amplio living comedor, cocina separada, sin artefacto de cocina, baño completo.",
+  "lat": -34.5862,
+  "lng": -58.5723,
+  "video": "",
+  "ml": "MLA2101397307",
+  "fotos": [
+   [
+    "01",
+    900,
+    1200
+   ],
+   [
+    "02",
+    900,
+    1200
+   ],
+   [
+    "03",
+    900,
+    1200
+   ],
+   [
+    "04",
+    900,
+    1200
+   ],
+   [
+    "05",
+    900,
+    1200
+   ],
+   [
+    "06",
+    900,
+    1200
+   ]
+  ]
+ },
+ {
+  "id": 90009,
+  "cod": "5356",
+  "op": "Alquiler",
+  "tipo": "Departamento",
+  "amb": "2",
+  "titulo": "DEPARTAMENTO DOS AMBIENTES",
+  "calle": "Jose Maria Bosch",
+  "altura": 700,
+  "loc": "Villa Bosch",
+  "partido": "Tres De Febrero",
+  "moneda": "ARS",
+  "precio": 600000,
+  "expensas": 120000,
+  "m2": 40,
+  "terreno": 45,
+  "dorm": 1,
+  "banos": 1,
+  "coch": null,
+  "antig": null,
+  "servicios": [
+   "Balcón",
+   "Ascensor",
+   "Gas natural",
+   "Agua corriente",
+   "Cloacas",
+   "Luz",
+   "Asfalto"
+  ],
+  "nota": "",
+  "ajuste": "Trimestral IPC",
+  "texto": "Departamento de dos ambientes primer piso contrafrente\nDormitorio con placard y balcon.\nBaño completo\nCocina comedor completa.\n\nCON SEGURO DE CAUCION",
+  "lat": -34.5861,
+  "lng": -58.5707,
+  "video": "",
+  "ml": "MLA4240160078",
+  "fotos": [
+   [
+    "01",
+    1200,
+    900
+   ],
+   [
+    "02",
+    1200,
+    900
+   ],
+   [
+    "03",
+    1200,
+    900
+   ],
+   [
+    "04",
+    1200,
+    900
+   ],
+   [
+    "05",
+    1200,
+    900
+   ],
+   [
+    "06",
+    1200,
+    900
+   ],
+   [
+    "07",
+    1200,
+    900
+   ],
+   [
+    "08",
+    1200,
+    900
+   ]
+  ]
+ },
+ {
+  "id": 89800,
+  "cod": "5353",
+  "op": "Alquiler",
+  "tipo": "Departamento",
+  "amb": "1",
+  "titulo": "monoambiente",
+  "calle": "Jose Hernandez",
+  "altura": 800,
+  "loc": "Villa Bosch",
+  "partido": "Tres De Febrero",
+  "moneda": "ARS",
+  "precio": 450000,
+  "expensas": 70000,
+  "m2": 32,
+  "terreno": 35,
+  "dorm": null,
+  "banos": 1,
+  "coch": null,
+  "antig": null,
+  "servicios": [
+   "Balcón",
+   "Gas natural",
+   "Agua corriente",
+   "Cloacas",
+   "Luz",
+   "Asfalto"
+  ],
+  "nota": "",
+  "ajuste": "Trimestral IPC",
+  "texto": "Hermoso monoambiente primer piso por escalera a la calle\nBaño completo, placard, cocina completa, a metros de la plaza Murialdo.\nCon seguro de caucion",
+  "lat": -34.586,
+  "lng": -58.5736,
+  "video": "",
+  "ml": "",
+  "fotos": [
+   [
+    "01",
+    900,
+    1200
+   ],
+   [
+    "02",
+    1200,
+    900
+   ],
+   [
+    "03",
+    1200,
+    900
+   ],
+   [
+    "04",
+    1200,
+    900
+   ],
+   [
+    "05",
+    1200,
+    900
+   ],
+   [
+    "06",
+    1200,
+    900
+   ],
+   [
+    "07",
+    1200,
+    900
+   ]
+  ]
+ },
+ {
+  "id": 89551,
+  "cod": "5250",
+  "op": "Alquiler",
+  "tipo": "Departamento",
+  "amb": "2",
+  "titulo": "DEPARTAMENTO 2 AMBIENTES",
+  "calle": "Profesor Aguer",
+  "altura": 4900,
+  "loc": "Villa Ballester",
+  "partido": "General San Martín",
+  "moneda": "ARS",
+  "precio": 500000,
+  "expensas": 110000,
+  "m2": 40,
+  "terreno": 40,
+  "dorm": 1,
+  "banos": 1,
+  "coch": null,
+  "antig": null,
+  "servicios": [
+   "Gas natural",
+   "Agua corriente",
+   "Cloacas",
+   "Luz",
+   "Asfalto"
+  ],
+  "nota": "",
+  "ajuste": "Trimestral IPC",
+  "texto": "Departamento en segundo piso lateral, con balcon frances. Muy buena ubicacion\nDormitorio con placard, cocina, living comedor y baño completo\n\nCon seguro de caucion",
+  "lat": -34.5511,
+  "lng": -58.5581,
+  "video": "",
+  "ml": "MLA1871714747",
+  "fotos": [
+   [
+    "01",
+    900,
+    1200
+   ],
+   [
+    "02",
+    900,
+    1200
+   ],
+   [
+    "03",
+    900,
+    1200
+   ],
+   [
+    "04",
+    900,
+    1200
+   ],
+   [
+    "05",
+    900,
+    1200
+   ],
+   [
+    "06",
+    900,
+    1200
+   ]
+  ]
+ },
+ {
+  "id": 89198,
+  "cod": "5245",
+  "op": "Alquiler",
+  "tipo": "Departamento",
+  "amb": "3",
+  "titulo": "DEPARTAMENTO 3 AMBIENTES",
+  "calle": "San Lorenzo",
+  "altura": 1800,
+  "loc": "Martín Coronado",
+  "partido": "Tres De Febrero",
+  "moneda": "ARS",
+  "precio": 850000,
+  "expensas": 80000,
+  "m2": 55,
+  "terreno": 65,
+  "dorm": 2,
+  "banos": 1,
+  "coch": null,
+  "antig": null,
+  "servicios": [
+   "Patio",
+   "Balcón",
+   "Gas natural",
+   "Agua corriente",
+   "Cloacas",
+   "Luz"
+  ],
+  "nota": "",
+  "ajuste": "Trimestral IPC",
+  "texto": "Departamento 3 ambientes , primer piso por escalera. Cuenta con cocina independiente, con acceso a patio interno. Living comedor con acceso al balcón al frente. Pasillo distribuidor , baño completo, 2 dormitorios al frente, ambos con placard. Espacio de contención para termotanque.",
+  "lat": -34.5874,
+  "lng": -58.5895,
+  "video": "",
+  "ml": "MLA1836746599",
+  "fotos": [
+   [
+    "01",
+    491,
+    1200
+   ],
+   [
+    "02",
+    1200,
+    674
+   ],
+   [
+    "03",
+    674,
+    1200
+   ],
+   [
+    "04",
+    1200,
+    674
+   ],
+   [
+    "05",
+    1200,
+    674
+   ],
+   [
+    "06",
+    1200,
+    674
+   ],
+   [
+    "07",
+    674,
+    1200
+   ],
+   [
+    "08",
+    674,
+    1200
+   ],
+   [
+    "09",
+    1200,
+    674
+   ],
+   [
+    "10",
+    1200,
+    674
+   ],
+   [
+    "11",
+    674,
+    1200
+   ],
+   [
+    "12",
+    1200,
+    674
+   ],
+   [
+    "13",
+    1200,
+    674
+   ],
+   [
+    "14",
+    1200,
+    674
+   ]
+  ]
+ },
+ {
+  "id": 88312,
+  "cod": "5243",
+  "op": "Alquiler",
+  "tipo": "Departamento",
+  "amb": "1",
+  "titulo": "DEPARTAMENTO MONOAMBIENTE A POCAS CUADRAS DE LA ESTACION DE",
+  "calle": "Cochabamba",
+  "altura": 800,
+  "loc": "Villa Bosch",
+  "partido": "Tres De Febrero",
+  "moneda": "ARS",
+  "precio": 500000,
+  "expensas": null,
+  "m2": 46,
+  "terreno": 50,
+  "dorm": null,
+  "banos": 1,
+  "coch": null,
+  "antig": null,
+  "servicios": [
+   "Ascensor",
+   "Agua corriente",
+   "Cloacas",
+   "Luz",
+   "Asfalto"
+  ],
+  "nota": "",
+  "ajuste": "",
+  "texto": "Monoambiente amplio, excelente estado, luminoso y ventilado.. Muy buena ubicación a pocas cuadras de la estación Villa Bosch de FFCC Urquiza. Cuenta con living comedor con cocina integrada y balcón al frente, baño completo con bañera. No tiene servicio de Gas ..",
+  "lat": -34.5882,
+  "lng": -58.5671,
+  "video": "https://youtu.be/fmEg5e7RYQk?feature=share",
+  "ml": "MLA3717218686",
+  "fotos": [
+   [
+    "01",
+    674,
+    1200
+   ],
+   [
+    "02",
+    1200,
+    674
+   ],
+   [
+    "03",
+    1200,
+    674
+   ],
+   [
+    "04",
+    1200,
+    674
+   ],
+   [
+    "05",
+    1200,
+    674
+   ],
+   [
+    "06",
+    674,
+    1200
+   ]
+  ]
+ },
+ {
+  "id": 88190,
+  "cod": "5241",
+  "op": "Alquiler",
+  "tipo": "Departamento",
+  "amb": "2",
+  "titulo": "DEPARTAMENTO 2 AMBIENTES",
+  "calle": "Rauch",
+  "altura": 2200,
+  "loc": "Caseros",
+  "partido": "Tres De Febrero",
+  "moneda": "ARS",
+  "precio": 600000,
+  "expensas": null,
+  "m2": 46,
+  "terreno": 50,
+  "dorm": 1,
+  "banos": 1,
+  "coch": null,
+  "antig": null,
+  "servicios": [
+   "Balcón",
+   "Ascensor",
+   "Gas natural",
+   "Agua corriente",
+   "Cloacas",
+   "Luz",
+   "Asfalto"
+  ],
+  "nota": "",
+  "ajuste": "",
+  "texto": "Hermoso departamento en esquina cercana a la estación de Caseros del FFCC San Martin. El edificio cuenta con ascensor, departamento en tercer piso, al ingresar encontramos el living comedor con ventana lateral y ventanal con balcón, cocina integrada a traves de un dasayunador, dormitorio con placard y baño completo.",
+  "lat": -34.6032,
+  "lng": -58.5601,
+  "video": "",
+  "ml": "MLA3717244302",
+  "fotos": [
+   [
+    "01",
+    1200,
+    900
+   ],
+   [
+    "02",
+    1200,
+    900
+   ],
+   [
+    "03",
+    1200,
+    900
+   ],
+   [
+    "04",
+    1200,
+    900
+   ],
+   [
+    "05",
+    900,
+    1200
+   ],
+   [
+    "06",
+    1200,
+    900
+   ],
+   [
+    "07",
+    1200,
+    900
+   ],
+   [
+    "08",
+    900,
+    1200
+   ]
+  ]
+ },
+ {
+  "id": 88161,
+  "cod": "5240",
+  "op": "Alquiler",
+  "tipo": "Departamento",
+  "amb": "2",
+  "titulo": "DEPARTAMENTO 2 AMBIENTES",
+  "calle": "Jose Maria Bosch",
+  "altura": 700,
+  "loc": "Villa Bosch",
+  "partido": "Tres De Febrero",
+  "moneda": "ARS",
+  "precio": 680000,
+  "expensas": null,
+  "m2": 47,
+  "terreno": 50,
+  "dorm": 1,
+  "banos": 1,
+  "coch": null,
+  "antig": null,
+  "servicios": [
+   "Balcón",
+   "Ascensor",
+   "Gas natural",
+   "Agua corriente",
+   "Cloacas",
+   "Luz",
+   "Asfalto"
+  ],
+  "nota": "",
+  "ajuste": "",
+  "texto": "Hermoso departamento en primer piso al frente, en muy buena ubicación, sólo a 3 cuadras de la estación de Villa Bosch. Cuenta con cocina living comedor integrados con balcón, baño completo y dormitorio con placard.",
+  "lat": null,
+  "lng": null,
+  "video": "",
+  "ml": "MLA4240135800",
+  "fotos": [
+   [
+    "01",
+    900,
+    1200
+   ],
+   [
+    "02",
+    900,
+    1200
+   ],
+   [
+    "03",
+    900,
+    1200
+   ],
+   [
+    "04",
+    900,
+    1200
+   ]
+  ]
+ },
+ {
+  "id": 87488,
+  "cod": "5039",
+  "op": "Alquiler",
+  "tipo": "Local",
+  "amb": "",
+  "titulo": "local 25 mts2",
+  "calle": "Quintana",
+  "altura": 1000,
+  "loc": "Villa Bosch",
+  "partido": "Tres De Febrero",
+  "moneda": "ARS",
+  "precio": 1200000,
+  "expensas": null,
+  "m2": 25,
+  "terreno": 25,
+  "dorm": null,
+  "banos": 1,
+  "coch": null,
+  "antig": null,
+  "servicios": [
+   "Agua corriente",
+   "Cloacas",
+   "Luz"
+  ],
+  "nota": "",
+  "ajuste": "",
+  "texto": "Local con altillo para deposito - excelente ubicacion\nBaño.\nAjuste cada 3 meses a IPC\nNo se permite nada de alimentos.",
+  "lat": -34.5892,
+  "lng": -58.5724,
+  "video": "",
+  "ml": "MLA3232157274",
+  "fotos": [
+   [
+    "01",
+    900,
+    1200
+   ],
+   [
+    "02",
+    900,
+    1200
+   ],
+   [
+    "03",
+    900,
+    1200
+   ],
+   [
+    "04",
+    900,
+    1200
+   ]
+  ]
+ },
+ {
+  "id": 82235,
+  "cod": "5204",
+  "op": "Alquiler",
+  "tipo": "Casa",
+  "amb": "3",
+  "titulo": "AMPLIA CASA EXCELENTE UBICACION",
+  "calle": "Santos Vega",
+  "altura": 5700,
+  "loc": "Villa Bosch",
+  "partido": "Tres De Febrero",
+  "moneda": "ARS",
+  "precio": 2000000,
+  "expensas": null,
+  "m2": 120,
+  "terreno": 200,
+  "dorm": 2,
+  "banos": 2,
+  "coch": 2,
+  "antig": null,
+  "servicios": [
+   "Jardín",
+   "Gas natural",
+   "Agua corriente",
+   "Cloacas",
+   "Luz",
+   "Asfalto"
+  ],
+  "nota": "",
+  "ajuste": "",
+  "texto": "Casa 3 ambientes con salida a 2 calles, con dos cocheras. 2 dormitorios, 2 baños, oficina, aires acondicionados, amplio parque. Terraza con depósito familiar, lavadero cubierto? lavadero descubierto. Excelente ubicación en el centro comercial de Villa Bosch.",
+  "lat": -34.6083,
+  "lng": -58.3712,
+  "video": "",
+  "ml": "MLA2295406481",
+  "fotos": [
+   [
+    "01",
+    1200,
+    900
+   ],
+   [
+    "02",
+    1200,
+    900
+   ],
+   [
+    "03",
+    900,
+    1200
+   ],
+   [
+    "04",
+    900,
+    1200
+   ],
+   [
+    "05",
+    1200,
+    900
+   ],
+   [
+    "06",
+    1200,
+    900
+   ],
+   [
+    "07",
+    1200,
+    900
+   ],
+   [
+    "08",
+    1200,
+    900
+   ],
+   [
+    "09",
+    1200,
+    900
+   ],
+   [
+    "10",
+    900,
+    1200
+   ],
+   [
+    "11",
+    1200,
+    900
+   ],
+   [
+    "12",
+    1200,
+    900
+   ],
+   [
+    "13",
+    900,
+    1200
+   ],
+   [
+    "14",
+    900,
+    1200
+   ],
+   [
+    "15",
+    900,
+    1200
+   ],
+   [
+    "16",
+    900,
+    1200
+   ],
+   [
+    "17",
+    900,
+    1200
+   ],
+   [
+    "18",
+    900,
+    1200
+   ]
+  ]
+ }
+]
