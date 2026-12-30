@@ -114,7 +114,7 @@ pagina({
 <small class="osm">Calles: © colaboradores de OpenStreetMap</small></div>
 <div class="franja"><div class="quiero" role="group" aria-label="Operación"><button type="button" data-op="Venta" aria-pressed="true">Comprar</button><button type="button" data-op="Alquiler" aria-pressed="false">Alquilar</button></div><label>Tipo<select id="tipo2"></select></label><label>Zona<select id="zona2"></select></label></div></section>
 
-<section class="sec nuevas" id="nuevas"><div class="sec-t rv"><h2>Recién llegadas</h2><p><a class="lnk" href="/venta">${nv} en venta</a><a class="lnk" href="/alquiler">${na} en alquiler</a></p></div><div class="grilla fila rv">${primero.filter(p => p.tapa && (p.destacada || !C.noDestacar.includes(p.id))).slice(0, 6).map(p => ficha(p)).join('')}</div></section>
+<section class="sec nuevas" id="nuevas"><div class="sec-t rv"><h2>${P.some(p => p.destacada) ? 'Destacadas' : 'Recién llegadas'}</h2><p><a class="lnk" href="/venta">${nv} en venta</a><a class="lnk" href="/alquiler">${na} en alquiler</a></p></div><div class="grilla fila rv">${primero.filter(p => p.tapa && (p.destacada || !C.noDestacar.includes(p.id))).slice(0, 6).map(p => ficha(p)).join('')}</div></section>
 
 <section class="tasar-sec" id="tasa-sec"><img src="/img/casa.webp" alt="Casa de ladrillo de dos plantas, con jardín al frente" width="1290" height="967" loading="lazy"><div class="placa rv"><h2>¿Cuánto vale tu propiedad?</h2><p>Contanos dónde está y cómo es. Seguimos por WhatsApp.</p><button type="button" class="btn" data-abre="tasar"><span>Pedir tasación</span></button></div></section>
 
