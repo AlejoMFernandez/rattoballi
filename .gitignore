@@ -6,3 +6,7 @@ public/alquiler
 public/sitemap.xml
 public/robots.txt
 public/datos/mapa.json
+
+public/admin/practica.json
+public/datos/ids.json
+public/datos/version.json

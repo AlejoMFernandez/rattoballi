@@ -5,3 +5,9 @@
 - `datos/propiedades.json`: solo datos públicos de las propiedades. Nunca poner notas internas ni datos de dueños.
 - `datos/sitio.json`: WhatsApp, horarios y `publicada`. Mientras `publicada` sea `false`, Google no indexa la web de prueba. Pasarla a `true` al conectar rattoballi.com.ar.
 - `vercel.json` se genera: tiene las redirecciones desde las direcciones viejas.
+
+## Panel (/admin)
+- `public/admin/base.json` vacío: modo práctica, todo queda en el navegador. Con `url` y `key` (la clave publicable, nunca la secreta) usa la base real.
+- `base/001_panel.sql` crea la base en un proyecto nuevo de Supabase. Los mails que pueden entrar van en la tabla `equipo` y los usuarios se crean en Authentication.
+- La dirección del deploy hook de Vercel se guarda en `privada.config` con la clave `vercel`. No va en el repo.
+- Con la base conectada, la web se arma con lo que está en el panel. Si la base no responde, el armado se corta y queda publicada la versión anterior.
