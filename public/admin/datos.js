@@ -47,7 +47,8 @@ function deBase() {
   const post = (ruta, b) => api(ruta, { method: 'POST', body: JSON.stringify(b) }), llano = p => ({ ...p, privado: { ...PRIV, ...p.privado }, portales: Array.isArray(p.portales) ? Object.fromEntries(p.portales.map(x => [x.portal, x])) : p.portales || {} }), fn = async b => { const r = await post('/functions/v1/mercadolibre', b); if (r?.error && !r.ref) throw Error(r.error); return r };
   return {
     async sesion() { if (!S) return null; try { const e = await api('/rest/v1/equipo?select=nombre'); if (!e.length) { recordar(null); return null } return e[0] } catch (er) { if (er.message === 'sin_sesion') return null; throw er } },
-    async entrar(mail, clave) { S = null; recordar(await pedir('/auth/v1/token?grant_type=password', { method: 'POST', body: JSON.stringify({ email: mail.trim().toLowerCase(), password: clave }) })); const e = await this.sesion(); if (!e) throw Error('sin_permiso'); return e },
+    // Se entra con un usuario ("paula"). Supabase pide un mail, así que por dentro es paula@rattoballi.com.ar; a esa dirección nunca se manda nada.
+    async entrar(u, clave) { S = null; const n = u.trim().toLowerCase(), mail = n.includes('@') ? n : n.normalize('NFD').replace(/[^a-z0-9._-]/g, '') + '@rattoballi.com.ar'; recordar(await pedir('/auth/v1/token?grant_type=password', { method: 'POST', body: JSON.stringify({ email: mail, password: clave }) })); const e = await this.sesion(); if (!e) throw Error('sin_permiso'); return e },
     async salir() { try { await pedir('/auth/v1/logout?scope=local', { method: 'POST' }) } catch { } recordar(null) },
     clave: c => api('/auth/v1/user', { method: 'PUT', body: JSON.stringify({ password: c }) }),
     async lista() { const l = []; for (let i = 0; ; i += 500) { const t = await api(`/rest/v1/propiedades?select=*,privado(*),portales(*)&order=id.desc&limit=500&offset=${i}`); l.push(...t); if (t.length < 500) return l.map(llano) } },

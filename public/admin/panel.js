@@ -1,4 +1,4 @@
-import { base, practica, PRIV } from '/admin/datos.js?v=3';
+import { base, practica, PRIV } from '/admin/datos.js?v=4';
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)], app = $('#app');
 const e = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 const mil = n => n === null || n === undefined || n === '' ? '' : Math.round(n).toLocaleString('es-AR'), num = t => { const d = String(t).split(',')[0].replace(/\D/g, '').slice(0, 12); return d ? +d : null };
@@ -329,9 +329,9 @@ ${practica ? '' : `<form class="tarj caj" id="cl"><h2>Tu usuario</h2><p>Entraste
 
 /* ---------- entrar y moverse ---------- */
 function pantallaEntrar(av = '') {
-  app.innerHTML = `<div class="entrar"><form><img src="/img/logo.svg" alt="Carlos J. Rattoballi" width="1044" height="253"><h1>Entrar al panel</h1><p class="er" role="alert" style="color:var(--rojo-t);font-weight:700"${av ? '' : ' hidden'}>${e(av)}</p>${campo('Tu mail', '<input type="email" id="ma" autocomplete="username" required>')}<div>${campo('Tu contraseña', '<input type="password" id="co" autocomplete="current-password" required>')}<button type="button" class="lnk" id="ver">Mostrar la contraseña</button></div><button class="btn" type="submit">Entrar</button></form></div>`;
+  app.innerHTML = `<div class="entrar"><form><img src="/img/logo.svg" alt="Carlos J. Rattoballi" width="1044" height="253"><h1>Entrar al panel</h1><p class="er" role="alert" style="color:var(--rojo-t);font-weight:700"${av ? '' : ' hidden'}>${e(av)}</p>${campo('Tu usuario', '<input id="ma" autocomplete="username" autocapitalize="none" autocorrect="off" spellcheck="false" required>')}<div>${campo('Tu contraseña', '<input type="password" id="co" autocomplete="current-password" required>')}<button type="button" class="lnk" id="ver">Mostrar la contraseña</button></div><button class="btn" type="submit">Entrar</button></form></div>`;
   $('#ver').onclick = () => { const c = $('#co'), v = c.type === 'password'; c.type = v ? 'text' : 'password'; $('#ver').textContent = v ? 'Ocultar la contraseña' : 'Mostrar la contraseña' };
-  $('form').onsubmit = async ev => { ev.preventDefault(); const b = $('form .btn'), er = $('.er'); b.disabled = true; b.textContent = 'Entrando…'; try { YO = await base.entrar($('#ma').value, $('#co').value); await traer(); ruta() } catch (x) { console.warn(x); er.hidden = false; er.textContent = ERR[x.message] || (x.n === 400 ? 'El mail o la contraseña no coinciden. Fijate si están bien escritos.' : x.n === 429 ? 'Hubo muchos intentos. Esperá unos minutos y probá de nuevo.' : 'No se pudo entrar. Probá de nuevo.'); b.disabled = false; b.textContent = 'Entrar' } };
+  $('form').onsubmit = async ev => { ev.preventDefault(); const b = $('form .btn'), er = $('.er'); b.disabled = true; b.textContent = 'Entrando…'; try { YO = await base.entrar($('#ma').value, $('#co').value); await traer(); ruta() } catch (x) { console.warn(x); er.hidden = false; er.textContent = ERR[x.message] || (x.n === 400 ? 'El usuario o la contraseña no coinciden. Fijate si están bien escritos.' : x.n === 429 ? 'Hubo muchos intentos. Esperá unos minutos y probá de nuevo.' : 'No se pudo entrar. Probá de nuevo.'); b.disabled = false; b.textContent = 'Entrar' } };
 }
 const traer = async () => { [L, AJ, CO, PT] = await Promise.all([base.lista(), base.ajustes(), base.consultas(), base.portalEstado()]) };
 let actual = '';

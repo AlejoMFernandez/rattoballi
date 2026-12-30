@@ -20,3 +20,6 @@
 ## Que la base no se pause
 - `api/latido.mjs` consulta la base una vez por día (cron de Vercel).
 - Al armar la web se copian las fotos del panel, así la web no depende de la base para mostrarse.
+
+## Usuarios
+- Se entra con usuario y contraseña. En Supabase (Authentication, Users) cada usuario se crea como `usuario@rattoballi.com.ar`, con "Auto Confirm User" marcado, y se agrega a la tabla `equipo`.
