@@ -11,3 +11,8 @@
 - `base/001_panel.sql` crea la base en un proyecto nuevo de Supabase. Los mails que pueden entrar van en la tabla `equipo` y los usuarios se crean en Authentication.
 - La dirección del deploy hook de Vercel se guarda en `privada.config` con la clave `vercel`. No va en el repo.
 - Con la base conectada, la web se arma con lo que está en el panel. Si la base no responde, el armado se corta y queda publicada la versión anterior.
+
+## Mercado Libre
+- `base/funciones/mercadolibre/index.ts` es la función del servidor (Supabase, con `verify_jwt` apagado: revisa el usuario por su cuenta). Publica, actualiza, pausa, cierra y revisa avisos.
+- Necesita `ML_APP_ID`, `ML_SECRETO`, `PANEL` y `WEB` cargados como secretos en Supabase. Nunca van en el repo.
+- La dirección de vuelta que se registra en la aplicación de Mercado Libre es `https://<proyecto>.supabase.co/functions/v1/mercadolibre`.

@@ -10,15 +10,23 @@ create table public.propiedades (
   cod text not null default '', op text not null default 'Venta' check (op in ('Venta','Alquiler')), tipo text not null default 'Casa', amb text not null default '',
   calle text not null default '', altura int, loc text not null default '', partido text not null default '', lat double precision, lng double precision,
   moneda text not null default 'USD' check (moneda in ('USD','ARS')), precio numeric check (precio >= 0), expensas numeric check (expensas >= 0), ajuste text not null default '',
-  m2 numeric, terreno numeric, dorm int, banos int, coch int, antig int, servicios text[] not null default '{}',
-  texto text not null default '', nota text not null default '', video text not null default '', ml text not null default '',
+  m2 numeric, terreno numeric, dorm int, banos int, toil int, coch int, antig int, servicios text[] not null default '{}',
+  texto text not null default '', nota text not null default '', video text not null default '',
   fotos jsonb not null default '[]' check (jsonb_typeof(fotos) = 'array'), og text not null default '',
   estado text not null default 'borrador' check (estado in ('borrador','publicada','reservada','pausada','cerrada','papelera')),
   destacada boolean not null default false, creada timestamptz not null default now(), cambiada timestamptz not null default now(), quien text not null default '');
 create index on public.propiedades (estado);
-create table public.privado (id bigint primary key references public.propiedades on delete cascade, numero text not null default '', piso text not null default '', dueno text not null default '', tel text not null default '', llaves text not null default '', notas text not null default '');
+create table public.privado (id bigint primary key references public.propiedades on delete cascade, numero text not null default '', piso text not null default '', dueno text not null default '', tel text not null default '', llaves text not null default '', notas text not null default '', historial jsonb not null default '[]');
 create table public.ajustes (id int primary key default 1 check (id = 1), datos jsonb not null default '{}');
 insert into public.ajustes default values;
+
+-- Avisos en portales: los escribe solo la función del servidor. El equipo los ve.
+create table public.portales (id bigint references public.propiedades on delete cascade, portal text check (portal in ('ml','zp')), ref text not null default '', estado text not null default 'publicada', error text not null default '', link text not null default '', cuando timestamptz not null default now(), primary key (id, portal));
+create table public.conexiones (portal text primary key, cuenta text not null default '', cuando timestamptz not null default now());
+create table privada.permisos (portal text primary key, datos jsonb not null);
+create table public.consultas (id bigint generated always as identity primary key, nombre text not null, tel text not null default '', prop bigint references public.propiedades on delete set null, op text not null default '', tipo text not null default '', zona text not null default '', amb text not null default '', moneda text not null default 'USD', hasta numeric, notas text not null default '', estado text not null default 'nueva' check (estado in ('nueva','seguimiento','visita','cerrada')), proximo date, creada timestamptz not null default now());
+create index on public.consultas (prop);
+create function public.plata(n numeric, m text) returns text language sql immutable set search_path = '' as $$ select case when n is null or n = 0 then 'Consultar' else case m when 'USD' then 'USD ' else '$ ' end || replace(to_char(n, 'FM999,999,999,999'), ',', '.') end $$;
 
 create function public.es_equipo() returns boolean language sql stable security definer set search_path = '' as
 $$ select exists (select 1 from public.equipo where mail = lower(auth.jwt() ->> 'email')) $$;
@@ -27,12 +35,22 @@ alter table public.equipo enable row level security;
 alter table public.propiedades enable row level security;
 alter table public.privado enable row level security;
 alter table public.ajustes enable row level security;
-revoke all on public.equipo, public.propiedades, public.privado, public.ajustes from anon, authenticated;
+alter table public.portales enable row level security;
+alter table public.conexiones enable row level security;
+alter table public.consultas enable row level security;
+revoke all on public.equipo, public.propiedades, public.privado, public.ajustes, public.portales, public.conexiones, public.consultas from anon, authenticated;
+grant select on public.portales, public.conexiones to authenticated;
+grant select, insert, update, delete on public.consultas to authenticated;
+grant select on public.propiedades, public.ajustes to service_role;
+grant select, insert, update, delete on public.portales, public.conexiones to service_role;
+create policy "el equipo ve avisos" on public.portales for select to authenticated using ((select public.es_equipo()));
+create policy "el equipo ve conexiones" on public.conexiones for select to authenticated using ((select public.es_equipo()));
+create policy "el equipo maneja consultas" on public.consultas for all to authenticated using ((select public.es_equipo())) with check ((select public.es_equipo()));
 grant select on public.equipo to authenticated;
 grant select, insert, update, delete on public.propiedades, public.privado to authenticated;
 grant select, update on public.ajustes to authenticated;
 grant select on public.ajustes to anon;
-grant select (id,cod,op,tipo,amb,calle,altura,loc,partido,lat,lng,moneda,precio,expensas,ajuste,m2,terreno,dorm,banos,coch,antig,servicios,texto,nota,video,ml,fotos,og,estado,destacada) on public.propiedades to anon;
+grant select (id,cod,op,tipo,amb,calle,altura,loc,partido,lat,lng,moneda,precio,expensas,ajuste,m2,terreno,dorm,banos,toil,coch,antig,servicios,texto,nota,video,fotos,og,estado,destacada) on public.propiedades to anon;
 create policy "cada uno se ve" on public.equipo for select to authenticated using (mail = lower((select auth.jwt()) ->> 'email'));
 create policy "la web lee lo publicado" on public.propiedades for select to anon using (estado in ('publicada','reservada'));
 create policy "el equipo maneja propiedades" on public.propiedades for all to authenticated using ((select public.es_equipo())) with check ((select public.es_equipo()));
@@ -43,7 +61,7 @@ create policy "el equipo cambia ajustes" on public.ajustes for update to authent
 
 -- Guarda la ficha y lo privado juntos. Si otra persona la cambió mientras tanto, avisa y no pisa nada.
 create function public.guardar(p jsonb, v jsonb, antes timestamptz default null) returns jsonb language plpgsql security invoker set search_path = '' as $$
-declare r public.propiedades; w public.privado; i bigint := (p ->> 'id')::bigint;
+declare r public.propiedades; a public.propiedades; h jsonb := '[]'; w public.privado; i bigint := (p ->> 'id')::bigint;
 begin
   if not public.es_equipo() then raise exception 'sin_permiso'; end if;
   if i is null then
@@ -54,14 +72,16 @@ begin
     if not found then raise exception 'no_esta'; end if;
     if antes is not null and r.cambiada <> antes then raise exception 'la_cambio_otro:%', r.quien; end if;
   end if;
-  i := r.id;
+  i := r.id; a := r;
   r := jsonb_populate_record(r, p - 'id' - 'creada' - 'cambiada' - 'quien' - case when coalesce(p ->> 'cod', '') = '' then 'cod' else '' end);
-  update public.propiedades set cod=r.cod, op=r.op, tipo=r.tipo, amb=r.amb, calle=r.calle, altura=r.altura, loc=r.loc, partido=r.partido, lat=r.lat, lng=r.lng, moneda=r.moneda, precio=r.precio, expensas=r.expensas, ajuste=r.ajuste, m2=r.m2, terreno=r.terreno, dorm=r.dorm, banos=r.banos, coch=r.coch, antig=r.antig, servicios=r.servicios, texto=r.texto, nota=r.nota, video=r.video, ml=r.ml, fotos=r.fotos, og=r.og, estado=r.estado, destacada=r.destacada, cambiada=clock_timestamp(),
+  update public.propiedades set cod=r.cod, op=r.op, tipo=r.tipo, amb=r.amb, calle=r.calle, altura=r.altura, loc=r.loc, partido=r.partido, lat=r.lat, lng=r.lng, moneda=r.moneda, precio=r.precio, expensas=r.expensas, ajuste=r.ajuste, m2=r.m2, terreno=r.terreno, dorm=r.dorm, banos=r.banos, toil=r.toil, coch=r.coch, antig=r.antig, servicios=r.servicios, texto=r.texto, nota=r.nota, video=r.video, fotos=r.fotos, og=r.og, estado=r.estado, destacada=r.destacada, cambiada=clock_timestamp(),
     quien = coalesce((select nombre from public.equipo where mail = lower(auth.jwt() ->> 'email')), '') where id = i returning * into r;
-  select * into w from public.privado where id = i; w := jsonb_populate_record(w, coalesce(v, '{}') - 'id');
-  insert into public.privado values (i, coalesce(w.numero,''), coalesce(w.piso,''), coalesce(w.dueno,''), coalesce(w.tel,''), coalesce(w.llaves,''), coalesce(w.notas,''))
-    on conflict (id) do update set numero=excluded.numero, piso=excluded.piso, dueno=excluded.dueno, tel=excluded.tel, llaves=excluded.llaves, notas=excluded.notas returning * into w;
-  return to_jsonb(r) || jsonb_build_object('privado', to_jsonb(w));
+  if p ->> 'id' is not null and (a.precio, a.moneda) is distinct from (r.precio, r.moneda) then h := h || jsonb_build_object('f', now(), 'q', r.quien, 't', 'Precio: de ' || public.plata(a.precio, a.moneda) || ' a ' || public.plata(r.precio, r.moneda)); end if;
+  if p ->> 'id' is not null and a.estado <> r.estado then h := h || jsonb_build_object('f', now(), 'q', r.quien, 't', 'Estado: ' || case r.estado when 'publicada' then 'En la web' when 'cerrada' then 'Vendida o alquilada' when 'borrador' then 'Sin terminar' else initcap(r.estado) end); end if;
+  select * into w from public.privado where id = i; w := jsonb_populate_record(w, coalesce(v, '{}') - 'id' - 'historial');
+  insert into public.privado values (i, coalesce(w.numero,''), coalesce(w.piso,''), coalesce(w.dueno,''), coalesce(w.tel,''), coalesce(w.llaves,''), coalesce(w.notas,''), coalesce(w.historial,'[]') || h)
+    on conflict (id) do update set numero=excluded.numero, piso=excluded.piso, dueno=excluded.dueno, tel=excluded.tel, llaves=excluded.llaves, notas=excluded.notas, historial=excluded.historial returning * into w;
+  return to_jsonb(r) || jsonb_build_object('privado', to_jsonb(w), 'portales', coalesce((select jsonb_object_agg(portal, to_jsonb(x)) from public.portales x where x.id = i), '{}'));
 end $$;
 
 -- Pide a Vercel que rehaga la web. La dirección secreta queda guardada en privada.config.
@@ -72,6 +92,12 @@ begin
   select valor into u from privada.config where clave = 'vercel'; if u is null then return false; end if;
   perform net.http_post(url := u); return true;
 end $$;
+-- Permisos de los portales (llaves de Mercado Libre): solo los lee y escribe la función del servidor.
+create function public.permiso_leer(k text) returns jsonb language sql security definer set search_path = '' as $$ select datos from privada.permisos where portal = k $$;
+create function public.permiso_guardar(k text, d jsonb) returns void language sql security definer set search_path = '' as $$ insert into privada.permisos values (k, d) on conflict (portal) do update set datos = excluded.datos $$;
+revoke execute on function public.permiso_leer(text), public.permiso_guardar(text, jsonb) from public, anon, authenticated;
+grant execute on function public.permiso_leer(text), public.permiso_guardar(text, jsonb) to service_role;
+grant execute on function public.plata(numeric, text) to authenticated;
 revoke execute on function public.guardar(jsonb, jsonb, timestamptz), public.publicar(), public.es_equipo() from public, anon;
 grant execute on function public.guardar(jsonb, jsonb, timestamptz), public.publicar(), public.es_equipo() to authenticated;
 

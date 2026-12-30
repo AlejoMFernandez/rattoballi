@@ -8,13 +8,13 @@ const SAL = 'public/', V = C.version, BASE = JSON.parse(readFileSync('public/adm
 let P;
 if (BASE.url) {
   const traer = async r => { const x = await fetch(BASE.url + '/rest/v1/' + r, { headers: { apikey: BASE.key }, signal: AbortSignal.timeout(20000) }); if (!x.ok) throw Error(`La base respondió ${x.status}: ${await x.text()}`); return x.json() };
-  P = await traer('propiedades?select=id,cod,op,tipo,amb,calle,altura,loc,partido,lat,lng,moneda,precio,expensas,ajuste,m2,terreno,dorm,banos,coch,antig,servicios,texto,nota,video,ml,fotos,og,estado,destacada&order=id.desc&limit=1000');
+  P = await traer('propiedades?select=id,cod,op,tipo,amb,calle,altura,loc,partido,lat,lng,moneda,precio,expensas,ajuste,m2,terreno,dorm,banos,toil,coch,antig,servicios,texto,nota,video,fotos,og,estado,destacada&order=id.desc&limit=1000');
   if (!P.length) throw Error('La base no devolvió propiedades'); const a = (await traer('ajustes?select=datos'))[0]?.datos || {};
   for (const k of ['whatsapp', 'horario', 'aviso']) if (a[k] !== undefined) C[k] = a[k];
 } else P = JSON.parse(readFileSync('datos/propiedades.json', 'utf8'));
 for (const p of P) { const t = C.tapas[p.id]; p.fotos = p.fotos.map(f => Array.isArray(f) ? { s: `/fotos/${p.id}/${f[0]}.webp`, m: `/fotos/${p.id}/m${f[0]}.webp`, w: f[1], h: f[2] } : f); if (t && !BASE.url) p.fotos.sort((a, b) => b.s.endsWith(`/${t}.webp`) - a.s.endsWith(`/${t}.webp`)) }
 mkdirSync(SAL + 'admin', { recursive: true });
-writeFileSync(SAL + 'admin/practica.json', JSON.stringify({ props: P.map(p => ({ ...p, og: '', estado: 'publicada', destacada: false, quien: '', privado: { numero: '', piso: '', dueno: '', tel: '', llaves: '', notas: '' } })), ajustes: { whatsapp: C.whatsapp, horario: C.horario, aviso: '' } }));
+writeFileSync(SAL + 'admin/practica.json', JSON.stringify({ props: P.map(({ ml, estado, ...p }) => ({ toil: null, ...p, portales: ml ? { ml: { ref: ml, estado: 'publicada' } } : {}, og: '', estado: 'publicada', destacada: false, quien: '', privado: { numero: '', piso: '', dueno: '', tel: '', llaves: '', notas: '', historial: [] } })), ajustes: { whatsapp: C.whatsapp, horario: C.horario, aviso: '' } }));
 const absU = u => u.startsWith('http') ? u : C.dominio + u;
 const e = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 const slug = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
@@ -135,7 +135,7 @@ for (const op of ['Venta', 'Alquiler']) { listado(op); zonas(op).forEach(z => li
 /* una página por propiedad */
 for (const p of P) {
   const F = p.fotos.map(f => ({ s: e(f.s), m: e(f.m), w: +f.w, h: +f.h }));
-  const datos = [['Superficie cubierta', p.m2 && mil(p.m2) + ' m²'], [['Lote', 'Casa', 'Chalet'].includes(p.tipo) ? 'Terreno' : 'Superficie total', p.terreno && mil(p.terreno) + ' m²'], ['Ambientes', parseInt(p.amb) > 0 && p.amb.replace('+', ' o más')], ['Dormitorios', p.dorm], ['Baños', p.banos], ['Cocheras', p.coch], ['Antigüedad', p.antig && `${p.antig} ${p.antig === 1 ? 'año' : 'años'}`]].filter(x => x[1]);
+  const datos = [['Superficie cubierta', p.m2 && mil(p.m2) + ' m²'], [['Lote', 'Casa'].includes(p.tipo) ? 'Terreno' : 'Superficie total', p.terreno && mil(p.terreno) + ' m²'], ['Ambientes', parseInt(p.amb) > 0 && p.amb.replace('+', ' o más')], ['Dormitorios', p.dorm], ['Baños', p.banos], ['Toilettes', p.toil], ['Cocheras', p.coch], ['Antigüedad', p.antig && `${p.antig} ${p.antig === 1 ? 'año' : 'años'}`]].filter(x => x[1]);
   const texto = p.texto.split(/\n+/).map(t => t.trim().replace(/ +([,.;:])/g, '$1').replace(/\.\.+$/, '.')).filter(Boolean);
   const cerca = P.filter(q => q.id !== p.id && q.op === p.op && q.tapa).map(q => [((q.lat ?? 0) - (p.lat ?? C.lat)) ** 2 + ((q.lng ?? 0) - (p.lng ?? C.lng)) ** 2 + (q.tipo === p.tipo ? 0 : .0001), q]).sort((a, b) => a[0] - b[0]).slice(0, 3).map(x => x[1]);
   const link = (C.publicada ? C.dominio : C.prueba) + p.url, pal = p.op === 'Venta' ? 'venta' : 'alquiler';
