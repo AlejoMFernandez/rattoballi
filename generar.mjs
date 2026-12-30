@@ -102,7 +102,7 @@ pagina({
   pre: '<link rel="preload" as="image" href="/img/parque-m.webp" media="(max-width:767px)"><link rel="preload" as="image" href="/img/parque.webp" media="(min-width:768px)">',
   cuerpo: `
 <section class="cartel-hero"><div class="fotos" aria-hidden="true">${foto('Venta', 'parque', 1)}${foto('Alquiler', 'balcon2')}${foto('Tasar', 'frente')}</div>
-<div class="cartel"><i class="t t1"></i><i class="t t2"></i><div class="azul"><h1>Villa Bosch, mi país.</h1></div>
+<div class="cartel"><i class="t t1"></i><i class="t t2"></i><div class="azul"><h1 class="oculto">Inmobiliaria en Villa Bosch</h1></div>
 <form class="blanco" action="/venta" method="get" data-buscador><div class="quiero" role="group" aria-label="Qué querés hacer"><button type="button" data-op="Venta" aria-pressed="true">Comprar</button><button type="button" data-op="Alquiler" aria-pressed="false">Alquilar</button><button type="button" data-op="Tasar" aria-pressed="false">Tasar</button></div>
 <div class="busca"><label>Tipo<select id="tipo" name="tipo">${opc(tipos('Venta'), '', 'Todos')}</select></label><label>Zona<select id="zona" name="zona">${opc(zonas('Venta'), '', 'Todas')}</select></label><button class="btn" type="submit"><span id="cuantas">Ver ${nv} propiedades</span></button></div>
 <div class="tasa" hidden><p>¿Querés saber cuánto vale tu propiedad?</p><button type="button" class="btn" data-abre="tasar"><span>Pedir tasación</span></button></div></form>
