@@ -5,6 +5,12 @@
  "buildCommand": "node generar.mjs",
  "installCommand": "",
  "outputDirectory": "public",
+ "crons": [
+  {
+   "path": "/api/latido",
+   "schedule": "0 11 * * *"
+  }
+ ],
  "redirects": [
   {
    "source": "/detalle-item.php",

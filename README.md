@@ -16,3 +16,7 @@
 - `base/funciones/mercadolibre/index.ts` es la función del servidor (Supabase, con `verify_jwt` apagado: revisa el usuario por su cuenta). Publica, actualiza, pausa, cierra y revisa avisos.
 - Necesita `ML_APP_ID`, `ML_SECRETO`, `PANEL` y `WEB` cargados como secretos en Supabase. Nunca van en el repo.
 - La dirección de vuelta que se registra en la aplicación de Mercado Libre es `https://<proyecto>.supabase.co/functions/v1/mercadolibre`.
+
+## Que la base no se pause
+- `api/latido.mjs` consulta la base una vez por día (cron de Vercel).
+- Al armar la web se copian las fotos del panel, así la web no depende de la base para mostrarse.

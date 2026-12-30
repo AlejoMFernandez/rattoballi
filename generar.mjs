@@ -1,5 +1,5 @@
 // Genera la web a partir de datos/propiedades.json. Uso: node generar.mjs
-import { readFileSync, writeFileSync, mkdirSync, rmSync, existsSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, rmSync, existsSync, copyFileSync } from 'node:fs';
 import { dirname } from 'node:path';
 
 const C = JSON.parse(readFileSync('datos/sitio.json', 'utf8'));
@@ -13,6 +13,16 @@ if (BASE.url) {
   for (const k of ['whatsapp', 'horario', 'aviso']) if (a[k] !== undefined) C[k] = a[k];
 } else P = JSON.parse(readFileSync('datos/propiedades.json', 'utf8'));
 for (const p of P) { const t = C.tapas[p.id]; p.fotos = p.fotos.map(f => Array.isArray(f) ? { s: `/fotos/${p.id}/${f[0]}.webp`, m: `/fotos/${p.id}/m${f[0]}.webp`, w: f[1], h: f[2] } : f); if (t && !BASE.url) p.fotos.sort((a, b) => b.s.endsWith(`/${t}.webp`) - a.s.endsWith(`/${t}.webp`)) }
+/* Las fotos cargadas en el panel se copian a la web. Así la web se ve completa aunque la base esté pausada o caída. */
+if (BASE.url) {
+  const raiz = BASE.url + '/storage/v1/object/public/fotos/', guarda = 'node_modules/.cache/fotos/', cola = new Map();
+  const local = u => { if (!u?.startsWith(raiz)) return u; const n = u.slice(raiz.length); if (!/^\d+\/[\w.-]+$/.test(n)) return u; cola.set(n, u); return '/fotos/' + n };
+  for (const p of P) { p.fotos = p.fotos.map(f => ({ ...f, s: local(f.s), m: local(f.m) })); p.og = local(p.og) }
+  const l = [...cola], mal = []; let nuevas = 0;
+  await Promise.all(Array.from({ length: 12 }, async () => { for (let x; x = l.pop();) { const [n, u] = x; try { if (!existsSync(guarda + n)) { const q = await fetch(u, { signal: AbortSignal.timeout(30000) }); if (!q.ok) throw Error(q.status); mkdirSync(dirname(guarda + n), { recursive: true }); writeFileSync(guarda + n, Buffer.from(await q.arrayBuffer())); nuevas++ } mkdirSync(dirname(SAL + 'fotos/' + n), { recursive: true }); copyFileSync(guarda + n, SAL + 'fotos/' + n) } catch (er) { mal.push(n); console.warn('foto sin copiar', n, er.message) } } }));
+  const vuelve = u => u?.startsWith('/fotos/') && mal.includes(u.slice(7)) ? raiz + u.slice(7) : u; if (mal.length) for (const p of P) { p.fotos = p.fotos.map(f => ({ ...f, s: vuelve(f.s), m: vuelve(f.m) })); p.og = vuelve(p.og) }
+  console.log(`${cola.size} fotos del panel, ${nuevas} bajadas ahora`);
+}
 mkdirSync(SAL + 'admin', { recursive: true });
 writeFileSync(SAL + 'admin/practica.json', JSON.stringify({ props: P.map(({ ml, estado, ...p }) => ({ toil: null, ...p, portales: ml ? { ml: { ref: ml, estado: 'publicada' } } : {}, og: '', estado: 'publicada', destacada: false, quien: '', privado: { numero: '', piso: '', dueno: '', tel: '', llaves: '', notas: '', historial: [] } })), ajustes: { whatsapp: C.whatsapp, horario: C.horario, aviso: '' } }));
 const absU = u => u.startsWith('http') ? u : C.dominio + u;
@@ -152,7 +162,7 @@ ${F[1] ? `<button type="button" class="ant" aria-label="Foto anterior"><svg view
 <div class="gal-b"><span data-n aria-live="polite">Foto 1 de ${F.length}</span><button type="button" class="lnk" data-visor>Agrandar las fotos</button></div>
 ${F[1] ? `<div class="minis">${F.map((x, i) => `<button type="button" aria-label="Ver la foto ${i + 1}"${i ? '' : ' aria-current="true"'}><img src="${x.m}" alt="" width="${x.w}" height="${x.h}" loading="lazy" decoding="async"></button>`).join('')}</div>` : ''}` : `<div class="sinfoto grande"><img src="/img/logo.svg" alt="" width="1044" height="253"><p>Las fotos están en camino. Pedinoslas por WhatsApp.</p></div>`}</section>
 <aside class="caja"><div class="precio"><span>${p.op}</span> <strong>${p.precioTxt}</strong>${p.expensas ? ` <span>Expensas: $ ${mil(p.expensas)}</span>` : ''}${p.ajuste ? ` <span>Ajuste: ${e(p.ajuste.toLowerCase().replace('ipc', 'IPC').replace('icl', 'ICL'))}</span>` : ''}</div>
-${btn('Escribir por WhatsApp', wa(`Hola, me interesa esta propiedad: ${p.nombre} (código ${p.cod}). ${link}`))}${btn('Llamar al 4844-2536', 'tel:+541148442536', 'claro')}<a class="lnk" href="${e(wa(`Hola, quiero visitar esta propiedad: ${p.nombre} (código ${p.cod}). ${link}`))}">Pedir una visita</a><p class="cod">Código ${e(p.cod)}${p.nota ? `. ${e(p.nota)}` : ''}</p></aside>
+${btn('Escribir por WhatsApp', wa(`Hola, me interesa esta propiedad: ${p.nombre} (código ${p.cod}). ${link}`))}${btn('Escribir por mail', `mailto:${C.mail}?subject=${encodeURIComponent(`Consulta por ${p.nombre} (código ${p.cod})`)}&body=${encodeURIComponent(`Hola, me interesa esta propiedad: ${p.nombre} (código ${p.cod}).\n${link}\n\n`)}`, 'claro')}<p class="mail">${C.mail.replace('@', '<wbr>@')}</p><a class="lnk" href="${e(wa(`Hola, quiero visitar esta propiedad: ${p.nombre} (código ${p.cod}). ${link}`))}">Pedir una visita</a><p class="cod">Código ${e(p.cod)}${p.nota ? `. ${e(p.nota)}` : ''}</p></aside>
 <div class="pf-d">${/^https:\/\//.test(p.video || '') ? `<p><a class="lnk" href="${e(p.video)}" target="_blank" rel="noopener">Ver el video</a></p>` : ''}${datos.length ? `<h2>Datos</h2><dl class="datos">${datos.map(d => `<div><dt>${d[0]}</dt> <dd>${d[1]}</dd></div>`).join(' ')}</dl>` : ''}
 ${texto.length ? `<h2>Descripción</h2><div class="texto">${texto.map(t => `<p>${e(t)}</p>`).join('')}</div>` : ''}
 ${p.servicios.length ? `<h2>Qué tiene</h2><ul class="serv">${p.servicios.map(s => `<li>${e(s)}</li>`).join(' ')}</ul>` : ''}</div></div>
@@ -176,7 +186,7 @@ escribir('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="
 escribir('robots.txt', `User-agent: *\nAllow: /\nDisallow: /admin\nSitemap: ${C.dominio}/sitemap.xml\n`);
 const red = (source, destination, q) => ({ source, destination, permanent: C.publicada, ...(q ? { has: [{ type: 'query', key: q[0], value: q[1] }] } : {}) });
 writeFileSync('vercel.json', JSON.stringify({
-  cleanUrls: true, trailingSlash: false, framework: null, buildCommand: 'node generar.mjs', installCommand: '', outputDirectory: 'public',
+  cleanUrls: true, trailingSlash: false, framework: null, buildCommand: 'node generar.mjs', installCommand: '', outputDirectory: 'public', crons: [{ path: '/api/latido', schedule: '0 11 * * *' }],
   redirects: [...P.map(p => red('/detalle-item.php', p.url, ['item_id', `0*${p.id}`])), red('/detalle-item.php', '/venta'),
   ...['/busca_prop.php', '/propiedades.php'].flatMap(s => [red(s, '/alquiler', [s === '/busca_prop.php' ? 'tipo_operacion' : 'ope', s === '/busca_prop.php' ? 'Alquiler.*' : 'a']), red(s, '/venta')]),
   red('/index.php', '/'), red('/tasaciones.php', '/#tasar'), red('/contacto.php', '/#donde'), red('/result_emprendimientos.php', '/venta')],
