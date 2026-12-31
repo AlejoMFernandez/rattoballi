@@ -60,7 +60,7 @@ function pagina({ ruta, titulo, desc, cuerpo, clase = '', og = '/img/og.jpg', ld
 <link rel="canonical" href="${abs}">${C.publicada ? '' : '<meta name="robots" content="noindex">'}
 <meta property="og:type" content="website"><meta property="og:site_name" content="Carlos J. Rattoballi"><meta property="og:locale" content="es_AR"><meta property="og:url" content="${(C.publicada ? C.dominio : C.prueba) + (ruta === '/' ? '/' : ruta)}">
 <meta property="og:title" content="${e(titulo)}"><meta property="og:description" content="${e(desc)}"><meta property="og:image" content="${ogAbs}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:type" content="image/jpeg"><meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="/img/icono.svg" type="image/svg+xml"><meta name="theme-color" content="#1A306C">
+<link rel="icon" href="/img/icono.svg?v=2" type="image/svg+xml"><meta name="theme-color" content="#1A306C">
 <link rel="preload" href="/fonts/caslon.woff2" as="font" type="font/woff2" crossorigin>${pre}
 <link rel="stylesheet" href="/estilo.css?v=${V}">
 <script>document.documentElement.classList.add('js');try{if(sessionStorage.telon){sessionStorage.removeItem('telon');document.documentElement.classList.add('llega')}}catch(e){}${ruta === '/' ? `;try{if(!matchMedia('(prefers-reduced-motion:reduce)').matches&&!sessionStorage.vio&&!location.hash&&!document.documentElement.classList.contains('llega')){document.documentElement.classList.add('con-intro');sessionStorage.vio=1}}catch(e){}` : ''}</script>
