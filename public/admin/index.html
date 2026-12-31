@@ -1,7 +1,26 @@
 <!DOCTYPE html>
 <html lang="es-AR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Panel | Rattoballi</title><meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#1A306C"><link rel="icon" href="/img/icono.svg?v=2" type="image/svg+xml">
-<link rel="stylesheet" href="/admin/leaflet/leaflet.css"><link rel="stylesheet" href="/admin/panel.css?v=9"></head>
-<body><div id="app"><p class="cargando">Abriendo el panel…</p></div><div id="avisos" role="status" aria-live="polite"></div>
+<link rel="stylesheet" href="/admin/leaflet/leaflet.css"><link rel="stylesheet" href="/admin/panel.css?v=10"></head>
+<body><div id="carga" role="status">
+<style>
+#carga{position:fixed;inset:0;z-index:999;display:grid;place-items:center;background:#F3F6FB;transition:opacity .35s ease,visibility .35s}
+#carga.fin{opacity:0;visibility:hidden;pointer-events:none}
+#carga>div{display:grid;justify-items:center;gap:26px}
+#carga svg{width:112px;height:112px;overflow:visible;border-radius:27px;background:#fff;box-shadow:0 22px 50px -18px rgb(26 48 108/.45);animation:respira 2.2s ease-in-out infinite}
+#carga rect{fill:none;stroke-width:20;transform-origin:125px 125px}
+#carga .az{stroke:#1A306C;animation:azul 2.2s ease-in-out infinite}#carga .ro{stroke:#FE2728;animation:rojo 2.2s ease-in-out infinite}
+#carga i{display:block;width:148px;height:5px;border-radius:9px;background:#DCE4F0;overflow:hidden}
+#carga i::before{content:"";display:block;width:42%;height:100%;border-radius:9px;background:linear-gradient(90deg,#1A306C 62%,#FE2728 62%);animation:corre 1.3s cubic-bezier(.6,0,.4,1) infinite}
+#carga p{margin:0;font:600 17px/1 Public,Arial,sans-serif;color:#4C5B7A}
+@keyframes respira{50%{transform:scale(1.07)}}@keyframes azul{50%{transform:translate(-9px,-9px)}}@keyframes rojo{50%{transform:translate(9px,9px)}}@keyframes corre{from{transform:translateX(-110%)}to{transform:translateX(250%)}}
+@media(prefers-reduced-motion:reduce){#carga *,#carga i::before{animation:none!important}}
+</style>
+<div><svg viewBox="0 0 250 250" aria-hidden="true"><rect class="az" x="55" y="55" width="102" height="102"/><rect class="ro" x="96" y="96" width="99" height="99"/></svg><i></i><p>Abriendo el panel…</p></div></div>
+<script>
+// La carga se va cuando la primera pantalla está lista. Si algo falla, se va igual a los 12 segundos.
+(() => { const c = document.getElementById('carga'); let t, d = Date.now(); const cerrar = () => { clearTimeout(t); setTimeout(() => c.classList.add('fin'), Math.max(0, 500 - (Date.now() - d))) }; window.carga = si => { if (!si) return cerrar(); d = Date.now(); c.classList.remove('fin'); clearTimeout(t); t = setTimeout(cerrar, 12000) }; carga(true) })();
+</script>
+<div id="app"></div><div id="avisos" role="status" aria-live="polite"></div>
 <noscript>Para usar el panel hay que tener JavaScript activado.</noscript>
-<script type="module" src="/admin/panel.js?v=9"></script></body></html>
+<script type="module" src="/admin/panel.js?v=10"></script></body></html>
