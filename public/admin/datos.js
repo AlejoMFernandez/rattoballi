@@ -60,15 +60,6 @@ function deBase() {
     consultas: () => api('/rest/v1/consultas?select=*&order=id.desc&limit=1000'), async guardarConsulta({ id, ...c }) { return (await api('/rest/v1/consultas' + (id ? '?id=eq.' + id : ''), { method: id ? 'PATCH' : 'POST', body: JSON.stringify(c), headers: { Prefer: 'return=representation' } }))[0] }, borrarConsulta: id => api('/rest/v1/consultas?id=eq.' + id, { method: 'DELETE' }),
     async portalEstado() { const l = await api('/rest/v1/conexiones?select=portal,cuenta'); return { zp: {}, ml: {}, ...Object.fromEntries(l.map(x => [x.portal, { conectado: true, cuenta: x.cuenta }])) } },
     async conectar() { return (await fn({ accion: 'conectar' })).url }, desconectar: () => fn({ accion: 'desconectar' }), revisar: () => fn({ accion: 'revisar' }), portal: (k, accion, id) => fn({ accion, id }),
-    // Una sola vez: trae lo que falta de la copia de InmoMap. No pisa nada de lo que ya está cargado.
-    async importar(L, avance) {
-      const tengo = new Map(L.map(p => [p.id, p])), subir = async (tabla, filas, modo) => { for (let i = 0; i < filas.length; i += 100) { await api(`/rest/v1/${tabla}?on_conflict=id`, { method: 'POST', body: JSON.stringify(filas.slice(i, i + 100)), headers: { Prefer: `resolution=${modo}-duplicates,return=minimal` } }); avance(tabla, Math.min(i + 100, filas.length), filas.length) } };
-      return async D => {
-        if (!Array.isArray(D) || !D.length || !D.every(x => x.p?.id && x.v)) throw Error('mal_archivo');
-        const nuevas = D.filter(x => !tengo.has(x.p.id)), notas = D.filter(x => { const v = tengo.get(x.p.id)?.privado; return !v || (!v.notas && !v.numero && (x.v.notas || x.v.numero)) });
-        await subir('propiedades', nuevas.map(x => x.p), 'ignore'); await subir('privado', notas.map(x => ({ id: x.p.id, numero: x.v.numero || '', notas: x.v.notas || '' })), 'merge'); return nuevas.length
-      }
-    },
     publicar: () => post('/rest/v1/rpc/publicar', {})
   };
 }
